@@ -111,6 +111,17 @@ zdroje:
   nazev: 'This Day in History: The Extraterrestrial Child'
   url: https://robertsspaceindustries.com/en/comm-link/spectrum-dispatch/13640-This-Day-In-History-The-Extraterrestrial-Child
   hash: 4e2f06317026f774695338e68be33121ea2078626c360dd05900a2d0cab4d48f
+dabing:
+  - veta: "Osmnáctého března roku 2157 se nad Marsem ner"
+    v: "[vážně] Osmnáctého března roku 2157 se nad Marsem nerozlévalo žádné rudé nebe."
+  - veta: "Mars se poučil."
+    v: "[pauza] Mars se poučil."
+  - veta: "Proč, to prameny neříkají."
+    v: "[pauza] Proč, to prameny neříkají."
+  - veta: "Pak už jen ticho záznamů, dokud se v nich neo"
+    v: "[smutně] Pak už jen ticho záznamů, dokud se v nich neobjevilo poslední datum – rok 2252, kdy zemřela přirozenou smrtí."
+  - veta: "Tam, kde kdysi bylo nebe rudé a pak se stalo "
+    v: "[pauza] Tam, kde kdysi bylo nebe rudé a pak se stalo modrým, a kde se jedna malá holčička stala důkazem, že lidstvo už není vázané na jedinou kolébku."
 ---
 
 Osmnáctého března roku 2157 se nad Marsem nerozlévalo žádné rudé nebe. Toho roku už bylo modré. Planeta, která lidstvu dlouho ukazovala jen prach a bouře, byla v polovině 50. let 22. století konečně úspěšně terraformována. Trvalo to roky a stálo to oběti – ten první pokus o terraformaci skončil katastrofou, která si v roce 2125 vyžádala tisíce životů. Mars se poučil. A pod tím nově modrým nebem se narodila Abeni Okon.
