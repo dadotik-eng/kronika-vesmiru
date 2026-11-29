@@ -6,6 +6,7 @@ Platí pro Spisovatele, Redaktora, Režiséra (agenty v n8n) i pro ruční úpra
 - **t** – psaný text (co se zobrazí na webu). Žádné režijní značky.
 - **v** – mluvený text (co se namluví). Smí obsahovat režijní značky níže.
 - U kapitol od bota se **v** vytvoří automaticky z **t** podle rejstříku výslovnosti (`_data/vyslovnost.yml`). Ručně se píše jen tehdy, když je potřeba režie.
+- Kapitoly na webu (`_kapitoly/*.md`): ruční **v** s režií se zapisuje do front matter jako `dabing: [{veta: začátek věty, v: mluvený text}]`. Přehrávač jím nahradí automatický text. Čísla a letopočty v `v` slovy, jména foneticky (u ručního `v` se rejstřík výslovnosti nepoužije). Vzor: `tri-cela-osm-procenta-nadeje.md`.
 
 ## Režijní značky (v mluveném textu)
 | Značka | Význam | Převod pro ElevenLabs |
