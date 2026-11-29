@@ -176,6 +176,12 @@ dabing:
     v: "Žil si dál svým bídným životem… mezi pohromami a psanci… než roku dva tisíce devět set čtyřicet šest udeřil na jeho osady vandúlský klan."
   - veta: "Ale to je jiná"
     v: "[pauza] Ale to je jiná kapitola, jiný admirál, jiná loď."
+obrazek:
+  soubor: /assets/kapitoly/tri-cela-osm-procenta-nadeje.webp
+  sirka: 1280
+  vyska: 720
+  alt: 'Ilustrace: hrstka mariňáků se brodí sněhem po horském hřebeni Urielu, v údolí za nimi hoří rafinerie'
+  popisek: Ilustrační obrázek
 ---
 
 Analytici si byli jistí. Dávali jim 3,8 procenta na přežití. Ten odhad ale nepadl v jeskyních Urielu nad ránem – přišel až později, když se zpráva donesla zpět. Mariňáci už tou dobou prchali zasněženými horami a nikdo jim nedával šanci. Generál Russ Adachi na to podle článku odpověděl, že ti analytici očividně nikdy nepotkali jeho mariňáky.
