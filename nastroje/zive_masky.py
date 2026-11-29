@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Vytvoří masky pro „živé obrázky“ a seznam assets/zive/seznam.js.
 Obecná maska (scéna 'zakladni'):  R = plápolající světla/oheň, G = třpytivé body (hvězdy, světla), B = 0.
-Ruční masky (letka, dite-z-marsu, pad-calibanu, goodman) se nepřepisují, pokud existují.
+Ruční masky (letka, dite-z-marsu, pad-calibanu, goodman, tri-cela-osm-procenta-nadeje) se nepřepisují, pokud existují.
 Spuštění: python3 nastroje/zive_masky.py"""
 import glob, json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -97,7 +97,19 @@ def goodman(f, cil):
     uloz([blur(cary, 1.5), body(R, G, B) + blur(np.clip((L - 150) / 60, 0, 1) * np.clip((sat - 40) / 40, 0, 1), 1), np.zeros_like(R)], cil)
 
 
-SPECIALNI = {'pad-calibanu': pad_calibanu, 'goodman': goodman}
+def oberon(f, cil):
+    """Tři celá osm procenta naděje: R = hořící rafinerie, G = kouř nad ní, B = mraky a sněhový opar (smí se vlnit)."""
+    R, G, B = nacti(f)
+    H, W = R.shape
+    yy = np.arange(H)[:, None] * np.ones((1, W)); xx = np.ones((H, 1)) * np.arange(W)[None, :]
+    L = (R + G + B) / 3
+    fire = np.clip((R - 170) / 50, 0, 1) * np.clip((R - B - 70) / 50, 0, 1) * np.clip(1 - xx / (W * .62), 0, 1)
+    smoke = np.clip((95 - L) / 50, 0, 1) * np.clip(1 - yy / (H * .55), 0, 1) * np.clip(1 - xx / (W * .55), 0, 1)
+    mlha = np.clip((L - 120) / 60, 0, 1) * np.clip((40 - (np.max([R, G, B], 0) - np.min([R, G, B], 0))) / 30, 0, 1) * np.clip((yy - H * .12) / (H * .1), 0, 1) * np.clip((H * .3 - yy) / (H * .08), 0, 1)
+    uloz([blur(fire, 2.5), blur(smoke, 8), blur(mlha, 6)], cil)
+
+
+SPECIALNI = {'pad-calibanu': pad_calibanu, 'goodman': goodman, 'tri-cela-osm-procenta-nadeje': oberon}
 seznam = {}
 for f in sorted(glob.glob('assets/kapitoly/*.webp')):
     jm = os.path.basename(f)[:-5]
@@ -106,7 +118,7 @@ for f in sorted(glob.glob('assets/kapitoly/*.webp')):
         SPECIALNI[jm](f, cil)
     elif not os.path.exists(cil):
         obecna(f, cil)
-    seznam['/' + f] = {'s': jm if jm in ('ztracena-letka', 'dite-z-marsu', 'pad-calibanu', 'goodman') else 'zakladni', 'm': f'/{cil}'}
+    seznam['/' + f] = {'s': jm if jm in ('ztracena-letka', 'dite-z-marsu', 'pad-calibanu', 'goodman', 'tri-cela-osm-procenta-nadeje') else 'zakladni', 'm': f'/{cil}'}
 for f in sorted(glob.glob('assets/osoby/*.webp')):  # rasy se neanimují (přání Daniela)
     jm = os.path.basename(f)[:-5]
     if jm in VYNECHAT:
