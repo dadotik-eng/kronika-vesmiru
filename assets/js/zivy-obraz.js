@@ -239,6 +239,37 @@
       }
     },
 
+    /* Tři celá osm procenta naděje: R = hořící rafinerie, G = kouř, B = mraky a opar. Neutronová hvězda pulzuje, vítr žene sníh. Mariňáci a lodě stojí. */
+    'tri-cela-osm-procenta-nadeje': {
+      cam: function () { return [.68, .5, .05, 50]; },
+      fs: 'vec2 q=u*vec2(5.,6.)+vec2(t*.035,-t*.02);o+=m.g*(vec2(fb(q),fb(q+5.1))-.5)*.016;' +
+        'o+=m.b*(vec2(fb(u*vec2(3.,5.)+vec2(-t*.05,0.)),fb(u*vec2(3.,5.)+vec2(4.,t*.02)))-.5)*.008;' +
+        'float hf=texture2D(M,u+vec2(0.,.05)).r;o+=hf*(vec2(n(u*vec2(90.,40.)+vec2(0.,-t*3.)),n(u*vec2(80.,60.)+vec2(3.,-t*2.5)))-.5)*.004;' +
+        'vec3 col=texture2D(I,u+o).rgb;vec4 m2=texture2D(M,u+o);' +
+        'float fl=fb(u*vec2(50.,30.)+vec2(0.,-t*2.4))*.9+.25*sin(t*11.+u.x*90.);' +
+        'col+=col*m2.r*(fl-.35)*1.1+vec3(1.,.45,.12)*m2.r*max(fl-.3,0.)*.3;' +
+        'float st=exp(-(pow((u.x-.7359)/.012,2.)+pow((u.y-.15)/.02,2.)));col+=vec3(.75,.9,1.)*st*(.35+.3*sin(t*1.7)+.15*sin(t*5.3));' +
+        'col+=vec3(.55,.75,1.)*exp(-(pow((u.x-.7359)/.06,2.)+pow((u.y-.15)/.1,2.)))*(.06+.04*sin(t*1.7));' +
+        'col+=vec3(.9,.95,1.)*fb(u*vec2(4.,8.)+vec2(t*.25,-t*.04))*smoothstep(.35,.9,u.y)*.05;' +
+        'gl_FragColor=vec4(col,1.);}',
+      init: function (s) {
+        var Z = [[.18, .42], [.27, .38], [.33, .44], [.12, .45], [.38, .4]];
+        s.nova = function () { var o = Z[(R() * Z.length) | 0]; return { x: o[0] + (R() - .5) * .04, y: o[1], vx: (R() - .3) * .01, vy: -(.02 + R() * .04), l: 0, L: 1.5 + R() * 2.5 }; };
+        s.jiskry = []; for (var i = 0; i < 35; i++) { var j = s.nova(); j.l = R() * j.L; s.jiskry.push(j); }
+        s.snih = []; for (i = 0; i < 140; i++) s.snih.push({ x: R(), y: R(), vx: -(.06 + R() * .08), vy: .02 + R() * .03, s: .4 + R() * 1.1, f: R() * 7 });
+      },
+      krok: function (s, dt, t) {
+        s.jiskry.forEach(function (j, i) { j.x += j.vx * dt; j.y += j.vy * dt; j.l += dt; if (j.l > j.L) s.jiskry[i] = s.nova(); });
+        s.snih.forEach(function (a) { a.x += (a.vx + Math.sin(t * .7 + a.f) * .01) * dt; a.y += (a.vy + Math.cos(t * .9 + a.f) * .006) * dt; a.f += dt; if (a.x < -.02 || a.y > 1.02) { a.x = 1.02 - R() * .1; a.y = R() * .9; } });
+      },
+      kresli: function (s, fx, P, z, k) {
+        fx.globalCompositeOperation = 'lighter';
+        s.jiskry.forEach(function (j) { zar(fx, P(j.x, j.y), Math.max(1, 1.2 * z * k), Math.sin(Math.PI * j.l / j.L), '255,210,140', '255,90,20'); });
+        fx.globalCompositeOperation = 'source-over';
+        s.snih.forEach(function (a) { var p = P(a.x, a.y), r = Math.max(.5, .7 * a.s * z * k); fx.fillStyle = 'rgba(240,246,255,' + (.35 + .3 * a.s / 1.5) + ')'; fx.beginPath(); fx.ellipse(p[0], p[1], r * 1.6, r, -.3, 0, 7); fx.fill(); });
+      }
+    },
+
     /* Goodman (obrázek CIG): G = hvězdy, R = vyznačená trasa a popisky. */
     goodman: {
       cam: function () { return [.4, .55, .05, 50]; },
