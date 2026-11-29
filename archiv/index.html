@@ -127,6 +127,10 @@ h2{font:500 clamp(32px,3.8vw,48px)/1.14 var(--display);margin:.2em 0 .3em;text-w
  .toc button{grid-template-columns:36px 1fr}.toc .y{display:none}
  .card{padding:22px}
 }
+body.dozvuk canvas,body.konec canvas{opacity:.18;transition:opacity 3.2s ease .6s}
+body.dozvuk #col{opacity:0;transition:opacity 2.4s ease 1s}
+@keyframes konecIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+#col.konec-in{animation:konecIn 1.6s ease both}
 </style>
 </head>
 <body data-mood="prolog">
@@ -306,7 +310,7 @@ function go(id,from=0){zapocitej(id);nahrSceny(id);if(id!=='letka')viaFork=false
 function stav(){try{const s=sc>=0?S[sc]:null,l=s&&s.lines[ln];if(s)try{if(view==='end')localStorage.removeItem('kv-pozice');else localStorage.setItem('kv-pozice',JSON.stringify({id:s.id,ln,label:s.label,total:s.lines.length,cas:Date.now()}))}catch(e){}
   if(EMBED&&HOST.kronikaStav)HOST.kronikaStav({id:s?s.id:null,label:s?s.label:'',sub:s?(s.sub||''):'',ln,total:s?s.lines.length:0,text:l?l.t:'',playing,view})}catch(e){}}
 function setPP(){stav();const b=$('#pp');b.innerHTML=playing?'&#10074;&#10074;':'&#9654;';b.setAttribute('aria-label',playing?'Pozastavit':'Pokračovat')}
-function run(){clear();const s=S[sc],l=s.lines[ln],my=++token;
+function run(){clear();document.body.classList.remove('konec','dozvuk');const s=S[sc],l=s.lines[ln],my=++token;
   const prev=ln?s.lines[ln-1]:null;$('#prev').textContent=prev?prev.t:'';$('#who').textContent=l.radio||l.who!=='ARCHIVÁŘ'?l.who:'';$('#line').innerHTML=obohat(l.t);stav();
   document.body.classList.toggle('radio',!!l.radio);
   $('#st').innerHTML=`<b>${s.label}</b>${s.sub?s.sub+' · ':''}věta ${ln+1} z ${s.lines.length}`;
@@ -344,13 +348,23 @@ function run(){clear();const s=S[sc],l=s.lines[ln],my=++token;
   }else after(est(l),done)}
 function next(){const s=S[sc];if(ln<s.lines.length-1){ln++;run();return}
   document.body.classList.remove('radio');
-  if(s.after==='hub')warpHub();else if(s.after==='volba')fork();else endOf(s)}
-function pauseOut(){playing=false;odlozeno=false;token++;clear();duck(false);drzObrazovku(false);$('#ctl').hidden=true;if(EMBED)try{HOST.document.documentElement.classList.remove('pf-ctl')}catch(e){}amb=true}
+  if(s.after==='hub')warpHub();else if(s.after==='volba')fork();else dozvuk(s)}
+/* Doznění: poslední obraz chvíli zůstane, zazní zvon a obraz se ztlumí; pak plynule závěrečná karta */
+function dozvuk(s){const my=token;if(reduce){endOf(s);return}fx('bell');document.body.classList.add('dozvuk');after(3800/SPEED,()=>{if(my===token)endOf(s)})}
+function pauseOut(){document.body.classList.remove('dozvuk');playing=false;odlozeno=false;token++;clear();duck(false);drzObrazovku(false);$('#ctl').hidden=true;if(EMBED)try{HOST.document.documentElement.classList.remove('pf-ctl')}catch(e){}amb=true}
 function fork(){pauseOut();chrome('end');if(E)mood('ticho');viaFork=true;const an=autoNext('kap-10','X. Válka bez konce');
   $('#col').innerHTML=`<p class="lab">Rozcestí · červenec 2884</p><h2>Kudy dál?</h2>${an}<div class="row" style="display:grid;gap:12px;max-width:520px"><button type="button" class="hero" style="margin:0" data-play="letka"><span class="lab">Odbočka · dramatizace</span><b>Ztracená letka</b><span>Poslední dva dny pilotů, kteří kryli útěk milionů lidí.</span></button><button type="button" class="hero" style="margin:0;border-color:var(--line)" data-play="kap-10"><span class="lab">Hlavní cesta</span><b>X. Válka bez konce</b><span>Pokračování příběhu.</span></button></div>`;bindStop()}
-function endOf(s){pauseOut();chrome('end');document.body.dataset.mood='prolog';if(E)mood('ticho');
-  const nextCh=s.n&&D.chapters[s.n];const story=s.id==='letka';const an=nextCh?autoNext(`kap-${nextCh.n}`,nextCh.title):(story&&viaFork?autoNext('kap-10','X. Válka bez konce'):'');
-  $('#col').innerHTML=`<p class="lab">${story?'Konec příběhu':'Konec kapitoly'}</p><h2>${story?'Ztracená letka':s.label}</h2>${an}<div class="row">${nextCh?`<button type="button" class="main" data-play="kap-${nextCh.n}">Pokračovat: ${nextCh.title}</button>`:story?'<button type="button" class="main" data-play="kap-10">Pokračovat: X. Válka bez konce</button>':''}<button type="button" class="alt" data-nav="${story?'pribehy':'domu'}">${story?'Další příběhy':'Zpět na Dějiny'}</button></div>`;bindStop()}
+function endOf(s){pauseOut();chrome('end');document.body.classList.add('konec');document.body.dataset.mood='prolog';if(E)mood('ticho');
+  const nextCh=s.n&&D.chapters[s.n];const story=s.id==='letka'||/^web-/.test(s.id);
+  /* Tip na další příběh podle časové osy (herní rok) */
+  const rokOf=x=>x.id==='letka'?2884:(+x.rok||null);const pr=S.filter(x=>(x.id==='letka'||/^web-/.test(x.id))&&x.id!==s.id&&rokOf(x));const r0=rokOf(s);
+  const tip=story&&r0?(pr.filter(x=>rokOf(x)>r0).sort((a,b)=>rokOf(a)-rokOf(b))[0]||pr.sort((a,b)=>rokOf(a)-rokOf(b))[0]):null;
+  const an=nextCh?autoNext(`kap-${nextCh.n}`,nextCh.title):(s.id==='letka'&&viaFork?autoNext('kap-10','X. Válka bez konce'):'');
+  const pozn=story&&s.note?`<p class="small" style="max-width:560px;opacity:.8">${esc(String(s.note))}</p>`:'';
+  const tlac=nextCh?`<button type="button" class="main" data-play="kap-${nextCh.n}">Pokračovat: ${nextCh.title}</button><button type="button" class="alt" data-nav="domu">Zpět na Dějiny</button>`
+    :story?`${s.id==='letka'&&viaFork?'<button type="button" class="main" data-play="kap-10">Pokračovat: X. Válka bez konce</button>':''}${tip?`<button type="button" class="${s.id==='letka'&&viaFork?'alt':'main'}" data-play="${tip.id}">Další příběh: ${esc(String(tip.label))}${rokOf(tip)?' ('+rokOf(tip)+')':''}</button>`:''}<button type="button" class="alt" data-play="${s.id}">Přehrát znovu</button><button type="button" class="alt" data-nav="pribehy">Všechny příběhy</button>`
+    :`<button type="button" class="alt" data-nav="domu">Zpět na Dějiny</button>`;
+  const col=$('#col');col.innerHTML=`<p class="lab">${story?'Konec příběhu':'Konec kapitoly'}</p><h2>${esc(String(s.label))}</h2>${pozn}${an}<div class="row">${tlac}</div>`;col.classList.remove('konec-in');void col.offsetWidth;col.classList.add('konec-in');bindStop()}
 function setYear(l){cancelAnimationFrame(rafYear);const el=$('#year');if(!el)return;
   if(l.run&&!reduce){const a=l.y,b=l.run,dur=est(l)*.92,t0=performance.now();el.textContent=a;const st=now=>{const k=Math.min(1,(now-t0)/dur);el.textContent=Math.round(a+(b-a)*k*k);if(k<1&&document.body.contains(el))rafYear=requestAnimationFrame(st)};rafYear=requestAnimationFrame(st)}
   else el.textContent=l.run||l.y}
@@ -2262,7 +2276,7 @@ async function loadWebChapters(){try{
   list.forEach(k=>{
     /* DOMParser nespouští skripty ani onerror – text od bota se jen čte */const box=new DOMParser().parseFromString('<div>'+(k.html||'')+'</div>','text/html').body.firstChild;
     let paras=[...box.querySelectorAll('p')].map(p=>p.textContent.trim()).filter(Boolean);if(!paras.length)paras=(box.textContent||'').split(/\n\s*\n/).map(s=>s.trim()).filter(Boolean);
-    const sent=[];let lastAv=null;const nh=k.nahravka&&k.nahravka.soubor?k.nahravka:null;let nhVlozena=false;const nhLine=()=>{const nz=String(nh.popisek||'Záznam').split(' – ')[0];return{who:'ZÁZNAM',t:nz,v:nz,rec:new URL(nh.soubor,location.href).href,radio:1,h:.8}};paras.forEach((p,pi)=>{if(nh&&!nhVlozena&&nh.pred&&p===String(nh.pred).trim()){sent.push(nhLine());nhVlozena=true}const parts=p.split(/(?<=[.!?…]["“”»]?)\s+(?=[A-ZÁČĎÉĚÍŇÓŘŠŤÚŮÝŽ])/);parts.forEach((s,si)=>{s=s.trim();if(s){const av=Array.isArray(k.animace)&&k.animace.length?null:autoVis(s),key=av&&JSON.stringify(av);const l={who:'ARCHIVÁŘ',t:s,v:vyslov(s),p:0,h:si===parts.length-1?.9:.4};if(av&&key!==lastAv){Object.assign(l,av);lastAv=key}sent.push(l)}})});
+    const sent=[];let lastAv=null;const nh=k.nahravka&&k.nahravka.soubor?k.nahravka:null;let nhVlozena=false;const nhLine=()=>{const nz=String(nh.popisek||'Záznam').split(' – ')[0];return{who:'ZÁZNAM',t:nz,v:nz,rec:new URL(nh.soubor,location.href).href,radio:1,h:.8}};paras.forEach((p,pi)=>{if(nh&&!nhVlozena&&nh.pred&&p===String(nh.pred).trim()){sent.push(nhLine());nhVlozena=true}const parts=p.split(/(?<=[.!?…]["“”»]?)\s+(?=[A-ZÁČĎÉĚÍŇÓŘŠŤÚŮÝŽ])/);parts.forEach((s,si)=>{s=s.trim();if(s){const av=Array.isArray(k.animace)&&k.animace.length?null:autoVis(s),key=av&&JSON.stringify(av);const l={who:'ARCHIVÁŘ',t:s,v:vyslov(s),p:0,h:si===parts.length-1?1.4:.45};if(av&&key!==lastAv){Object.assign(l,av);lastAv=key}sent.push(l)}})});
     if(nh&&!nhVlozena)sent.unshift(nhLine());
     /* Ruční animace z pole animace: [{veta: začátek věty, vis, lbl, o}] */
     if(Array.isArray(k.animace))k.animace.forEach(a=>{if(!a||!/^(orbit|radar|ship|planet|jump|contact|map|senate|pillars|signal|dynasty|kingship|ark|decree|redact|release|voice|timeline|mosaic|paths|lab|toll|memorial|oneway|silence|blank|record|holo|press|shiptest|earth|stasis|impact|firefight|system|ruins|siege|pdef|dome|poster|painting|prison|photo|letters|ringed|img|brain|court|dawn|diary|products|thesis|qcore|shrink|locked|celebrate|gearstop|live|redesign|datasafe|birth|circuit|volunteers|handover|reports|drift|lastmsg|vanish|anomaly|legend|lottery|campaign|fuelstation|exploded|patent|waiting|unify|textbook|translator|blackout|choice|treaty|embezzle|chase|nametag|book|twoviews|trade|ridge|farstar|seats|coin|hourglass|goldrush|secretfile|colonists|captive|freed|blockade|homecoming|standoff|feartool|sniper|chain|rewind|probe|refuse|territory|twofronts|frontline|attrition|nemesis|misfire|infiltrate|onechair|sleepers|forensics|pressconf|attacks|garrison|pillarfall|arrest|alias|fearmill|firestreaks|family|crownpass|harsher|taxscale|greyface|guerrilla|twoclaims|dwindle|formation|losses|erase|screens|candles|icarus|ballot|smear|network|fadename|poison|freepress|smuggle|lifespan|decrees|factory|leak|onechild|throne|settlement|noreply|housebyhouse|tower|loot|casings|roster|clans|swarm|cede|erasemap|lonefighter|holdfire|infighting|lure|hydra|ambush|twofor|quarter|richpoor|denied|evac|returns|ashworld|toolate|pursuit|mirror|clockseven|emptyspot|wrongfront|brokenpromise|allieslost|hiding|nyxroute|twosign|vacation|narrowvote|question|sapient|decision|cells|tidewave|hijack|crowdgrow|jumpban|stego|vigil|leaflets|eraend|checks|demine|fairchance|regrow|tworecords|guests|invite|rewrite|arkhub|buildark|redthread|treasury|fishing|oscillo|habzone|overbudget|auction|corpguard|tugscale|gridplanet|sharedplan|notempty|leaving|raidchart|lastship|supportship|sensorshadow|refugees|firstkill|flee|illusion|steadypulse|drain|lostvote|unredact|crackpeace|recognized|strike|initiative|pages|closedcase|unlockai|navroutes|nowclock|threats|unfinished|odds|faintblip|landsale|underground|tevarinraid|rivalry|refinerybase|threatarrows|feint|surgical|replica|stormwait|nightdrop|charges|rescuefail|mountains|unclaimed|shadowyear|deadbeacons|twopatrol|contactsgrow|fourdown|kingshiprise|drones|twodays|convoyshield|runway|transport|dwindlesquad|lastorder|fleetarrive|crionburn|onepilot|vanduulheld|blankname)$/.test(a.vis))return;const z=String(a.veta||'').trim();const l=z?sent.find(x=>!x.rec&&x.t.startsWith(z)):null;if(!l)return;l.vis=a.vis;if(a.lbl)l.lbl=String(a.lbl);if(a.o&&typeof a.o==='object')l.o=a.o});
@@ -2273,7 +2287,7 @@ async function loadWebChapters(){try{
     const head={who:'ARCHIVÁŘ',t:k.title+'.',v:vyslov(k.title)+'.',h:1,fx:'bell'};
     const src=(k.prameny||[]).map(p=>p.nazev+(p.typ?' ('+p.typ+')':'')).join(' · ');
     const note=(k.overeni==='OK'?'Ověřeno proti pramenům':'Čeká na ověření')+(src?'. Prameny: '+src:'');
-    S.push({id,label:k.title,sub:[k.era,k.herni_rok].filter(Boolean).join(' · '),type:'lines',mood:'kapitola',vis:'orbit',lines:[head,...sent],note});
+    S.push({id,rok:k.herni_rok,label:k.title,sub:[k.era,k.herni_rok].filter(Boolean).join(' · '),type:'lines',mood:'kapitola',vis:'orbit',lines:[head,...sent],note});
     items.push({id,title:k.title,tag:'Nová kapitola'+(k.herni_rok?' · '+k.herni_rok:''),text:k.popis||'',blurb:k.popis||'',ch:[],play:id,voice:k.popis||'',soon:false});
   });
   D.cats.pribehy.items=[...items,...D.cats.pribehy.items];
