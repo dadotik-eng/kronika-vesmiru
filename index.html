@@ -33,9 +33,9 @@ sekce: domu
   <div class="yt-pas-text">
     <p class="yt-pas-stitek"><span class="yt-ikona" aria-hidden="true">▶</span> YouTube</p>
     <p class="yt-pas-hlavni">Nový příběh každý týden</p>
-    {% if yt != "" %}<a class="tlacitko plne male" href="{{ yt }}" target="_blank" rel="noopener">Odebírat kanál</a>{% else %}<span class="yt-brzy">Kanál brzy spustíme</span>{% endif %}
+    {% if yt != "" %}<a class="tlacitko plne male" href="{{ yt }}?sub_confirmation=1" target="_blank" rel="noopener">Odebírat kanál</a>{% else %}<span class="yt-brzy">Kanál brzy spustíme</span>{% endif %}
   </div>
-  {% if nej %}<p class="yt-pas-nove">Nejnovější příběh na webu: <a href="{{ nej.url | relative_url }}">{{ nej.title }} →</a></p>{% endif %}
+  {% if nej %}<p class="yt-pas-nove"><span class="nadtitul">Nejnovější příběh na webu</span><a href="{{ nej.url | relative_url }}">{{ nej.title }} →</a></p>{% endif %}
 </div>
   <div class="domu-kolaz">
     <a class="dk dk2" href="{{ osoba_akari.url | relative_url }}"><img src="{{ '/assets/osoby/terrence-akari.webp' | relative_url }}" alt="" width="960" height="540"><span><b>{{ osoba_akari.jmeno }}</b>vyjednal mír s Xi’any</span></a>
