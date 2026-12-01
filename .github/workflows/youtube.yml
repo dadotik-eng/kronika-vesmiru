@@ -1,0 +1,50 @@
+# Nejnovější video z kanálu @hvezdnakronika pro úvodní stránku webu (_data/youtube.json).
+# Čte veřejný RSS kanálu (bez klíče), mění soubor jen při novém videu.
+name: YouTube – nejnovější video
+on:
+  schedule:
+    - cron: "20 */3 * * *"     # každé 3 hodiny
+    - cron: "10 15 * * 5"      # pátek 16:10 SEČ (15:10 UTC) – hned po vydání
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: beta
+  cancel-in-progress: false
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - env:
+          GH_TOKEN: "${{ github.token }}"
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request, xml.etree.ElementTree as ET
+          KANAL = 'UC1bzCXtTAoNOEbTuDBVRpCQ'
+          ns = {'a': 'http://www.w3.org/2005/Atom', 'yt': 'http://www.youtube.com/xml/schemas/2015'}
+          try:
+              x = urllib.request.urlopen('https://www.youtube.com/feeds/videos.xml?channel_id=' + KANAL, timeout=30).read()
+              e = ET.fromstring(x).find('a:entry', ns)
+          except Exception as chyba:
+              print('RSS nejde načíst:', chyba); raise SystemExit(0)
+          data = {}
+          if e is not None:
+              vid = e.find('yt:videoId', ns).text
+              data = {'nazev': e.find('a:title', ns).text, 'url': 'https://www.youtube.com/watch?v=' + vid, 'vydano': e.find('a:published', ns).text[:10]}
+          p = '_data/youtube.json'
+          try: stare = json.load(open(p, encoding='utf-8'))
+          except Exception: stare = None
+          if stare != data:
+              json.dump(data, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+              print('Nové:', data)
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add _data/youtube.json
+          if git diff --cached --quiet; then echo "Beze změny."; exit 0; fi
+          git commit -qm "YouTube: nejnovější video na úvodní stránce"
+          git push origin main
+          gh workflow run beta.yml --ref main -f akce=obnovit || true

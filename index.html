@@ -29,13 +29,16 @@ sekce: domu
   </div>
   <div class="domu-prava">
 <div class="yt-pas" aria-label="Hvězdná kronika na YouTube">
-  <div class="yt-pas-obr" style="background-image:url('{{ '/assets/youtube-pas.webp' | relative_url }}')" role="img" aria-label="Hvězdná kronika – dějiny vesmíru Star Citizen česky"></div>
-  <div class="yt-pas-text">
-    <p class="yt-pas-stitek"><span class="yt-ikona" aria-hidden="true">▶</span> YouTube</p>
-    <p class="yt-pas-hlavni">Nový příběh každý týden</p>
-    {% if yt != "" %}<a class="tlacitko plne male" href="{{ yt }}?sub_confirmation=1" target="_blank" rel="noopener">Odebírat kanál</a>{% else %}<span class="yt-brzy">Kanál brzy spustíme</span>{% endif %}
-  </div>
-  {% if nej %}<p class="yt-pas-nove"><span class="nadtitul">Nejnovější příběh na webu</span><a href="{{ nej.url | relative_url }}">{{ nej.title }} →</a></p>{% endif %}
+  {% assign ytv = site.data.youtube %}
+  <a class="yt-pas-horni" href="{{ yt }}" target="_blank" rel="noopener" title="Otevřít kanál Hvězdná kronika na YouTube">
+    <span class="yt-pas-obr" style="background-image:url('{{ '/assets/youtube-pas.webp' | relative_url }}')" role="img" aria-label="Hvězdná kronika – dějiny vesmíru Star Citizen česky"></span>
+    <span class="yt-pas-text">
+      <span class="yt-pas-stitek"><span class="yt-ikona" aria-hidden="true">▶</span> YouTube</span>
+      <span class="yt-pas-hlavni">Nový příběh každý týden</span>
+    </span>
+  </a>
+  <a class="tlacitko plne male yt-odebirat" href="{{ yt }}?sub_confirmation=1" target="_blank" rel="noopener">Odebírat kanál</a>
+  <p class="yt-pas-nove"><span class="nadtitul">Nejnovější díl na YouTube</span>{% if ytv.url %}<a href="{{ ytv.url }}" target="_blank" rel="noopener">{{ ytv.nazev }} →</a>{% else %}<a href="{{ yt }}" target="_blank" rel="noopener">První díl už brzy – sleduj kanál →</a>{% endif %}</p>
 </div>
   <div class="domu-kolaz">
     <a class="dk dk2" href="{{ osoba_akari.url | relative_url }}"><img src="{{ '/assets/osoby/terrence-akari.webp' | relative_url }}" alt="" width="960" height="540"><span><b>{{ osoba_akari.jmeno }}</b>vyjednal mír s Xi’any</span></a>
