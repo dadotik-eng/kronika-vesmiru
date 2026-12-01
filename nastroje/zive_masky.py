@@ -109,6 +109,14 @@ def oberon(f, cil):
     uloz([blur(fire, 2.5), blur(smoke, 8), blur(mlha, 6)], cil)
 
 
+def youtube_pas(f, cil):
+    """Pás YouTube na úvodu: R = zlatá záře knihy a hlav (pulzuje), G = hvězdy (třpyt)."""
+    R, G, B = nacti(f)
+    L = (R + G + B) / 3
+    zlato = np.clip((R - 140) / 60, 0, 1) * np.clip((R - B - 50) / 50, 0, 1) * np.clip((L - 90) / 60, 0, 1)
+    uloz([blur(zlato, 3), body(R, G, B), np.zeros_like(R)], cil)
+
+
 SPECIALNI = {'pad-calibanu': pad_calibanu, 'goodman': goodman, 'tri-cela-osm-procenta-nadeje': oberon}
 seznam = {}
 for f in sorted(glob.glob('assets/kapitoly/*.webp')):
@@ -119,6 +127,8 @@ for f in sorted(glob.glob('assets/kapitoly/*.webp')):
     elif not os.path.exists(cil):
         obecna(f, cil)
     seznam['/' + f] = {'s': jm if jm in ('ztracena-letka', 'dite-z-marsu', 'pad-calibanu', 'goodman', 'tri-cela-osm-procenta-nadeje') else 'zakladni', 'm': f'/{cil}'}
+youtube_pas('assets/youtube-pas.webp', 'assets/zive/youtube-pas-maska.png')
+seznam['/assets/youtube-pas.webp'] = {'s': 'youtube-pas', 'm': '/assets/zive/youtube-pas-maska.png'}
 for f in sorted(glob.glob('assets/osoby/*.webp')):  # rasy se neanimují (přání Daniela)
     jm = os.path.basename(f)[:-5]
     if jm in VYNECHAT:

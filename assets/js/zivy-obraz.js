@@ -270,6 +270,32 @@
       }
     },
 
+    /* Pás YouTube na úvodní stránce: R = zlatá záře knihy (dýchá), G = hvězdy (třpyt). Z knihy stoupají zlaté jiskry, kolem pluje prach. */
+    'youtube-pas': {
+      cam: function () { return [.3, .55, .03, 60]; },
+      fs: 'vec3 col=texture2D(I,u).rgb;' +
+        'col+=col*m.g*(tw(u)-.3)*2.2;' +
+        'float d=.55+.45*sin(t*1.3)+.15*sin(t*3.7+u.x*20.);col+=col*m.r*(d-.4)*.55+vec3(1.,.75,.35)*m.r*max(d-.55,0.)*.25;' +
+        'col+=vec3(1.,.8,.45)*exp(-(pow((u.x-.3)/.12,2.)+pow((u.y-.62)/.1,2.)))*(.05+.04*sin(t*1.3));' +
+        'float gx=fract(t/11.)*2.4-.7;col+=vec3(1.,.95,.85)*exp(-pow((u.x+u.y*.4-gx-.2)/.06,2.))*.06;' +
+        'gl_FragColor=vec4(col,1.);}',
+      init: function (s) {
+        s.nova = function () { return { x: .22 + R() * .17, y: .6 + R() * .08, vx: (R() - .5) * .012, vy: -(.025 + R() * .045), l: 0, L: 2 + R() * 3, s: .5 + R() * .9 }; };
+        s.jiskry = []; for (var i = 0; i < 45; i++) { var j = s.nova(); j.l = R() * j.L; s.jiskry.push(j); }
+        prach(s, 30, 0, 1, 0, 1);
+      },
+      krok: function (s, dt, t) {
+        s.jiskry.forEach(function (j, i) { j.x += (j.vx + Math.sin(t * 1.5 + i) * .004) * dt; j.y += j.vy * dt; j.l += dt; if (j.l > j.L) s.jiskry[i] = s.nova(); });
+        prachKrok(s, dt, t);
+      },
+      kresli: function (s, fx, P, z, k) {
+        fx.globalCompositeOperation = 'lighter';
+        s.jiskry.forEach(function (j) { zar(fx, P(j.x, j.y), Math.max(1, 1.3 * j.s * z * k), Math.sin(Math.PI * j.l / j.L) * .9, '255,225,150', '255,160,60'); });
+        fx.globalCompositeOperation = 'source-over';
+        prachKresli(s, fx, P, z, k, .35);
+      }
+    },
+
     /* Goodman (obrázek CIG): G = hvězdy, R = vyznačená trasa a popisky. */
     goodman: {
       cam: function () { return [.4, .55, .05, 50]; },
