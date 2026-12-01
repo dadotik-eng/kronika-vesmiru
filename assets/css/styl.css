@@ -1002,7 +1002,8 @@ html.stranka-zamcena main > *, main.stranka-zamcena > :not(.zamceno-panel) { dis
 .yt-pas { position: relative; border: 1px solid var(--linka); border-radius: 6px; overflow: hidden; background: rgba(5,12,26,.6); }
 .yt-pas-horni { position: relative; display: block; text-decoration: none; color: inherit; }
 .yt-pas-horni:hover .yt-pas-obr { filter: brightness(1.12); }
-.yt-pas-obr { display: block; height: 150px; background-size: cover; background-position: center; transition: filter .2s; }
+.yt-pas-obr { display: block; width: 100%; height: 150px; object-fit: cover; object-position: center; transition: filter .2s; }
+.yt-pas-horni .zivy-pauza { display: none; }
 .yt-pas-stitek, .yt-pas-hlavni { display: block; }
 .yt-odebirat { position: absolute; right: 18px; top: 104px; z-index: 2; }
 .yt-pas-text { position: absolute; top: 0; right: 0; height: 150px; width: 54%; display: flex; flex-direction: column; justify-content: flex-start; padding-top: 22px !important; align-items: flex-end; gap: .5rem; padding: 0 18px; text-align: right; background: linear-gradient(90deg, rgba(5,12,26,0), rgba(5,12,26,.6) 35%); }
