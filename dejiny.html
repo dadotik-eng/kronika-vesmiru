@@ -10,7 +10,7 @@ popis: Celé vyprávění Hvězdné kroniky k poslechu – prolog, deset kapitol
   <p class="perex">Archivář tě provede 881 lety od prvního kvantového pohonu po válku, která trvá dodnes. Vyprávění hraje v liště dole, takže můžeš mezitím listovat dál.</p>
 
   <ol class="dejiny-seznam">
-    <li class="dej-polozka prolog-polozka" data-scena="prolog">
+    <li class="dej-polozka prolog-polozka" data-scena="prolog" data-vydani="prolog">
       <span class="dej-rim">✦</span>
       <div class="dej-telo">
         <p class="dej-era">Úvod</p>
@@ -20,7 +20,7 @@ popis: Celé vyprávění Hvězdné kroniky k poslechu – prolog, deset kapitol
       <a class="dej-hraj" href="{{ '/archiv/#prolog' | relative_url }}" data-rozbalit="1">▶ Přehrát</a>
     </li>
     {% for k in site.data.dejiny %}
-    <li class="dej-polozka" data-scena="{{ k.hraj }}">
+    <li class="dej-polozka" data-scena="{{ k.hraj }}" data-vydani="{{ k.hraj }}">
       <span class="dej-rim">{{ k.rim }}</span>
       <div class="dej-telo">
         {% assign era = site.data.ery | where: "id", k.obdobi | first %}<p class="dej-era">{{ k.rozpeti }} · {{ era.nazev }}</p>
@@ -32,7 +32,7 @@ popis: Celé vyprávění Hvězdné kroniky k poslechu – prolog, deset kapitol
       <a class="dej-hraj" href="{{ '/archiv/#' | append: k.hraj | relative_url }}">▶ Přehrát</a>
     </li>
     {% if k.hraj == "kap-9" %}
-    <li class="dej-polozka odbocka" data-scena="letka">
+    <li class="dej-polozka odbocka" data-scena="letka" data-vydani="letka">
       <span class="dej-rim">↳</span>
       <div class="dej-telo">
         <p class="dej-era">2884 · odbočka · dramatizace</p>

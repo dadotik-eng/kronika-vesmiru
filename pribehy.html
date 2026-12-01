@@ -14,7 +14,7 @@ popis: Dramatizace a kapitoly ze skutečných událostí dějin vesmíru Star Ci
   <h2 class="pri-nadpis">K poslechu</h2>
   <div class="pri-mrizka">
     {% for p in enc %}{% if p.prehrat %}
-    <article class="pri-karta{% if p.obrazek %} ma-obrazek{% endif %}" id="pribeh-{{ p.id }}">
+    <article class="pri-karta{% if p.obrazek %} ma-obrazek{% endif %}" id="pribeh-{{ p.id }}" data-vydani="{{ p.prehrat }}">
       {% if p.obrazek %}<a class="pri-obrazek" href="{{ p.cist | default: '/pribehy/' | relative_url }}"><img src="{{ p.obrazek | relative_url }}" alt="Ilustrace: {{ p.nazev | escape }}" loading="lazy" width="960" height="540"></a>{% endif %}
       <p class="pri-stitek">{{ p.stitek }}</p>
       <h3>{{ p.nazev }}</h3>
@@ -25,7 +25,7 @@ popis: Dramatizace a kapitoly ze skutečných událostí dějin vesmíru Star Ci
     </article>
     {% endif %}{% endfor %}
     {% for k in nove %}
-    <article class="pri-karta{% if k.obrazek %} ma-obrazek{% endif %}" id="kapitola-{{ k.slug }}">
+    <article class="pri-karta{% if k.obrazek %} ma-obrazek{% endif %}" id="kapitola-{{ k.slug }}" data-vydani="{{ k.slug }}" data-pribeh>
       {% if k.obrazek %}<a class="pri-obrazek" href="{{ k.url | relative_url }}"><img src="{{ k.obrazek.soubor | relative_url }}" alt="{{ k.obrazek.alt | default: k.title | escape }}" loading="lazy"{% if k.obrazek.sirka %} width="{{ k.obrazek.sirka }}" height="{{ k.obrazek.vyska }}"{% endif %}>{% if k.obrazek.popisek contains "Cloud Imperium" %}<span class="pri-obrazek-cc">© Cloud Imperium Games</span>{% endif %}</a>{% endif %}
       {% assign era = site.data.ery | where: "id", k.obdobi | first %}{% assign slov = k.content | strip_html | number_of_words %}{% assign minut = slov | plus: 70 | divided_by: 140 %}{% if minut < 1 %}{% assign minut = 1 %}{% endif %}
       <p class="pri-stitek">{% case k.typ %}{% when "dramatizace" %}Dramatizace{% when "dokument" %}Dokument{% else %}Kronika{% endcase %}{% if k.overeni != "OK" %}<span class="jen-beta"> · čeká na ověření</span>{% endif %}</p>

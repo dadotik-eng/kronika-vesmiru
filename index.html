@@ -92,7 +92,7 @@ sekce: domu
   <div class="karty domu-karty">
     {% assign k = nove | first %}
     {% if k %}
-    <a class="karta" href="{{ k.url | relative_url }}">
+    <a class="karta" href="{{ k.url | relative_url }}" data-vydani="{{ k.slug }}" data-pribeh>
       {% if k.obrazek %}<img src="{{ k.obrazek.soubor | relative_url }}" alt="" loading="lazy" width="960" height="540">{% endif %}
       <span class="karta-stitek">Nová kapitola · {{ k.herni_rok }}</span>
       <h3>{{ k.title }}</h3>
