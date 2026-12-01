@@ -997,14 +997,17 @@ html.stranka-zamcena main > *, main.stranka-zamcena > :not(.zamceno-panel) { dis
 .beta-vydat { font-size: 14px; margin: .4em 0; padding: .35em .7em; border: 1px dashed var(--accent, #f6bd4b); border-radius: 6px; display: inline-block; }
 .beta-vydat a { color: var(--accent, #f6bd4b); font-weight: 600; }
 
-/* Úvodní stránka: pás s YouTube kanálem (pravý sloupec nad portréty) */
+/* Úvodní stránka: pás s YouTube kanálem (pravý sloupec nad portréty) – písma jako zbytek webu */
 .domu-prava { display: flex; flex-direction: column; gap: 1.6rem; }
-.yt-pas { position: relative; border: 1px solid rgba(246,189,75,.35); border-radius: 12px; overflow: hidden; background: rgba(5,10,22,.6); }
+.yt-pas { position: relative; border: 1px solid var(--linka); border-radius: 6px; overflow: hidden; background: rgba(5,12,26,.6); }
 .yt-pas-obr { height: 150px; background-size: cover; background-position: center; }
-.yt-pas-text { position: absolute; top: 0; right: 0; height: 150px; width: 52%; display: flex; flex-direction: column; justify-content: center; align-items: flex-end; gap: .45rem; padding: 0 18px; text-align: right; background: linear-gradient(90deg, rgba(5,10,22,0), rgba(5,10,22,.55) 35%); }
-.yt-pas-stitek { margin: 0; font: 600 13px/1.2 var(--label, sans-serif); letter-spacing: .14em; text-transform: uppercase; color: #ff6b5c; }
+.yt-pas-text { position: absolute; top: 0; right: 0; height: 150px; width: 54%; display: flex; flex-direction: column; justify-content: center; align-items: flex-end; gap: .5rem; padding: 0 18px; text-align: right; background: linear-gradient(90deg, rgba(5,12,26,0), rgba(5,12,26,.6) 35%); }
+.yt-pas-stitek { margin: 0; font-family: var(--label); font-size: .85rem; letter-spacing: .16em; text-transform: uppercase; color: var(--akcent); }
 .yt-ikona { display: inline-grid; place-items: center; width: 22px; height: 16px; border-radius: 4px; background: #ff3b30; color: #fff; font-size: 9px; margin-right: 4px; vertical-align: 1px; }
-.yt-pas-hlavni { margin: 0; font-family: var(--display, serif); font-size: 1.3rem; line-height: 1.15; color: #f3e6c4; }
-.yt-brzy { display: inline-block; padding: .35em .8em; border: 1px dashed rgba(246,189,75,.6); border-radius: 6px; color: var(--accent, #f6bd4b); font-size: 14px; }
-.yt-pas-nove { margin: 0; padding: 8px 16px; border-top: 1px solid rgba(246,189,75,.2); font-size: 14px; }
+.yt-pas-hlavni { margin: 0; font-family: var(--display); font-weight: 700; font-size: 1.25rem; line-height: 1.15; color: var(--text); }
+.yt-brzy { display: inline-block; padding: .35em .8em; border: 1px dashed var(--akcent); border-radius: 5px; font-family: var(--label); letter-spacing: .06em; color: var(--akcent); font-size: .95rem; }
+.yt-pas-nove { margin: 0; padding: .7rem 1rem .8rem; border-top: 1px solid var(--linka); }
+.yt-pas-nove .nadtitul { display: block; margin: 0 0 .2rem; font-size: .85rem; }
+.yt-pas-nove a { display: block; font-family: var(--display); font-weight: 700; font-size: 1.05rem; line-height: 1.25; color: var(--text); text-decoration: none; }
+.yt-pas-nove a:hover { color: var(--akcent); }
 @media (max-width: 800px) { .domu-prava { order: -1; gap: 1rem; } }

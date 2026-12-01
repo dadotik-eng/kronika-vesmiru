@@ -63,7 +63,7 @@ exclude:
 socialni_site:
   discord: ""
   facebook: ""
-  youtube: ""
+  youtube: "https://www.youtube.com/@hvezdnakronika"
 
 # Cloudflare Web Analytics (veřejný token měřicího skriptu, není tajný)
 statistiky_token: "f77cd50715d74860859487018bcfb7ac"
