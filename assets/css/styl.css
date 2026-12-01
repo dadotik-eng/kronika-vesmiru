@@ -994,3 +994,5 @@ main h1[tabindex="-1"]:focus, main[tabindex="-1"]:focus { outline: none; }
 .zamceno .zam-stitek { opacity: 1; }
 html.stranka-zamcena main > *, main.stranka-zamcena > :not(.zamceno-panel) { display: none !important; }
 .zamceno-panel { padding-top: 3rem; padding-bottom: 3rem; text-align: left; }
+.beta-vydat { font-size: 14px; margin: .4em 0; padding: .35em .7em; border: 1px dashed var(--accent, #f6bd4b); border-radius: 6px; display: inline-block; }
+.beta-vydat a { color: var(--accent, #f6bd4b); font-weight: 600; }

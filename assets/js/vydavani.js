@@ -16,7 +16,7 @@
     var t = p.youtube ? 'Na YouTube už teď' + (p.web_od ? ' · na webu od ' + datum(p.web_od) : '') : (p.web_od ? 'Na webu od ' + datum(p.web_od) : 'Připravujeme');
     return { text: t, youtube: p.youtube || '' };
   }
-  function oznac() {
+  var oznac = function () {
     // Položky v seznamech (Dějiny, Příběhy, úvodní stránka)
     [].forEach.call(document.querySelectorAll('[data-vydani]'), function (el) {
       var id = el.getAttribute('data-vydani'), pribeh = el.hasAttribute('data-pribeh');
@@ -45,7 +45,30 @@
       if (i.youtube) { var a = document.createElement('a'); a.href = i.youtube; a.target = '_blank'; a.rel = 'noopener'; a.textContent = ' ▶ Pustit na YouTube'; zi.appendChild(a); }
       main.insertBefore(panel, main.firstChild);
     }
+  };
+  /* V betě: u všeho, co na ostrém webu ještě není, tlačítko „Vydat na ostrý web“ (otevře bota s připraveným příkazem). */
+  var BOT = 'https://t.me/Kronika_Sef_bot?start=vydat_';
+  function betaTlacitka() {
+    if (!beta) return;
+    [].forEach.call(document.querySelectorAll('[data-vydani]'), function (el) {
+      var id = el.getAttribute('data-vydani'), pr = el.hasAttribute('data-pribeh');
+      if (!id || !hlidane(id, pr) || vydano(id) || el.querySelector('.beta-vydat') || el.tagName === 'A') return;
+      var p = document.createElement('p'); p.className = 'beta-vydat';
+      p.innerHTML = 'Na ostrém webu: připravujeme · <a target="_blank" rel="noopener">Vydat na ostrý web →</a>';
+      p.querySelector('a').href = BOT + id;
+      (el.querySelector('h2,h3') || el).insertAdjacentElement('afterend', p);
+    });
+    var m = document.querySelector('[data-vydani-stranka]'), main = document.querySelector('main');
+    if (m && main && !main.querySelector('.beta-vydat')) {
+      var id = m.getAttribute('data-vydani-stranka'), pr = m.hasAttribute('data-pribeh');
+      if (hlidane(id, pr) && !vydano(id)) {
+        var p = document.createElement('p'); p.className = 'beta-vydat blok uzky';
+        p.innerHTML = 'Na ostrém webu je zatím zamčené („Připravujeme“). <a target="_blank" rel="noopener">Vydat na ostrý web →</a>';
+        p.querySelector('a').href = BOT + id; main.insertBefore(p, main.firstChild);
+      }
+    }
   }
+  var oznac0 = oznac; oznac = function () { oznac0(); betaTlacitka(); };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', oznac); else oznac();
   document.addEventListener('kronika:stranka', oznac);
 })();
