@@ -1,0 +1,13 @@
+# Co je vydané na OSTRÉM webu. Beta (beta.hvezdna-kronika.pages.dev) ukazuje vždy všechno.
+# Hlídá se jen Dějiny a příběhy: prolog, kap-1 … kap-10, letka (Ztracená letka)
+# a příběhy podle názvu souboru v _kapitoly bez .md (např. pad-calibanu).
+# Co v seznamu není, je na ostrém webu zamčené se štítkem „Připravujeme“.
+# Vydat = přidat id do seznamu (bot: „vydej kapitolu II“, tlačítko v betě, nebo Claude).
+vydano:
+  - prolog
+  - kap-1
+  - hurston-dynamics
+
+# Volitelně u připravovaných: odkaz na video a den vydání na webu (zatím bez dat).
+#  kap-2: {youtube: "https://youtu.be/…", web_od: "2026-12-11"}
+pripravujeme: {}

@@ -1,0 +1,6 @@
+---
+layout: null
+permalink: /data/vydani.json
+sitemap: false
+---
+{"vydano": {{ site.data.vydani.vydano | jsonify }}, "pripravujeme": {{ site.data.vydani.pripravujeme | default: nil | jsonify }}}

@@ -1,0 +1,50 @@
+# Postupné vydávání na ostrý web: přidá nebo odebere jednu kapitolu Dějin / příběh v _data/vydani.yml (větev main).
+# Spouští bot (nástroj „Vydat na ostrý web“) nebo ručně: gh workflow run vydani.yml -f id=kap-2 -f akce=vydat
+#  id   = prolog, kap-1 … kap-10, letka, nebo název příběhu v _kapitoly bez .md
+#  akce = vydat (zobrazit na ostrém webu) | stahnout (znovu zamknout „Připravujeme“)
+name: Vydání na web
+on:
+  workflow_dispatch:
+    inputs:
+      id: { description: "Co vydat: kap-2, letka, pad-calibanu…", required: true }
+      akce: { description: "vydat | stahnout", required: true, default: vydat }
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: beta
+  cancel-in-progress: false
+jobs:
+  vydat:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main, fetch-depth: 0 }
+      - env:
+          GH_TOKEN: "${{ github.token }}"
+          ID: "${{ github.event.inputs.id }}"
+          AKCE: "${{ github.event.inputs.akce }}"
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! echo "$ID" | grep -Eq '^(prolog|kap-([1-9]|10)|letka|[a-z0-9-]+)$'; then echo "::error::Neplatné id: $ID"; exit 1; fi
+          if ! echo "$ID" | grep -Eq '^(prolog|kap-([1-9]|10)|letka)$' && [ ! -f "_kapitoly/$ID.md" ]; then echo "::error::Kapitola ani příběh '$ID' neexistuje (_kapitoly/$ID.md)."; exit 1; fi
+          if [ "$AKCE" != "vydat" ] && [ "$AKCE" != "stahnout" ]; then echo "::error::akce musí být vydat nebo stahnout"; exit 1; fi
+          python3 - "$ID" "$AKCE" <<'PY'
+          import re, sys
+          i, akce = sys.argv[1], sys.argv[2]
+          p = '_data/vydani.yml'; s = open(p, encoding='utf-8').read()
+          m = re.search(r'^vydano:\n((?:  - .*\n)*)', s, re.M)
+          polozky = [x[4:].strip() for x in m.group(1).splitlines()]
+          if akce == 'vydat' and i not in polozky: polozky.append(i)
+          if akce == 'stahnout': polozky = [x for x in polozky if x != i]
+          s = s[:m.start()] + 'vydano:\n' + ''.join('  - %s\n' % x for x in polozky) + s[m.end():]
+          open(p, 'w', encoding='utf-8').write(s)
+          PY
+          if git diff --quiet; then echo "Beze změny ($ID už je ve stavu '$AKCE')."; exit 0; fi
+          git commit -qam "$( [ "$AKCE" = vydat ] && echo 'Vydáno na ostrý web' || echo 'Staženo z ostrého webu' ): $ID"
+          git push origin main
+          # push z akce jiné akce nespouští – betu a náhledy spustit ručně
+          gh workflow run beta.yml --ref main -f akce=obnovit || true
+          gh workflow run nahledy.yml --ref main || true
+          echo "Hotovo: $AKCE $ID"
