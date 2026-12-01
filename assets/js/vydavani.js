@@ -29,6 +29,24 @@
       var odkazy = el.tagName === 'A' ? [el] : [].slice.call(el.querySelectorAll('a'));
       odkazy.forEach(function (a) { if (a.closest('.zam-stitek')) return; a.removeAttribute('href'); a.setAttribute('aria-disabled', 'true'); a.tabIndex = -1; a.removeAttribute('data-rozbalit'); });
     });
+    // Příběhy: zamčené přesunout z „K poslechu“ do „Připravujeme“
+    var nadp = [].filter.call(document.querySelectorAll('h2.pri-nadpis'), function (h) { return /Připravujeme/.test(h.textContent); })[0];
+    var cil = nadp && nadp.nextElementSibling;
+    if (cil && cil.classList.contains('pri-mrizka')) {
+      [].slice.call(document.querySelectorAll('.pri-karta.zamceno')).reverse().forEach(function (k) { if (k.parentNode !== cil) cil.insertBefore(k, cil.firstChild); });
+    }
+    // Úvodní stránka: „Rozposloucháno“ u zamčené kapitoly skrýt
+    var box = document.getElementById('pokracovat'), ba = box && box.querySelector('a');
+    if (ba && ba.getAttribute('href')) {
+      var pid = (ba.getAttribute('href').split('#')[1] || '').split('@')[0];
+      var web = /^web-/.test(pid);
+      if (pid && zamceno(web ? pid.slice(4) : pid, web)) {
+        box.querySelector('.nadtitul').textContent = 'Začni tady'; box.querySelector('h2').textContent = 'I. Hvězdy na dosah';
+        box.querySelector('.dp-stav').textContent = 'První kvantový pohon a terraformace Marsu.';
+        var pr = box.querySelector('.dp-prubeh i'); if (pr) pr.style.width = '0';
+        ba.textContent = '▶ Přehrát'; ba.href = (document.body.dataset.zaklad || '/') + 'archiv/#kap-1';
+      }
+    }
     // Celá stránka kapitoly nebo příběhu
     var m = document.querySelector('[data-vydani-stranka]'), main = document.querySelector('main');
     if (!main) return;
