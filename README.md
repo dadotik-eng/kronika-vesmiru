@@ -1,7 +1,7 @@
 # Hvězdná kronika
 
 Neoficiální česká kronika dějin vesmíru Star Citizen.
-Web: https://dadotik-eng.github.io/kronika-vesmiru/
+Web: https://hvezdnakronika.cz/
 
 Web staví GitHub Pages sám (Jekyll) – nic se neinstaluje. Každá změna v úložišti se na webu projeví zhruba za 1–2 minuty.
 

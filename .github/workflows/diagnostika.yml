@@ -11,7 +11,7 @@ jobs:
     steps:
       - run: |
           for c in ${{ inputs.cesty }}; do
-            u="https://dadotik-eng.github.io/kronika-vesmiru/${c#/}"
+            u="https://hvezdnakronika.cz/${c#/}"
             echo "=== $u"
             curl -sS -o /tmp/s.html -w "HTTP %{http_code}\n" "$u"
             grep -oE '<(meta|link)[^>]*(og:url|og:image|canonical|twitter:url)[^>]*>' /tmp/s.html || echo "(žádné)"
