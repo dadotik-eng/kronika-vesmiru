@@ -5,9 +5,9 @@ Každá osoba, událost a položka zásobníku je **samostatný soubor**. Název
 Zdroje: jen robertsspaceindustries.com (případně archivní kopie RSI na web.archive.org), každý s `record_key`, žádný dvakrát. Kontrolu dělá `nastroje/kontrola.py`.
 
 Přehled toho, co už existuje (bot čte před přidáním, aby nevznikly duplicity):
-- https://dadotik-eng.github.io/kronika-vesmiru/data/osoby.json
-- https://dadotik-eng.github.io/kronika-vesmiru/data/udalosti.json
-- https://dadotik-eng.github.io/kronika-vesmiru/data/zasobnik.json
+- https://hvezdnakronika.cz/data/osoby.json
+- https://hvezdnakronika.cz/data/udalosti.json
+- https://hvezdnakronika.cz/data/zasobnik.json
 
 ## Osoba – `_osoby/<id>.md`
 ```yaml

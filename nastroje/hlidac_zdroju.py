@@ -19,7 +19,7 @@ Návratový kód: 0 = vše sedí, 2 = něco ke kontrole.
 """
 import glob, json, os, re, sqlite3, sys, urllib.request
 
-WEB = 'https://dadotik-eng.github.io/kronika-vesmiru/'
+WEB = 'https://hvezdnakronika.cz/'
 
 
 def zdroje_z_webu(zaklad=WEB):
