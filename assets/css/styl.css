@@ -434,6 +434,10 @@ html.prehravac-otevreny { overflow: hidden; }
 .dejiny-seznam { list-style: none; padding: 0; margin: 2rem 0 1.5rem; }
 .dej-polozka { display: grid; grid-template-columns: 3.4rem 1fr auto; gap: 1.2rem; align-items: center; padding: 1.1rem 1.2rem; border: 1px solid var(--linka); border-radius: 5px; margin-bottom: .7rem; background: rgba(10,25,48,.6); }
 .dej-polozka.odbocka { margin-left: 2.2rem; border-style: dashed; }
+.dej-polozka:has(.dej-titulka) { grid-template-columns: 3.4rem 13rem 1fr auto; }
+.dej-titulka { display: block; aspect-ratio: 16/9; border-radius: 3px; overflow: hidden; border: 1px solid var(--linka); }
+.dej-titulka img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .4s; }
+.dej-polozka:hover .dej-titulka img { transform: scale(1.04); }
 .dej-polozka.rozposlouchano { border-color: var(--akcent); box-shadow: 0 0 16px rgba(246,189,75,.2); }
 .dej-rim { font-family: var(--display); font-size: 1.5rem; color: var(--akcent); text-align: center; }
 .dej-era { font-family: var(--label); font-size: .82rem; letter-spacing: .1em; text-transform: uppercase; color: var(--tlumene); margin: 0; }
@@ -442,7 +446,7 @@ html.prehravac-otevreny { overflow: hidden; }
 .dej-stav { font-family: var(--label); color: var(--akcent); margin-top: .3rem !important; }
 .dej-hraj { font-family: var(--label); font-size: 1rem; letter-spacing: .05em; text-decoration: none; color: var(--pozadi); background: var(--akcent); padding: .55rem 1rem; border-radius: 3px; white-space: nowrap; }
 .dej-hraj:hover { filter: brightness(1.08); color: var(--pozadi); }
-@media (max-width: 640px) { .dej-polozka { grid-template-columns: 2.2rem 1fr; } .dej-hraj { grid-column: 2; justify-self: start; } .dej-polozka.odbocka { margin-left: .8rem; } }
+@media (max-width: 640px) { .dej-polozka, .dej-polozka:has(.dej-titulka) { grid-template-columns: 2.2rem 1fr; } .dej-titulka { grid-column: 1 / -1; grid-row: 1; } .dej-hraj { grid-column: 2; justify-self: start; } .dej-polozka.odbocka { margin-left: .8rem; } }
 
 .pri-nadpis { font-size: 1.6rem; margin: 2.6rem 0 1rem; scroll-margin-top: 6rem; }
 .pri-mrizka { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); gap: 1rem; }
