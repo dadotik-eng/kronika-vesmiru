@@ -21,9 +21,9 @@ prolog:
   - kdo: ARCHIVÁŘ
     text: Jsem archivář. Mým úkolem je říct vám, co se skutečně stalo.
     obrazky:
-    - src: assets/dejiny/archa-knihovna.webp
+    - src: assets/dejiny/prolog-datove-jadro.webp
       popisek: Archivář
-      zdroj: Obrázek z komunitní wiki · © Cloud Imperium Games
+      zdroj: Ilustrační obrázek
   - kdo: ARCHIVÁŘ
     text: Čeká nás osm set osmdesát jedna let. Od prvního kvantového pohonu až po válku, která trvá dodnes.
   - kdo: ARCHIVÁŘ
