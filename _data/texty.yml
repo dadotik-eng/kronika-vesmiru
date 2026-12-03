@@ -6,12 +6,24 @@ prolog:
   odstavce:
   - kdo: ARCHIVÁŘ
     text: Dvě a půl století se dějiny psaly na rozkaz.
+    obrazky:
+    - src: assets/dejiny/prolog-trezor-zavreny.webp
+      popisek: Rod Messerů · 2546–2792
+      zdroj: Ilustrační obrázek
   - kdo: ARCHIVÁŘ
     text: Messerové je přepisovali. Korporace si je kupovaly. Vanduulové je pálili.
   - kdo: ARCHIVÁŘ
     text: Pak v roce 2941 přišel zákon o historické pravdě a tisíce tajných spisů vyšly na světlo.
+    obrazky:
+    - src: assets/dejiny/prolog-trezor-otevreny.webp
+      popisek: Zákon o historické pravdě · 2941
+      zdroj: Ilustrační obrázek
   - kdo: ARCHIVÁŘ
     text: Jsem archivář. Mým úkolem je říct vám, co se skutečně stalo.
+    obrazky:
+    - src: assets/dejiny/prolog-datove-jadro.webp
+      popisek: Archivář
+      zdroj: Ilustrační obrázek
   - kdo: ARCHIVÁŘ
     text: Čeká nás osm set osmdesát jedna let. Od prvního kvantového pohonu až po válku, která trvá dodnes.
   - kdo: ARCHIVÁŘ
@@ -29,6 +41,9 @@ kap-1:
     - src: assets/dejiny/rebecca-hologram.webp
       popisek: 3. 5. 2075 · ranní zprávy
       zdroj: Obrázek z comm-linku RSI · © Cloud Imperium Games
+    - src: assets/dejiny/rebecca-denik.webp
+      popisek: Rebeccin deník · 2075
+      zdroj: Ilustrační obrázek
   - kdo: ARCHIVÁŘ
     text: Jejím otcem byl doktor Scott Childress, hlavní inženýr společnosti Roberts Space Industries. Firmu založil v roce 2038 vynálezce Chris Roberts. Slovo vesmír v jejím názvu bylo dlouho jen přáním. Prvním výrobkem byl úsporný měnič baterií pro auta, pak přišly čističky vody a dokonce chov cvrčků. V roce 2061 narazil Roberts na disertaci čerstvého absolventa o dostupnějších motorech pro kosmické lodě. Probudila v něm dávný sen a jejího autora Scotta Childresse hned přijal. Čtrnáct let nato dokončil se svým týmem první soběstačný kvantový pohon. Loď s ním dosáhla setiny rychlosti světla. Sluneční soustava se najednou zmenšila a lidstvo ji poprvé mohlo prozkoumávat takovou rychlostí. Do té doby byl vesmír místem, kam se vysílaly mise. Po roce 2075 se začal stávat místem, kam se jednou budou stěhovat lidé. Jenže hvězdy, které Scott sliboval své dceři, zatím patřily jen vládám, armádě, velkým korporacím a nejbohatším.
     obrazky:
@@ -65,6 +80,9 @@ kap-1:
     - src: assets/dejiny/mars-krajina.webp
       popisek: Mars · 2125
       zdroj: Obrázek z komunitní wiki · © Cloud Imperium Games
+    - src: assets/dejiny/mars-kolaps.webp
+      popisek: Mars · 13. 9. 2125
+      zdroj: Ilustrační obrázek
     - src: assets/dejiny/mars-tragedie.webp
       popisek: „Atmosféra nevydržela“
       zdroj: Obrázek z Galactapedie · © Cloud Imperium Games
@@ -83,6 +101,9 @@ kap-1:
     - src: assets/dejiny/letka-999.webp
       popisek: 999. zkušební letka
       zdroj: Obrázek z komunitní wiki · © Cloud Imperium Games
+    - src: assets/dejiny/zeus-prvni-let.webp
+      popisek: Nový trup · 19. 3. 2137
+      zdroj: Ilustrační obrázek
     - src: assets/dejiny/zeus-reklama.webp
       popisek: RSI Zeus · 2140
       zdroj: Obrázek z Galactapedie · © Cloud Imperium Games
@@ -94,6 +115,9 @@ kap-1:
     - src: assets/dejiny/port-renatus.webp
       popisek: Port Renatus · Mars
       zdroj: Obrázek z komunitní wiki · © Cloud Imperium Games
+    - src: assets/dejiny/nguyen-pomnik.webp
+      popisek: Senátor Stephen Nguyen
+      zdroj: Ilustrační obrázek
   - kdo: ARCHIVÁŘ
     text: Téhož roku se na Marsu narodila Abeni Okon, první člověk, který přišel na svět mimo Zemi. Lidstvo nevstupovalo do vesmíru jako nepřemožitelný druh, který všechno zvládne napoprvé. Učilo se pokusem, omylem a někdy katastrofou. Mars proto nebyl jen technický úspěch. Byl důkazem, že lidé dokázali po největší katastrofě svého kosmického věku projekt nezahodit, ale přestavět ho. Scott Childress se toho nedožil. Zemřel už v roce 2121. Hvězdy, které sliboval své dceři, však byly konečně na dosah. Lidé měli kvantové lodě, druhou obyvatelnou planetu a techniku, která dokázala měnit celé světy. A přesto pořád nedokázali opustit Sluneční soustavu. A na okraji Sluneční soustavy už čekalo něco, co nikdo nedokázal vysvětlit.
 kap-2:
