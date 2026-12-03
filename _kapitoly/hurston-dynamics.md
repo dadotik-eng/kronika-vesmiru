@@ -233,6 +233,23 @@ obrazek:
   vyska: 612
   alt: Logo Hurston Dynamics
   popisek: Hurston Dynamics · © Cloud Imperium Games
+dabing:
+  - veta: "Říká se, že kdykoli v impériu padne výstřel, "
+    v: "[vážně] Říká se, že kdykoli v impériu padne výstřel, je dost možné, že za ním stojí Herston."
+  - veta: "Solomonova matka Janice Delong kdysi založila"
+    v: "[smutně] Solomonova matka Janice Delong kdysi založila úspěšnou firmu, ale po její smrti z ní rodina nedostala nic, a Solomon si přísahal, že jeho rodina bude vždy zajištěná."
+  - veta: "Kritici ji srovnávají s mzdovým otroctvím, úř"
+    v: "[vážně] Kritici ji srovnávají s mzdovým otroctvím, úřady, které s firmou spolupracují, ji ale považují za legální."
+  - veta: "Firma ustoupila."
+    v: "[pauza] Firma ustoupila."
+  - veta: "V roce 2883 zemřel Chesterfield a vedení přev"
+    v: "[smutně] V roce 2883 zemřel Česterfíld a vedení převzala Magda."
+  - veta: "A na konec jedna konspirace."
+    v: "[pauza] A na konec jedna konspirace."
+  - veta: "Mnozí čekají, že firma jednou představí zcela"
+    v: "[vážně] Mnozí čekají, že firma jednou představí zcela nový typ zbraně na antihmotu – a ten by mohl změnit poměr sil mezi piloty i průběh války s Vandúly."
+  - veta: "Vyhrává ten, kdo vypráví."
+    v: "[pauza] Vyhrává ten, kdo vypráví."
 ---
 Říká se, že kdykoli v impériu padne výstřel, je dost možné, že za ním stojí Hurston. Hurston Dynamics je dnes největším výrobcem standardních hlavic pro armádní zakázky a třetím největším zpracovatelem surovin pro antihmotu. Je to také jedna z nejstarších nepřetržitě fungujících rodinných firem v impériu a jedna z mála, které patří celá planeta.
 

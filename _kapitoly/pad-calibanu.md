@@ -131,6 +131,15 @@ zdroje:
   nazev: Caliban System
   url: https://robertsspaceindustries.com/galactapedia/article/0jGyPQ1r5m-caliban-system
   hash: 3682f1bf57bb2eae538e76dbfaf60c305f11f638980f1d343741a4a5737c84bd
+dabing:
+  - veta: "Polohu soustavy Caliban prodala vládě roku 23"
+    v: "[vážně] Polohu soustavy Kaliban prodala vládě roku 2341 dopravkyně Ešlí Ghan."
+  - veta: "O šestnáct dní později, 23. července 2884, pa"
+    v: "[vážně] O šestnáct dní později, 23. července 2884, padl Krajon i zbytek systému."
+  - veta: "Obrana se zcela zhroutila."
+    v: "[pauza] Obrana se zcela zhroutila."
+  - veta: "Z místa, kde kdysi žily miliony, zůstalo jen "
+    v: "[pauza] Z místa, kde kdysi žily miliony, zůstalo jen jméno v kronikách a varování pro budoucnost."
 ---
 Polohu soustavy Caliban prodala vládě roku 2341 dopravkyně Ashley Ghan. Klid ale netrval věčně. Od roku 2739 začaly do systému pronikat vanduulské nájezdy. Vanduulové, válečnický mimozemský rod, se tak stali hrozbou, s níž muselo Impérium v Calibanu napříště počítat.
 

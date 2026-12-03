@@ -156,6 +156,15 @@ zdroje:
   typ: Komunitní wiki
   nazev: Goodman
   url: https://starcitizen.tools/Goodman
+dabing:
+  - veta: "Osm lidí na palubě."
+    v: "[vážně] Osm lidí na palubě."
+  - veta: "Nebyla sama."
+    v: "[pauza] Nebyla sama."
+  - veta: "Dnes stojí vrak v Mōhio Museum."
+    v: "[pauza] Dnes stojí vrak v Mōhio Museum."
+  - veta: "Vesmír je má radši rozpitvané."
+    v: "[pauza] Vesmír je má radši rozpitvané."
 ---
 
 Osm lidí na palubě. Obyčejný náklad. Obyčejná trasa k orbitální platformě někde u Neptunu. Srpen roku 2262 nevěstil nákladní lodi Goodman nic zvláštního.
