@@ -17,7 +17,7 @@ body{background:var(--night);color:var(--text);font:400 19px/1.5 var(--body);ove
 button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
 canvas{position:fixed;inset:0;width:100%;height:100%;display:block;transition:opacity .32s}
-.app{position:fixed;inset:0;display:grid;grid-template-rows:auto 1fr auto}
+.app{position:fixed;inset:0;display:grid;grid-template-rows:auto 1fr auto}.app>.stage{grid-row:-3}.app>.ctl{grid-row:-2}
 .lab{font:600 15px/1.3 var(--label);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0}
 .top{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:16px clamp(16px,6vw,84px);font:600 16px/1 var(--label);letter-spacing:.12em;text-transform:uppercase}
 .top nav{display:flex;gap:clamp(12px,2.2vw,28px);flex-wrap:wrap}
@@ -1967,10 +1967,12 @@ setInterval(()=>{for(const k in VIDC){const v=VIDC[k];if(k!==vidAkt&&!v.paused){
 function img(t,cx,cy,R){const o=vis.o,e=E0(t);let im=obrazek(o.src||'');if(!im.complete||!im.naturalWidth){smallText('načítám obrázek…',cx,cy,'rgba(191,227,245,.5)');return}
   if(o.vid&&!reduce){const v=videoEl(o.vid);vidAkt=o.vid;if(e<.3&&v.currentTime>.2){try{v.currentTime=0}catch(_){}}if(v.paused&&!v.ended&&e<6){const p=v.play();if(p&&p.catch)p.catch(()=>{})}if(v.readyState>=2&&v.videoWidth)im={naturalWidth:v.videoWidth,naturalHeight:v.videoHeight,_v:v}}
   const src=im._v||im;
-  const m=W<=800,ar=im.naturalWidth/im.naturalHeight,maxW=m?W*.9:Math.min(R*1.95,W*.42),maxH=m?R*1.9:R*1.6;let w=maxW,h=w/ar;if(h>maxH){h=maxH;w=h*ar}
-  if(!m)cx=Math.min(cx+R*.12,W-w/2-16);const l=cx-w/2,tp=cy-h/2,gx=o.gx??.5,gy=o.gy??.5,k=reduce?1:cl(e/22),z=1+.09*k,fade=cl(e/.8);
+  /* Desktop: obrázek přes celou plochu (filmově), vlevo ztmavený pod textem. o.box = starý rámeček. Mobil: na celou šířku. */
+  const m=W<=800,ar=im.naturalWidth/im.naturalHeight,full=!m&&!o.box,maxW=m?W:Math.min(R*1.95,W*.42),maxH=m?R*2.3:R*1.6;let w=maxW,h=w/ar;if(h>maxH){h=maxH;w=h*ar}
+  if(full){w=W;h=H}else if(!m)cx=Math.min(cx+R*.12,W-w/2-16);const l=full?0:cx-w/2,tp=full?0:cy-h/2,gx=o.gx??.5,gy=o.gy??.5,k=reduce?1:cl(e/22),z=1+.09*k,fade=cl(e/.8);
   x.save();x.globalAlpha=fade;x.beginPath();x.rect(l,tp,w,h);x.clip();
-  const iw=w*z,ih=h*z,ix=l-(iw-w)*gx,iy=tp-(ih-h)*gy;x.drawImage(src,ix,iy,iw,ih);
+  let bw=w,bh=h;if(full){if(W/H>ar){bw=W;bh=W/ar}else{bh=H;bw=H*ar}}
+  const iw=bw*z,ih=bh*z,ix=l-(iw-w)*(full?.62:gx),iy=tp-(ih-h)*gy;x.drawImage(src,ix,iy,iw,ih);
   const P=(a,b)=>[ix+a*iw,iy+b*ih],[fx,fy]=P(gx,gy),gr=(o.gr||.12)*iw;
   if(o.fx==='glow'||o.fx==='sparks'||o.fx==='face'){const p=.75+.25*Math.sin(t/180)*Math.sin(t/430),gi=o.fx==='face'?.28:(o.gi??1);const g=x.createRadialGradient(fx,fy,0,fx,fy,gr*1.6);g.addColorStop(0,`rgba(255,240,215,${.55*p*gi})`);g.addColorStop(1,'rgba(255,220,180,0)');x.fillStyle=g;x.fillRect(fx-gr*1.6,fy-gr*1.6,gr*3.2,gr*3.2)}
   if(o.fx==='sparks')for(let i=0;i<26;i++){const ph=((t*.0006+i*.173)%1),a=(o.dir??2.3)+((i*.618)%1-.5)*.9,d=ph*gr*3,px=fx+Math.cos(a)*d,py=fy+Math.sin(a)*d;dot(px,py,1.6*(1-ph)+.4,i%3?'#ffe6c0':COL.amber,(1-ph)*.9)}
@@ -1985,8 +1987,11 @@ function img(t,cx,cy,R){const o=vis.o,e=E0(t);let im=obrazek(o.src||'');if(!im.c
     for(let i=0;i<14;i++){const ph=((t*.00005+i*.173)%1),px=ix+iw*((i*.618+.05)%1),py=iy+ih*(1-ph);dot(px,py,.8+((i*.41)%1),'#f6e2c0',.25*Math.sin(ph*Math.PI))}}
   if(o.fx==='planet'){x.save();x.beginPath();x.arc(fx,fy,gr,0,7);x.clip();const sx=fx-gr*1.6+((t*.012)%(gr*3.2)),g=x.createLinearGradient(sx-gr*.5,0,sx+gr*.5,0);g.addColorStop(0,'rgba(255,255,255,0)');g.addColorStop(.5,'rgba(255,255,255,.12)');g.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=g;x.fillRect(fx-gr,fy-gr,gr*2,gr*2);x.restore();
     const p=.5+.5*Math.sin(t/900),g2=x.createRadialGradient(fx,fy,gr*.95,fx,fy,gr*1.25);g2.addColorStop(0,`rgba(150,210,235,${.25*p})`);g2.addColorStop(1,'rgba(150,210,235,0)');x.fillStyle=g2;x.beginPath();x.arc(fx,fy,gr*1.25,0,7);x.fill()}
-  x.restore();x.globalAlpha=fade;x.strokeStyle='rgba(222,236,246,.35)';x.lineWidth=1;x.strokeRect(l,tp,w,h);x.globalAlpha=1;
-  smallText(o.cap||'Obrázek z Galactapedie · © Cloud Imperium Games',cx,tp+h+18,'rgba(191,227,245,.55)')}
+  if(full){const g=x.createLinearGradient(0,0,W*.7,0);g.addColorStop(0,'rgba(8,26,51,.93)');g.addColorStop(.42,'rgba(8,26,51,.78)');g.addColorStop(1,'rgba(8,26,51,0)');x.fillStyle=g;x.fillRect(0,0,W,H);
+    const b=x.createLinearGradient(0,H*.72,0,H);b.addColorStop(0,'rgba(8,26,51,0)');b.addColorStop(1,'rgba(8,26,51,.85)');x.fillStyle=b;x.fillRect(0,H*.72,W,H*.28);
+    const tg=x.createLinearGradient(0,0,0,H*.14);tg.addColorStop(0,'rgba(8,26,51,.6)');tg.addColorStop(1,'rgba(8,26,51,0)');x.fillStyle=tg;x.fillRect(0,0,W,H*.14)}
+  x.restore();x.globalAlpha=fade;if(!full){x.strokeStyle='rgba(222,236,246,.35)';x.lineWidth=1;x.strokeRect(l,tp,w,h)}x.globalAlpha=1;
+  const cap=o.cap||'Obrázek z Galactapedie · © Cloud Imperium Games';if(full){x.save();x.font='12px system-ui,sans-serif';x.textAlign='right';x.textBaseline='top';x.fillStyle='rgba(191,227,245,.6)';x.fillText(cap,W-18,14);x.restore()}else smallText(cap,cx,tp+h+18,'rgba(191,227,245,.55)')}
 
 /* Loď v kvantovém letu */
 function ship(t,cx,cy,R){const o=vis.o,v=o.fast?.9:.35;x.lineCap='round';
