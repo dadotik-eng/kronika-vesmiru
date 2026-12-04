@@ -7,6 +7,7 @@
   obdobi: usvit
   herni_rok: 2075
   hraj: kap-1
+  titulka: assets/dejiny/mars-kolaps.webp
   zdroje:
   - record_key: galactapedia:R5p68KXk5X
     typ: Galactapedie
@@ -120,6 +121,7 @@
   obdobi: skoky
   herni_rok: 2262
   hraj: kap-2
+  titulka: assets/dejiny/titulka-kap-2.webp
   zdroje:
   - record_key: galactapedia:VyvYkAr7YW
     typ: Galactapedie
@@ -203,6 +205,7 @@
   obdobi: une
   herni_rok: 2380
   hraj: kap-3
+  titulka: assets/dejiny/titulka-kap-3.webp
   zdroje:
   - record_key: galactapedia:R4ZQpY83oO
     typ: Galactapedie
@@ -271,6 +274,7 @@
   obdobi: upe
   herni_rok: 2523
   hraj: kap-4
+  titulka: assets/dejiny/titulka-kap-4.webp
   zdroje:
   - record_key: galactapedia:0QxBjKP2PN
     typ: Galactapedie
@@ -344,6 +348,7 @@
   obdobi: upe
   herni_rok: 2541
   hraj: kap-5
+  titulka: assets/dejiny/titulka-kap-5.webp
   zdroje:
   - record_key: galactapedia:bZwQm3meJM
     typ: Galactapedie
@@ -412,6 +417,7 @@
   obdobi: messerove
   herni_rok: 2547
   hraj: kap-6
+  titulka: assets/dejiny/titulka-kap-6.webp
   zdroje:
   - record_key: galactapedia:V8gJ6ZwGqo
     typ: Galactapedie
@@ -530,6 +536,7 @@
   obdobi: messerove
   herni_rok: 2681
   hraj: kap-7
+  titulka: assets/dejiny/titulka-kap-7.webp
   zdroje:
   - record_key: galactapedia:RL6KLK4ylo
     typ: Galactapedie
@@ -608,6 +615,7 @@
   obdobi: messerove
   herni_rok: 2789
   hraj: kap-8
+  titulka: assets/dejiny/titulka-kap-8.webp
   zdroje:
   - record_key: galactapedia:V8gJQMY9mO
     typ: Galactapedie
@@ -701,6 +709,7 @@
   obdobi: naprava
   herni_rok: 2800
   hraj: kap-9
+  titulka: assets/dejiny/titulka-kap-9.webp
   zdroje:
   - record_key: galactapedia:bZwQBJmZxE
     typ: Galactapedie
@@ -764,6 +773,7 @@
   obdobi: valka
   herni_rok: 2945
   hraj: kap-10
+  titulka: assets/dejiny/titulka-kap-10.webp
   zdroje:
   - record_key: galactapedia:bZkdG98WNE
     typ: Galactapedie

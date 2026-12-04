@@ -12,6 +12,7 @@ popis: Celé vyprávění Hvězdné kroniky k poslechu – prolog, deset kapitol
   <ol class="dejiny-seznam">
     <li class="dej-polozka prolog-polozka" data-scena="prolog" data-vydani="prolog">
       <span class="dej-rim">✦</span>
+      <a class="dej-titulka" href="{{ '/archiv/#prolog' | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ '/assets/dejiny/prolog-trezor-otevreny.webp' | relative_url }}" alt="" loading="lazy"></a>
       <div class="dej-telo">
         <p class="dej-era">Úvod</p>
         <h2>Prolog</h2>
@@ -22,6 +23,7 @@ popis: Celé vyprávění Hvězdné kroniky k poslechu – prolog, deset kapitol
     {% for k in site.data.dejiny %}
     <li class="dej-polozka" data-scena="{{ k.hraj }}" data-vydani="{{ k.hraj }}">
       <span class="dej-rim">{{ k.rim }}</span>
+      {% if k.titulka %}<a class="dej-titulka" href="{{ '/dejiny/' | append: k.hraj | append: '/' | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ k.titulka | prepend: '/' | relative_url }}" alt="" loading="lazy"></a>{% endif %}
       <div class="dej-telo">
         {% assign era = site.data.ery | where: "id", k.obdobi | first %}<p class="dej-era">{{ k.rozpeti }} · {{ era.nazev }}</p>
         <h2><a href="{{ '/dejiny/' | append: k.hraj | append: '/' | relative_url }}">{{ k.title }}</a></h2>
