@@ -1031,3 +1031,12 @@ html.stranka-zamcena main > *, main.stranka-zamcena > :not(.zamceno-panel) { dis
 .yt-pas-nove a { display: block; font-family: var(--display); font-weight: 700; font-size: 1.05rem; line-height: 1.25; color: var(--text); text-decoration: none; }
 .yt-pas-nove a:hover { color: var(--akcent); }
 @media (max-width: 800px) { .domu-prava { order: -1; gap: 1rem; } }
+
+/* Hlasitost hudby v záhlaví */
+.nastroje { position: relative; }
+.hlasitost-pop { position: absolute; top: calc(100% + 8px); right: 40px; z-index: 60; display: none; align-items: center; gap: 10px; padding: 10px 14px; border: 1px solid var(--linka); border-radius: 12px; background: rgba(8,14,26,.96); box-shadow: 0 8px 24px rgba(0,0,0,.45); }
+.hlasitost-pop label { font-family: var(--label); font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--tlumene); white-space: nowrap; }
+.hlasitost-pop input { width: 130px; accent-color: var(--akcent, #f6bd4b); }
+.hlasitost-pop.otevreno, .hlasitost-pop:focus-within { display: flex; }
+@media (hover: hover) { #z-hudba:hover + .hlasitost-pop, .hlasitost-pop:hover { display: flex; } }
+.hlasitost-pop::before { content: ""; position: absolute; left: 0; right: 0; top: -10px; height: 10px; }

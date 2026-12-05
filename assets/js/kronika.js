@@ -83,6 +83,7 @@
   }
   window.kronikaStav = function (s) {
     stav = s;
+    if (typeof podkres !== 'undefined') podkres.prehravac(!!(s && s.playing));
     if (!s || !s.id) return;
     ukaz();
     $('#pb-nazev').textContent = s.label + (s.total ? ' · věta ' + (s.ln + 1) + ' z ' + s.total : '');
@@ -147,11 +148,91 @@
     zv[k].addEventListener('click', function () {
       var on = cist('kv-' + k) === '0';
       ulozit('kv-' + k, on ? '1' : '0'); kreslitZvuk();
+      if (k === 'hudba') podkres.obnov();
       var w = okno(); if (w) try { w.KRONIKA[k](on); } catch (e) {}
     });
   });
-  window.kronikaZvuk = function () { kreslitZvuk(); };
+  /* Hlasitost hudby v záhlaví: na počítači po najetí na notu, na telefonu po klepnutí na notu */
+  var volH = $('#z-hudba-vol'), popH = $('#z-hudba-pop'), popCas = 0;
+  function kreslitHlasitost() { if (!volH) return; var h = parseFloat(cist('kv-vol-hudba')); if (!(h >= 0 && h <= 1)) h = .1; volH.value = Math.round((cist('kv-hudba') === '0' ? 0 : h) * 100); }
+  if (volH) {
+    volH.addEventListener('input', function () {
+      var v = volH.value / 100; ulozit('kv-vol-hudba', v); ulozit('kv-hudba', v > 0 ? '1' : '0'); kreslitZvuk();
+      if (typeof podkres !== 'undefined') podkres.obnov();
+      var w = okno(); if (w) try { w.KRONIKA.hlasitostHudby(v); } catch (e) {}
+      clearTimeout(popCas); popCas = setTimeout(function () { popH.classList.remove('otevreno'); }, 4000);
+    });
+    zv.hudba.addEventListener('click', function () { kreslitHlasitost(); popH.classList.add('otevreno'); clearTimeout(popCas); popCas = setTimeout(function () { popH.classList.remove('otevreno'); }, 4000); });
+    document.addEventListener('pointerdown', function (e) { if (!popH.contains(e.target) && e.target !== zv.hudba && !zv.hudba.contains(e.target)) popH.classList.remove('otevreno'); });
+    kreslitHlasitost();
+  }
+  window.kronikaZvuk = function () { kreslitZvuk(); kreslitHlasitost(); if (typeof podkres !== 'undefined') podkres.obnov(); };
   kreslitZvuk();
+
+  /* ---------- Hudební podkres stránky (když nehraje přehrávač) ----------
+     Tichý generovaný podkres podle záložky. Prohlížeč pustí zvuk až po prvním kliknutí / klávese.
+     Ztlumí se, když hraje přehrávač, když je karta skrytá nebo když je hudba vypnutá. */
+  var podkres = (function () {
+    var NALADY = {
+      klid:  { ch: [[48, 55, 64, 71], [53, 60, 67, 72], [50, 57, 65, 72], [55, 62, 67, 74]], cut: 900, krok: 11, zvon: [76, 79, 83, 86, 88] },
+      objev: { ch: [[49, 56, 63, 70], [51, 58, 65, 72], [48, 55, 62, 70], [53, 60, 65, 72]], cut: 760, krok: 12, zvon: [73, 75, 78, 80, 85] },
+      stin:  { ch: [[41, 48, 53, 60], [42, 49, 54, 61], [41, 48, 53, 60], [39, 46, 51, 58]], cut: 520, krok: 14, zvon: [65, 68, 72] }
+    };
+    var ZALOZKY = { mapa: 'objev', rasy: 'objev', encyklopedie: 'objev', osobnosti: 'stin', 'casova-osa': 'stin' };
+    var ctx = null, hlavni = null, sbernice = null, nal = null, dalsiAkord = 0, dalsiZvon = 0, i = 0, tik = 0, bezi = false, prehravacHraje = false;
+    function hz(m) { return 440 * Math.pow(2, (m - 69) / 12); }
+    function povoleno() { return cist('kv-hudba') !== '0' && !document.hidden && !prehravacHraje; }
+    function hlasitost() { var h = parseFloat(cist('kv-vol-hudba')); if (!(h >= 0 && h <= 1)) h = .1; return .4 * h; }
+    function zalozka() { var p = location.pathname.replace(ZAKLAD, '/').split('/').filter(Boolean)[0] || 'domu'; return ZALOZKY[p] || 'klid'; }
+    function priprav() {
+      if (ctx) return true;
+      ctx = window.__kvCtx; if (!ctx) return false;
+      hlavni = ctx.createGain(); hlavni.gain.value = 0;
+      var zpozdeni = ctx.createDelay(1), zpet = ctx.createGain(), mokro = ctx.createGain();
+      zpozdeni.delayTime.value = .42; zpet.gain.value = .38; mokro.gain.value = .35;
+      hlavni.connect(ctx.destination); hlavni.connect(zpozdeni); zpozdeni.connect(zpet); zpet.connect(zpozdeni); zpozdeni.connect(mokro); mokro.connect(ctx.destination);
+      return true;
+    }
+    function nastavNaladu(jm) {
+      if (nal === NALADY[jm]) return;
+      var t = ctx.currentTime;
+      if (sbernice) { var b = sbernice; b.gain.setTargetAtTime(0, t, 1.2); setTimeout(function () { try { b.disconnect(); } catch (e) {} }, 8000); }
+      sbernice = ctx.createGain(); sbernice.gain.value = 0; sbernice.connect(hlavni); sbernice.gain.setTargetAtTime(1, t, 1.5);
+      nal = NALADY[jm]; i = 0; dalsiAkord = t + .1; dalsiZvon = t + 3;
+    }
+    function planuj() {
+      if (!nal) return;
+      var do_ = ctx.currentTime + 4;
+      while (dalsiAkord < do_) {
+        var c = nal.ch[i++ % nal.ch.length], t = dalsiAkord, d = nal.krok + 6;
+        var f = ctx.createBiquadFilter(); f.type = 'lowpass'; f.frequency.setValueAtTime(nal.cut * .7, t); f.frequency.linearRampToValueAtTime(nal.cut * 1.2, t + d * .5); f.frequency.linearRampToValueAtTime(nal.cut * .7, t + d);
+        var a = ctx.createGain(); a.gain.setValueAtTime(0, t); a.gain.linearRampToValueAtTime(1, t + 4); a.gain.setValueAtTime(1, t + d - 5); a.gain.linearRampToValueAtTime(0, t + d);
+        f.connect(a); a.connect(sbernice);
+        c.forEach(function (n) { [-4, 5].forEach(function (det) { var o = ctx.createOscillator(); o.type = 'triangle'; o.frequency.value = hz(n); o.detune.value = det; var v = ctx.createGain(); v.gain.value = .07; o.connect(v); v.connect(f); o.start(t); o.stop(t + d + .05); }); });
+        dalsiAkord += nal.krok;
+      }
+      while (dalsiZvon < do_) {
+        var tz = dalsiZvon, n = nal.zvon[Math.floor(Math.random() * nal.zvon.length)], o = ctx.createOscillator(), g = ctx.createGain();
+        o.type = 'sine'; o.frequency.value = hz(n); g.gain.setValueAtTime(0, tz); g.gain.linearRampToValueAtTime(.035, tz + .03); g.gain.exponentialRampToValueAtTime(.0005, tz + 4);
+        o.connect(g); g.connect(sbernice); o.start(tz); o.stop(tz + 4.1);
+        dalsiZvon += 6 + Math.random() * 7;
+      }
+    }
+    function obnov() {
+      if (!bezi || !priprav()) return;
+      var on = povoleno(), t = ctx.currentTime;
+      hlavni.gain.setTargetAtTime(on ? hlasitost() : 0, t, on ? 2.5 : .6);
+      if (on) { if (ctx.state === 'suspended') ctx.resume(); nastavNaladu(zalozka()); planuj(); if (!tik) tik = setInterval(function () { if (povoleno()) planuj(); }, 2000); }
+    }
+    function start() { if (bezi) return; bezi = true; obnov(); }
+    ['pointerdown', 'keydown'].forEach(function (ev) { document.addEventListener(ev, function () { odemkni(); start(); }, { once: true, capture: true }); });
+    document.addEventListener('visibilitychange', obnov);
+    document.addEventListener('kronika:stranka', obnov);
+    return {
+      obnov: obnov,
+      prehravac: function (hraje) { if (prehravacHraje === !!hraje) return; prehravacHraje = !!hraje; obnov(); }
+    };
+  })();
 
   /* ---------- Menu na mobilu ---------- */
   var mt = $('#menu-tlacitko'), menu = $('#hlavni-menu');
@@ -205,7 +286,7 @@
         var AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
         if (!ac) { ac = new AC(); sum = ac.createBuffer(1, ac.sampleRate * 2, ac.sampleRate); var d = sum.getChannelData(0); for (var i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; }
         if (ac.state === 'suspended') ac.resume();
-        var hl = parseFloat(cist('kv-vol-hudba')); if (!(hl >= 0 && hl <= 1)) hl = .8;
+        var hl = parseFloat(cist('kv-vol-hudba')); if (!(hl >= 0 && hl <= 1)) hl = .1;
         var t = ac.currentTime + .01, src = ac.createBufferSource(), f = ac.createBiquadFilter(), g = ac.createGain(), D = DOBA / 1000;
         src.buffer = sum; src.loop = true; f.type = 'bandpass'; f.Q.value = 1.4;
         f.frequency.setValueAtTime(180, t); f.frequency.exponentialRampToValueAtTime(5200, t + D * .85); f.frequency.exponentialRampToValueAtTime(260, t + D * 1.5);
