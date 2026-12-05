@@ -154,7 +154,7 @@
   });
   /* Hlasitost hudby v záhlaví: na počítači po najetí na notu, na telefonu po klepnutí na notu */
   var volH = $('#z-hudba-vol'), popH = $('#z-hudba-pop'), popCas = 0;
-  function kreslitHlasitost() { if (!volH) return; var h = parseFloat(cist('kv-vol-hudba')); if (!(h >= 0 && h <= 1)) h = .8; volH.value = Math.round((cist('kv-hudba') === '0' ? 0 : h) * 100); }
+  function kreslitHlasitost() { if (!volH) return; var h = parseFloat(cist('kv-vol-hudba')); if (!(h >= 0 && h <= 1)) h = .1; volH.value = Math.round((cist('kv-hudba') === '0' ? 0 : h) * 100); }
   if (volH) {
     volH.addEventListener('input', function () {
       var v = volH.value / 100; ulozit('kv-vol-hudba', v); ulozit('kv-hudba', v > 0 ? '1' : '0'); kreslitZvuk();
@@ -182,7 +182,7 @@
     var ctx = null, hlavni = null, sbernice = null, nal = null, dalsiAkord = 0, dalsiZvon = 0, i = 0, tik = 0, bezi = false, prehravacHraje = false;
     function hz(m) { return 440 * Math.pow(2, (m - 69) / 12); }
     function povoleno() { return cist('kv-hudba') !== '0' && !document.hidden && !prehravacHraje; }
-    function hlasitost() { var h = parseFloat(cist('kv-vol-hudba')); if (!(h >= 0 && h <= 1)) h = .8; return .22 * h; }
+    function hlasitost() { var h = parseFloat(cist('kv-vol-hudba')); if (!(h >= 0 && h <= 1)) h = .1; return .4 * h; }
     function zalozka() { var p = location.pathname.replace(ZAKLAD, '/').split('/').filter(Boolean)[0] || 'domu'; return ZALOZKY[p] || 'klid'; }
     function priprav() {
       if (ctx) return true;
@@ -286,7 +286,7 @@
         var AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
         if (!ac) { ac = new AC(); sum = ac.createBuffer(1, ac.sampleRate * 2, ac.sampleRate); var d = sum.getChannelData(0); for (var i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; }
         if (ac.state === 'suspended') ac.resume();
-        var hl = parseFloat(cist('kv-vol-hudba')); if (!(hl >= 0 && hl <= 1)) hl = .8;
+        var hl = parseFloat(cist('kv-vol-hudba')); if (!(hl >= 0 && hl <= 1)) hl = .1;
         var t = ac.currentTime + .01, src = ac.createBufferSource(), f = ac.createBiquadFilter(), g = ac.createGain(), D = DOBA / 1000;
         src.buffer = sum; src.loop = true; f.type = 'bandpass'; f.Q.value = 1.4;
         f.frequency.setValueAtTime(180, t); f.frequency.exponentialRampToValueAtTime(5200, t + D * .85); f.frequency.exponentialRampToValueAtTime(260, t + D * 1.5);
