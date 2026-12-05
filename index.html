@@ -40,6 +40,13 @@ sekce: domu
   <a class="tlacitko plne male yt-odebirat" href="{{ yt }}?sub_confirmation=1" target="_blank" rel="noopener">Odebírat kanál</a>
   <p class="yt-pas-nove"><span class="nadtitul">Nejnovější díl na YouTube</span>{% if ytv.url %}<a href="{{ ytv.url }}" target="_blank" rel="noopener">{{ ytv.nazev }} →</a>{% else %}<a href="{{ yt }}" target="_blank" rel="noopener">První díl už brzy – sleduj kanál →</a>{% endif %}</p>
 </div>
+  {%- if site.socialni_site.kofi and site.socialni_site.kofi != "" %}
+  <div class="kofi-pas">
+    <span class="kofi-ikona" aria-hidden="true">☕</span>
+    <span class="kofi-text"><span class="nadtitul">Líbí se ti Kronika?</span><span class="kofi-hlavni">Je a zůstane zdarma – podpoř ji kafem</span></span>
+    <a class="tlacitko plne male" href="{{ site.socialni_site.kofi }}" target="_blank" rel="noopener">Podpořit na Ko-fi</a>
+  </div>
+  {%- endif %}
   <div class="domu-kolaz">
     <a class="dk dk2" href="{{ osoba_akari.url | relative_url }}"><img src="{{ '/assets/osoby/terrence-akari.webp' | relative_url }}" alt="" width="960" height="540"><span><b>{{ osoba_akari.jmeno }}</b>vyjednal mír s Xi’any</span></a>
     <a class="dk dk1" href="{{ osoba_ivar.url | relative_url }}"><img src="{{ '/assets/osoby/ivar-messer-i.webp' | relative_url }}" alt="" width="960" height="540" fetchpriority="high"><span><b>Ivar Messer I.</b>2546 · první imperátor</span></a>
