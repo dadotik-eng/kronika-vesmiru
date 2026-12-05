@@ -152,7 +152,21 @@
       var w = okno(); if (w) try { w.KRONIKA[k](on); } catch (e) {}
     });
   });
-  window.kronikaZvuk = function () { kreslitZvuk(); };
+  /* Hlasitost hudby v záhlaví: na počítači po najetí na notu, na telefonu po klepnutí na notu */
+  var volH = $('#z-hudba-vol'), popH = $('#z-hudba-pop'), popCas = 0;
+  function kreslitHlasitost() { if (!volH) return; var h = parseFloat(cist('kv-vol-hudba')); if (!(h >= 0 && h <= 1)) h = .8; volH.value = Math.round((cist('kv-hudba') === '0' ? 0 : h) * 100); }
+  if (volH) {
+    volH.addEventListener('input', function () {
+      var v = volH.value / 100; ulozit('kv-vol-hudba', v); ulozit('kv-hudba', v > 0 ? '1' : '0'); kreslitZvuk();
+      if (typeof podkres !== 'undefined') podkres.obnov();
+      var w = okno(); if (w) try { w.KRONIKA.hlasitostHudby(v); } catch (e) {}
+      clearTimeout(popCas); popCas = setTimeout(function () { popH.classList.remove('otevreno'); }, 4000);
+    });
+    zv.hudba.addEventListener('click', function () { kreslitHlasitost(); popH.classList.add('otevreno'); clearTimeout(popCas); popCas = setTimeout(function () { popH.classList.remove('otevreno'); }, 4000); });
+    document.addEventListener('pointerdown', function (e) { if (!popH.contains(e.target) && e.target !== zv.hudba && !zv.hudba.contains(e.target)) popH.classList.remove('otevreno'); });
+    kreslitHlasitost();
+  }
+  window.kronikaZvuk = function () { kreslitZvuk(); kreslitHlasitost(); if (typeof podkres !== 'undefined') podkres.obnov(); };
   kreslitZvuk();
 
   /* ---------- Hudební podkres stránky (když nehraje přehrávač) ----------

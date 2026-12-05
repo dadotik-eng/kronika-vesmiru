@@ -435,7 +435,7 @@ $('#share').onclick=e=>{if(sc<0)return;const u=location.origin+location.pathname
   try{(HOST.navigator.clipboard||navigator.clipboard).writeText(u).then(ok,()=>prompt('Odkaz na tuto větu:',u))}catch(err){prompt('Odkaz na tuto větu:',u)}};
 if(EMBED){const z=$('#zmensit');z.hidden=false;z.onclick=()=>{const b=HOST.document.getElementById('pf-zmensit');if(b)b.click()}}
 /* Ovládání z hlavního webu (přehrávač vložený do stránky) */
-window.KRONIKA={play:(id,l)=>{if(idx(id)>=0){go(id,l||0);return true}
+window.KRONIKA={hlasitostHudby:v=>{VOLM=Math.max(0,Math.min(1,v));musicOn=VOLM>0;setVol()},play:(id,l)=>{if(idx(id)>=0){go(id,l||0);return true}
   /* kapitoly od bota se načítají později – počkat na ně */
   if(/^(web|osoba)-/.test(id)&&typeof webReady!=='undefined')return webReady.then(()=>{if(idx(id)<0)return false;go(id,l||0);return true});return false},toggle:()=>{if(sc>=0)toggle()},pause:()=>{if(playing)toggle()},
   stop:()=>{stopScene();hub()},nav:h=>{location.hash=h},hudba:on=>hudba(!!on),hlas:on=>hlas(!!on),zvuk:()=>({musicOn,voiceOn,VOLM,VOLV}),stav:()=>stav(),fit:()=>{fit();placeNodes()}};
