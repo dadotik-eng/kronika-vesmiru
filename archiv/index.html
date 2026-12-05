@@ -650,7 +650,7 @@ function dawn(t,cx,cy,R){const e=E0(t),k=cl(e/4),pr=R*1.6,py=cy+R*1.75;
   const rim=x.createLinearGradient(0,py-pr,0,py-pr+R*.1);rim.addColorStop(0,`rgba(150,210,235,${.6*k+.2})`);rim.addColorStop(1,'rgba(150,210,235,0)');x.strokeStyle=rim;x.lineWidth=3;x.beginPath();x.arc(cx,py,pr,Math.PI*1.12,Math.PI*1.88);x.stroke();
   for(let i=0;i<60;i++){const a=Math.PI*1.18+((i*.618)%1)*Math.PI*.64,d=pr*(.9+((i*.37)%1)*.08),px=cx+Math.cos(a)*d,py2=py+Math.sin(a)*d,on=cl(e*1.2-((i*.29)%1)*3);if(on>0)dot(px,py2,1.2+((i*.53)%1),COL.amber,on*(.5+.4*Math.sin(t/300+i)))}}
 
-/* Dětská kresba pastelkami: Země, tečkovaná dráha, raketa, Měsíc a hvězdy se postupně kreslí na papír */
+/* Dětská kresba pastelkami: Země, dráha a raketa už jsou nakreslené, pak se pomalu dokreslí Měsíc a hvězdy */
 function kresba(t,cx,cy,R){if(W>800)cx+=R*.2;const e=E0(t),w=R*1.75,h=R*1.2,l=cx-w/2,tp=cy-h/2;
   if(!kresba.S){const S=[],P=(a,b)=>[a,b],circ=(x0,y0,r,n,a0)=>{const p=[];for(let i=0;i<=n;i++){const a=(a0||0)+i/n*Math.PI*2;p.push(P(x0+Math.cos(a)*r,y0+Math.sin(a)*r*.96))}return p},
     star=(x0,y0,r)=>{const p=[];for(let i=0;i<=10;i++){const a=-Math.PI/2+i*Math.PI/5,rr=i%2?r*.45:r;p.push(P(x0+Math.cos(a)*rr,y0+Math.sin(a)*rr))}return p};
@@ -661,8 +661,8 @@ function kresba(t,cx,cy,R){if(W>800)cx+=R*.2;const e=E0(t),w=R*1.75,h=R*1.2,l=cx
     S.push({p:[P(.495,.445),P(.45,.5),P(.49,.47),P(.46,.53),P(.515,.465)],c:'#f29a1e',w:3.6});
     S.push({p:circ(.86,.17,.09,22),c:'#c9a227',w:3.2});S.push({p:circ(.84,.15,.015,8),c:'#a8892a',w:2});S.push({p:circ(.89,.2,.012,8),c:'#a8892a',w:2});
     [[.12,.14,.05],[.38,.1,.035],[.66,.08,.04],[.95,.45,.035],[.3,.32,.03],[.75,.55,.04],[.08,.42,.03]].forEach(a=>S.push({p:star(...a),c:'#e0b400',w:2.8,star:1}));
-    let L=0;S.forEach(s=>{s.len=0;for(let i=1;i<s.p.length;i++)s.len+=Math.hypot(s.p[i][0]-s.p[i-1][0],s.p[i][1]-s.p[i-1][1]);s.a=L;L+=s.len+.04});kresba.S=S;kresba.L=L}
-  const S=kresba.S,pr=reduce?kresba.L:Math.min(kresba.L,e*1.05),X=v=>l+w*(.04+v*.92),Y=v=>tp+h*(.05+v*.9),k=R/100;
+    let L=0;S.forEach(s=>{s.len=0;for(let i=1;i<s.p.length;i++)s.len+=Math.hypot(s.p[i][0]-s.p[i-1][0],s.p[i][1]-s.p[i-1][1]);s.a=L;L+=s.len+.04});kresba.S=S;kresba.L=L;kresba.L0=S[10].a}
+  const S=kresba.S,pr=reduce?kresba.L:Math.min(kresba.L,kresba.L0+e*.42),X=v=>l+w*(.04+v*.92),Y=v=>tp+h*(.05+v*.9),k=R/100;
   x.save();x.translate(cx,cy);x.rotate(.035);x.translate(-cx,-cy);x.shadowColor='rgba(0,0,0,.45)';x.shadowBlur=18;x.fillStyle='rgba(246,242,230,.96)';x.fillRect(l,tp,w,h);x.shadowBlur=0;
   x.lineCap='round';x.lineJoin='round';let tip=null;
   S.forEach((s,si)=>{let rem=pr-s.a;if(rem<=0)return;x.strokeStyle=s.c;x.setLineDash(s.dash?[2*k,7*k]:[]);
