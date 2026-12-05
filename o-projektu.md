@@ -26,7 +26,7 @@ Roky v kapitolách jsou herní letopočty (například 2884). Comm-Linky RSI maj
 
 ## Podpořit Kroniku {#podpora}
 
-Kronika je a zůstane **celá zdarma** – nic se tu neschovává za platbu. Každý příběh ale něco stojí: doménu, namlouvání hlasem i nástroje, se kterými kronika vzniká. Když se ti líbí, můžeš Archiváři poslat kafe – pomůžeš tím k dalším příběhům:
+Kronika je a zůstane **celá zdarma** – nic se tu neschovává za platbu. Každý příběh ale něco stojí: doménu, namlouvání hlasem i nástroje, se kterými kronika vzniká. Když tě kronika baví, můžeš přispět na kafe – pomůžeš, ať přibývají další příběhy:
 
 <p class="podpora-tlacitka"><a class="tlacitko plne" href="{{ site.socialni_site.kofi }}" target="_blank" rel="noopener">{% include ikona-kafe.html %} Podpořit na Ko-fi</a> <a class="tlacitko" href="{{ site.socialni_site.youtube }}?sub_confirmation=1" target="_blank" rel="noopener">Odebírat YouTube kanál</a></p>
 
