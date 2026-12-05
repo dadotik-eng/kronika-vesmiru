@@ -42,8 +42,8 @@ sekce: domu
 </div>
   {%- if site.socialni_site.kofi and site.socialni_site.kofi != "" %}
   <div class="kofi-pas">
-    <span class="kofi-ikona" aria-hidden="true">☕</span>
-    <span class="kofi-text"><span class="nadtitul">Líbí se ti Kronika?</span><span class="kofi-hlavni">Je a zůstane zdarma – podpoř ji kafem</span></span>
+    <span class="kofi-ikona">{% include ikona-kafe.html velikost=30 %}</span>
+    <span class="kofi-text"><span class="nadtitul">Kronika je zdarma pro všechny</span><span class="kofi-hlavni">Pošli Archiváři kafe na další příběhy</span></span>
     <a class="tlacitko plne male" href="{{ site.socialni_site.kofi }}" target="_blank" rel="noopener">Podpořit na Ko-fi</a>
   </div>
   {%- endif %}
