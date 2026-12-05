@@ -24,6 +24,14 @@ Když se prameny rozcházejí, kronika to přizná a uvede obě verze.
 
 Roky v kapitolách jsou herní letopočty (například 2884). Comm-Linky RSI mají i skutečné datum vydání – to se jako rok události nikdy nepoužívá.
 
+## Podpořit Kroniku {#podpora}
+
+Kronika je a zůstane **celá zdarma** – nic se tu neschovává za platbu. Pokud se ti líbí a chceš pomoct s provozem (doména, namlouvání hlasem, nástroje AI), můžeš přispět na kafe:
+
+<p class="podpora-tlacitka"><a class="tlacitko plne" href="{{ site.socialni_site.kofi }}" target="_blank" rel="noopener">☕ Podpořit na Ko-fi</a> <a class="tlacitko" href="{{ site.socialni_site.youtube }}?sub_confirmation=1" target="_blank" rel="noopener">Odebírat YouTube kanál</a></p>
+
+Stejně cenné je, když kronika poputuje dál – sdílej příběh, který tě bavil, nebo odebírej kanál na YouTube. Díky!
+
 ## Upozornění
 
 Hvězdná kronika není spojena s Cloud Imperium Games ani jimi schválena. Star Citizen®, Squadron 42®, Roberts Space Industries® a RSI® jsou ochranné známky Cloud Imperium Rights LLC.
