@@ -1044,3 +1044,12 @@ html.stranka-zamcena main > *, main.stranka-zamcena > :not(.zamceno-panel) { dis
 /* Podpora projektu (Ko-fi) */
 .podpora-tlacitka { display: flex; flex-wrap: wrap; gap: 12px; margin: 18px 0; }
 .pat-podpora { color: var(--akcent, #f6bd4b); }
+
+/* Ko-fi pás pod YouTube na úvodní stránce */
+.kofi-pas { display: flex; align-items: center; gap: .9rem; margin-top: -.8rem; padding: .7rem 1rem; border: 1px solid var(--linka); border-radius: 6px; background: rgba(5,12,26,.6); }
+.kofi-ikona { font-size: 1.6rem; line-height: 1; }
+.kofi-text { flex: 1; min-width: 0; }
+.kofi-text .nadtitul { display: block; margin: 0 0 .15rem; font-size: .85rem; }
+.kofi-hlavni { display: block; font-family: var(--display); font-weight: 700; font-size: 1rem; line-height: 1.25; color: var(--text); }
+.kofi-pas .tlacitko { flex: none; white-space: nowrap; }
+@media (max-width: 480px) { .kofi-pas { flex-wrap: wrap; } .kofi-pas .tlacitko { width: 100%; text-align: center; } }
