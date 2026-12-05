@@ -1040,3 +1040,7 @@ html.stranka-zamcena main > *, main.stranka-zamcena > :not(.zamceno-panel) { dis
 .hlasitost-pop.otevreno, .hlasitost-pop:focus-within { display: flex; }
 @media (hover: hover) { #z-hudba:hover + .hlasitost-pop, .hlasitost-pop:hover { display: flex; } }
 .hlasitost-pop::before { content: ""; position: absolute; left: 0; right: 0; top: -10px; height: 10px; }
+
+/* Podpora projektu (Ko-fi) */
+.podpora-tlacitka { display: flex; flex-wrap: wrap; gap: 12px; margin: 18px 0; }
+.pat-podpora { color: var(--akcent, #f6bd4b); }
