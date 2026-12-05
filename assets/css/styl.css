@@ -440,6 +440,10 @@ html.prehravac-otevreny { overflow: hidden; }
 .dej-titulka img { width: 100%; height: 100%; object-fit: cover; object-position: 70% 50%; display: block; animation: titulka-pohyb 26s ease-in-out infinite alternate; transition: filter .4s; }
 .dej-titulka::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(8,26,51,.96) 0%, rgba(8,26,51,.88) 38%, rgba(8,26,51,.35) 70%, rgba(8,26,51,.15) 100%); }
 .dej-polozka:hover .dej-titulka img { filter: brightness(1.15) saturate(1.1); }
+/* Klik kamkoli na kartu (i na text) otevře kapitolu / prolog; odkazy a tlačítka v textu fungují dál */
+.dej-polozka:has(.dej-titulka) { cursor: pointer; }
+.dej-polozka:has(.dej-titulka) .dej-telo, .dej-polozka:has(.dej-titulka) .dej-rim { pointer-events: none; }
+.dej-polozka:has(.dej-titulka) .dej-telo a { pointer-events: auto; }
 @keyframes titulka-pohyb { from { transform: scale(1.02) translateX(0); } to { transform: scale(1.12) translateX(-2%); } }
 .kapitola-titulka .kt-ram { overflow: hidden; border-radius: 4px; }
 .kapitola-titulka img { display: block; width: 100%; height: auto; }
