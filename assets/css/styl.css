@@ -1047,7 +1047,7 @@ html.stranka-zamcena main > *, main.stranka-zamcena > :not(.zamceno-panel) { dis
 
 /* Ko-fi pás pod YouTube na úvodní stránce */
 .kofi-pas { display: flex; align-items: center; gap: .9rem; margin-top: -.8rem; padding: .7rem 1rem; border: 1px solid var(--linka); border-radius: 6px; background: rgba(5,12,26,.6); }
-.kofi-ikona { font-size: 1.6rem; line-height: 1; }
+.kofi-ikona { display: grid; place-items: center; width: 44px; height: 44px; flex: none; border: 1px solid var(--linka); border-radius: 50%; color: var(--akcent); }
 .kofi-text { flex: 1; min-width: 0; }
 .kofi-text .nadtitul { display: block; margin: 0 0 .15rem; font-size: .85rem; }
 .kofi-hlavni { display: block; font-family: var(--display); font-weight: 700; font-size: 1rem; line-height: 1.25; color: var(--text); }
@@ -1057,3 +1057,6 @@ html.stranka-zamcena main > *, main.stranka-zamcena > :not(.zamceno-panel) { dis
 .kofi-panel { margin: 1rem 0 1.4rem; padding: 1rem 1.2rem; border: 1px dashed var(--linka); border-radius: 6px; }
 .kofi-panel p { margin: 0 0 .8rem; color: var(--tlumene); }
 .kofi-ramec { display: block; width: 100%; max-width: 460px; border: none; border-radius: 8px; background: #f9f9f9; padding: 4px; }
+
+.ikona-kafe { display: inline-block; vertical-align: -0.2em; }
+.tlacitko .ikona-kafe { margin-right: .35em; }
