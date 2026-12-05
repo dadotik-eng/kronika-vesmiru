@@ -6,10 +6,6 @@ prolog:
   odstavce:
   - kdo: ARCHIVÁŘ
     text: Dvě a půl století se dějiny psaly na rozkaz.
-    obrazky:
-    - src: assets/dejiny/prolog-trezor-zavreny.webp
-      popisek: Rod Messerů · 2546–2792
-      zdroj: Ilustrační obrázek
   - kdo: ARCHIVÁŘ
     text: Messerové je přepisovali. Korporace si je kupovaly. Vanduulové je pálili.
   - kdo: ARCHIVÁŘ
@@ -20,10 +16,6 @@ prolog:
       zdroj: Ilustrační obrázek
   - kdo: ARCHIVÁŘ
     text: Jsem archivář. Mým úkolem je říct vám, co se skutečně stalo.
-    obrazky:
-    - src: assets/dejiny/prolog-datove-jadro.webp
-      popisek: Archivář
-      zdroj: Ilustrační obrázek
   - kdo: ARCHIVÁŘ
     text: Čeká nás osm set osmdesát jedna let. Od prvního kvantového pohonu až po válku, která trvá dodnes.
   - kdo: ARCHIVÁŘ
