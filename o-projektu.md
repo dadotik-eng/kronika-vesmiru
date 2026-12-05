@@ -30,6 +30,23 @@ Kronika je a zůstane **celá zdarma** – nic se tu neschovává za platbu. Pok
 
 <p class="podpora-tlacitka"><a class="tlacitko plne" href="{{ site.socialni_site.kofi }}" target="_blank" rel="noopener">☕ Podpořit na Ko-fi</a> <a class="tlacitko" href="{{ site.socialni_site.youtube }}?sub_confirmation=1" target="_blank" rel="noopener">Odebírat YouTube kanál</a></p>
 
+<div class="kofi-panel" id="kofi-panel">
+  <p>Přispět jde i přímo tady, bez odchodu z kroniky. Platební panel Ko-fi se načte až po kliknutí (do té doby k Ko-fi nic neodchází).</p>
+  <button type="button" class="tlacitko" id="kofi-nacist">Zobrazit platební panel Ko-fi</button>
+</div>
+<script>
+(function () {
+  var b = document.getElementById('kofi-nacist'); if (!b) return;
+  b.addEventListener('click', function () {
+    var f = document.createElement('iframe');
+    f.src = '{{ site.socialni_site.kofi }}/?hidefeed=true&widget=true&embed=true';
+    f.title = 'Podpořit Hvězdnou kroniku na Ko-fi'; f.height = '712'; f.loading = 'lazy';
+    f.className = 'kofi-ramec';
+    var p = document.getElementById('kofi-panel'); p.innerHTML = ''; p.appendChild(f);
+  });
+})();
+</script>
+
 Stejně cenné je, když kronika poputuje dál – sdílej příběh, který tě bavil, nebo odebírej kanál na YouTube. Díky!
 
 ## Upozornění
