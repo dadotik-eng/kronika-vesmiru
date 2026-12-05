@@ -80,6 +80,10 @@ kap-1:
       zdroj: Obrázek z Galactapedie · © Cloud Imperium Games
   - kdo: ARCHIVÁŘ
     text: Prezidentka zmínila možnost mezinárodní komise a mrtvé nazvala hrdiny Marsu, kteří zemřeli, když posouvali lidstvo vpřed. Tragédie ale znovu rozdmýchala staré spory o to, zda má terraformace vůbec smysl. Otázka, kterou Hannigan Terrell položil o dvanáct let dřív, najednou nezněla jako přehnaná opatrnost. Vlna veřejného odporu zastavila vývoj terraformace na dvacet let. Celá pravda přitom vyšla najevo až mnohem později. Teprve po zhruba deseti letech novinářského pátrání vláda připustila, že na tragédii mohla mít podíl porucha umělé inteligence, která terraformaci řídila. To už ale nikoho nezajímalo. Byl to jeden z omylů, které lidstvo postupně odradily od myslících strojů.
+    obrazky:
+    - src: assets/dejiny/mars-opustene-procesory.webp
+      popisek: Terraformace stojí
+      zdroj: Ilustrační obrázek
   - kdo: ARCHIVÁŘ
     text: Mezitím rostl zájem o kvantový pohon pro obyčejné lidi. Ve třicátých letech postavila RSI prototyp první lodi pro běžné zákazníky. Jmenovala se Zeus. Zkušební lety ale odhalovaly problémy s pevností trupu. 23. června 2136 se jeden z letů vysílal živě do celého světa. Když loď opouštěla zemskou atmosféru, trup se roztrhl. Zeus se rozpadl a zkušební pilot zahynul. Jedenáct let po Marsu lidé znovu viděli, jakou cenu má pokrok, a nadšení z levného létání vystřídal strach. Zoufalá RSI se obrátila na námořnictvo a na pilotku Michelle Saleno, prvního člověka, který s kvantovým pohonem doletěl za oběžnou dráhu Jupiteru. Přesvědčila námořnictvo, aby založilo 999. zkušební letku pro testování nejmodernějších lodí, a ta pomohla Zeus vyladit. Saleno a její piloti pak celý rok trvali na změnách. Dokud RSI trup nepřepracuje, nikdo z nich do lodi nesedne. RSI nakonec trup úplně přestavěla a 19. března 2137 Saleno v nové lodi poprvé vzlétla. V roce 2140 se Zeus dostal na trh jako první loď s kvantovým
       pohonem, kterou si mohl koupit i běžný člověk. Hvězdy už nepatřily jen vládám. Vesmír přestal být výlučně státním projektem. Stal se součástí života civilistů.
@@ -87,6 +91,9 @@ kap-1:
     - src: assets/dejiny/zeus.webp
       popisek: RSI Zeus
       zdroj: Obrázek z komunitní wiki · © Cloud Imperium Games
+    - src: assets/dejiny/zeus-trhani.webp
+      popisek: Zeus · 23. 6. 2136
+      zdroj: Ilustrační obrázek
     - src: assets/dejiny/michelle-saleno.webp
       popisek: Michelle Saleno
       zdroj: Obrázek z Galactapedie · © Cloud Imperium Games
