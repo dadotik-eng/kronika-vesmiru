@@ -1082,6 +1082,6 @@ html.stranka-zamcena main > *, main.stranka-zamcena > :not(.zamceno-panel) { dis
   .yt-siroky { flex-wrap: wrap; gap: .9rem; }
   .yts-obr { width: 100%; }
   .yts-obr img { width: 100%; height: auto; max-height: 160px; object-fit: cover; -webkit-mask-image: none; mask-image: none; }
-  .yts-text { padding: 0 1rem; }
-  .yts-odebirat { margin: 0 1rem 1rem; }
+  .yts-text { flex: 1 1 100%; padding: 0 1.1rem; gap: .55rem; }
+  .yts-odebirat { flex: 1 1 100%; margin: .2rem 1.1rem 1.1rem; text-align: center; }
 }
