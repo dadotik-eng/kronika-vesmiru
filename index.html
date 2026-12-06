@@ -8,6 +8,17 @@ sekce: domu
 {% assign osoba_laylani = site.osoby | where: "slug", "laylani-addison" | first %}
 {% assign nej = nil %}{% for k in nove %}{% if site.data.vydani.vydano contains k.slug %}{% assign nej = k %}{% break %}{% endif %}{% endfor %}
 {% assign yt = site.socialni_site.youtube %}
+<section class="blok domu-yt" aria-label="Hvězdná kronika na YouTube">
+  {%- assign ytv = site.data.youtube %}
+  <div class="yt-siroky">
+    <a class="yts-obr" href="{{ yt }}" target="_blank" rel="noopener" title="Otevřít kanál Hvězdná kronika na YouTube"><img src="{{ '/assets/youtube-pas.webp' | relative_url }}" alt="Hvězdná kronika – dějiny vesmíru Star Citizen česky" width="1000" height="339"></a>
+    <div class="yts-text">
+      <a class="yts-hlava" href="{{ yt }}" target="_blank" rel="noopener"><span class="yt-pas-stitek"><span class="yt-ikona" aria-hidden="true">▶</span> YouTube</span><span class="yt-pas-hlavni">Nový příběh každý týden</span></a>
+      <p class="yts-nove"><span class="nadtitul">Nejnovější díl na YouTube</span>{% if ytv.url %}<a href="{{ ytv.url }}" target="_blank" rel="noopener">{{ ytv.nazev }} →</a>{% else %}<a href="{{ yt }}" target="_blank" rel="noopener">První díl už brzy – sleduj kanál →</a>{% endif %}</p>
+    </div>
+    <a class="tlacitko plne yts-odebirat" href="{{ yt }}?sub_confirmation=1" target="_blank" rel="noopener">Odebírat kanál</a>
+  </div>
+</section>
 <section class="blok domu-hero">
   <div class="domu-uvod">
     <p class="nadtitul">Neoficiální fanouškovská kronika</p>
@@ -28,18 +39,6 @@ sekce: domu
     </div>
   </div>
   <div class="domu-prava">
-<div class="yt-pas" aria-label="Hvězdná kronika na YouTube">
-  {% assign ytv = site.data.youtube %}
-  <a class="yt-pas-horni" href="{{ yt }}" target="_blank" rel="noopener" title="Otevřít kanál Hvězdná kronika na YouTube">
-    <img class="yt-pas-obr" src="{{ '/assets/youtube-pas.webp' | relative_url }}" alt="Hvězdná kronika – dějiny vesmíru Star Citizen česky" width="1000" height="339">
-    <span class="yt-pas-text">
-      <span class="yt-pas-stitek"><span class="yt-ikona" aria-hidden="true">▶</span> YouTube</span>
-      <span class="yt-pas-hlavni">Nový příběh každý týden</span>
-    </span>
-  </a>
-  <a class="tlacitko plne male yt-odebirat" href="{{ yt }}?sub_confirmation=1" target="_blank" rel="noopener">Odebírat kanál</a>
-  <p class="yt-pas-nove"><span class="nadtitul">Nejnovější díl na YouTube</span>{% if ytv.url %}<a href="{{ ytv.url }}" target="_blank" rel="noopener">{{ ytv.nazev }} →</a>{% else %}<a href="{{ yt }}" target="_blank" rel="noopener">První díl už brzy – sleduj kanál →</a>{% endif %}</p>
-</div>
   {%- if site.socialni_site.kofi and site.socialni_site.kofi != "" %}
   <div class="kofi-pas">
     <span class="kofi-ikona">{% include ikona-kafe.html velikost=30 %}</span>

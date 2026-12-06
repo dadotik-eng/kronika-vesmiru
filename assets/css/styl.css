@@ -1060,3 +1060,28 @@ html.stranka-zamcena main > *, main.stranka-zamcena > :not(.zamceno-panel) { dis
 
 .ikona-kafe { display: inline-block; vertical-align: -0.2em; }
 .tlacitko .ikona-kafe { margin-right: .35em; }
+
+/* YouTube pás přes celou šířku nad úvodem (podle Danielova náčrtku 6. 12.) */
+.domu-yt { padding-top: 1.6rem; padding-bottom: 0; }
+.yt-siroky { display: flex; align-items: center; gap: 1.8rem; border: 1px solid var(--linka); border-radius: 6px; overflow: hidden; background: rgba(5,12,26,.6); }
+.yts-obr { position: relative; display: block; flex: none; }
+.yts-obr img { display: block; height: 150px; width: auto; transition: filter .2s; -webkit-mask-image: linear-gradient(90deg, #000 70%, transparent); mask-image: linear-gradient(90deg, #000 70%, transparent); }
+.yts-obr:hover img { filter: brightness(1.12); }
+.yts-obr .zivy-pauza { display: none; }
+.yts-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: .7rem; }
+.yts-hlava { text-decoration: none; color: inherit; }
+.yts-hlava .yt-pas-stitek { margin-bottom: .25rem; }
+.yts-hlava:hover .yt-pas-hlavni { color: var(--akcent); }
+.yts-nove { margin: 0; }
+.yts-nove .nadtitul { display: block; margin: 0 0 .15rem; font-size: .85rem; }
+.yts-nove a { font-family: var(--display); font-weight: 700; font-size: 1.05rem; color: var(--text); text-decoration: none; }
+.yts-nove a:hover { color: var(--akcent); }
+.yts-odebirat { flex: none; margin-right: 1.8rem; }
+.domu-hero { padding-top: 1.6rem; }
+@media (max-width: 800px) {
+  .yt-siroky { flex-wrap: wrap; gap: .9rem; }
+  .yts-obr { width: 100%; }
+  .yts-obr img { width: 100%; height: auto; max-height: 160px; object-fit: cover; -webkit-mask-image: none; mask-image: none; }
+  .yts-text { padding: 0 1rem; }
+  .yts-odebirat { margin: 0 1rem 1rem; }
+}
