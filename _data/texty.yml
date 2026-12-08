@@ -129,6 +129,9 @@ kap-2:
     text: V předvečer startu kontrolovala kapitánka Lisa Danvers obvodové desky pod komunikačním pultem. Už potřetí. Ze skrytých reproduktorů na můstku se ozval klidný hlas a zeptal se, jestli jí může pomoct. Patřil Janusovi, umělé inteligenci, která měla loď Artemis řídit. Artemis byla splněný sen. První pokus dostat lidi k jiné hvězdě. Pokus dokázat, že hvězdy jsou dosažitelné i bez zázraku. Skokové body tehdy nikdo neznal. Loď měla k planetě, na které by se snad dalo žít, letět obyčejným kvantovým pohonem přes sto let. Na palubu se přihlásilo přes milion dobrovolníků. Vybrali z nich pět tisíc. Celou cestu měli prospat ve stázi. Čestným hostem startu byla Abeni Okon, první člověk narozený mimo Zemi. Generace, která přišla na svět na Marsu, symbolicky vyprovázela další generaci ještě dál. Janus měl za ně bdít. Jeho tvůrkyně Carol Zahir na něm pracovala od roku 2201 a vytvořila nejsložitější umělou inteligenci, jakou lidé do té doby měli. Dokončení se nedožila. Zemřela dva roky předtím.
       Ráno startu kapitánka odmítla předat Janusovi řízení. Chtěla loď vyvést sama. Artemis odletěla a každý den posílala na Zemi hlášení o svém stavu. V roce 2237 hlášení přestala chodit. Bez varování. Podle plánu mělo spojení vydržet ještě dalších čtrnáct let. Loď už nikdo nikdy neviděl.
     obrazky:
+    - src: assets/dejiny/lisa-danvers-pult.webp
+      popisek: Kontrola před startem
+      zdroj: Ilustrační obrázek
     - src: assets/dejiny/artemis.webp
       popisek: Start Artemis · 2232
       zdroj: Obrázek z Galactapedie · © Cloud Imperium Games
@@ -143,6 +146,9 @@ kap-2:
     - src: assets/dejiny/neptun.webp
       popisek: Goodman · Neptun · 2262
       zdroj: Obrázek z Galactapedie · © Cloud Imperium Games
+    - src: assets/dejiny/goodman-drift.webp
+      popisek: Goodman · Neptun · 2262
+      zdroj: Ilustrační obrázek
     - src: assets/dejiny/nesuv-trojuhelnik.webp
       popisek: Nesův trojúhelník · 2262
       zdroj: Obrázek z comm-linku RSI · © Cloud Imperium Games
@@ -181,6 +187,9 @@ kap-2:
     - src: assets/dejiny/skokovy-modul.webp
       popisek: Modul Tarsus
       zdroj: Obrázek z komunitní wiki · © Cloud Imperium Games
+    - src: assets/dejiny/tara-alfonsus-dilna.webp
+      popisek: Tara Dilione a Alfonsus Carbrino
+      zdroj: Ilustrační obrázek
     - src: assets/dejiny/skokovy-bod-vstup.webp
       popisek: Skok · 7. 11. 2292
       zdroj: Obrázek z komunitní wiki · © Cloud Imperium Games
