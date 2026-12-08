@@ -184,12 +184,12 @@ kap-2:
     text: Dva z nich, Tara Dilione a Alfonsus Carbrino, pracovali jako mechanici na malé čerpací stanici u skokového bodu mezi Croshawem a Solem. Jednou u nich nouzově přistál transport plný cestujících. Selhal mu skokový pohon a majitel si nemohl dovolit letět do servisu RSI u Marsu. Šlo jen o drobnou opravu kabeláže. Oba mechanici si ale vymysleli složitou historku a celý den si pohon prohlíželi kus po kusu. A pochopili. Část, která ohýbala prostor, byla stejná jako v obyčejném kvantovém pohonu. RSI nevynalezla nic převratného. Jen zdokonalila Croshawův upravený pohon, kterému jumpeři říkali nick. Tara a Alfonsus pak dali dvacet sedm měsíců a skoro všechny své peníze do modulu, který z kvantového pohonu udělal skokový. První verze zabíraly většinu nákladového prostoru. Pojmenovali ho Tarsus podle svých křestních jmen. Prý to bylo to nejbližší dítěti, co kdy budou mít. Urovnali si všechny záležitosti a 7. listopadu 2292, jedenadvacet let po Croshawově skoku, vletěli do skokového bodu. Věděli
       proč. Mnoho lidí se před nimi vydalo do skoku s upraveným pohonem a už se nevrátilo. Tara a Alfonsus mohli být další. Vynořili se v pořádku. Zpráva se mezi jumpery rozletěla a každý chtěl modul pro sebe. Jedna z nich, právnička Selma Tontil, poznala, co to znamená, a přiměla oba vynálezce, aby si modul nechali patentovat. S její pomocí vznikla firma Tarsus. RSI se ji pokusila zažalovat, ale Tontil právo upravovat pohony uhájila. Za půl roku už RSI prodávala vlastní skokový modul. Za zlomek ceny si teď mohl skokový pohon pořídit každý, kdo vlastnil loď. Croshawův objev změnil i mapy. Hodnota planety už nezávisela jen na vzdálenosti od Země, ale na tom, jaké skokové body má poblíž. Nevýznamná soustava se mohla přes noc změnit v křižovatku. Nick Croshaw objevil cestu. Tarsus ji otevřel davům. S každým novým skokem se vracela stará otázka. Jsme tu sami?
     obrazky:
-    - src: assets/dejiny/skokovy-modul.webp
-      popisek: Modul Tarsus
-      zdroj: Obrázek z komunitní wiki · © Cloud Imperium Games
     - src: assets/dejiny/tara-alfonsus-dilna.webp
       popisek: Tara Dilione a Alfonsus Carbrino
       zdroj: Ilustrační obrázek
+    - src: assets/dejiny/skokovy-modul.webp
+      popisek: Modul Tarsus
+      zdroj: Obrázek z komunitní wiki · © Cloud Imperium Games
     - src: assets/dejiny/skokovy-bod-vstup.webp
       popisek: Skok · 7. 11. 2292
       zdroj: Obrázek z komunitní wiki · © Cloud Imperium Games
