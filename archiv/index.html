@@ -2357,13 +2357,22 @@ function smap(t,cx,cy,R){const o=vis.o,e=E0(t),N=MAP.N,lit=o.n??N.length,P=N.map
   if(o.hi!=null){const p=P[o.hi];ring(p[0],p[1],11+2*Math.sin(t/300),null,COL.amber)}
   if(o.erase){const p=P[MAP.far],k=Math.min(1,e/2),s=9;x.strokeStyle=`rgba(255,122,92,${k})`;x.lineWidth=2;x.beginPath();x.moveTo(p[0]-s,p[1]-s);x.lineTo(p[0]+s,p[1]+s);x.moveTo(p[0]+s,p[1]-s);x.lineTo(p[0]-s,p[1]+s);x.stroke()}}
 
-/* Senát: půlkruh křesel, vote = hlasování, one = jediná moc */
-function senate(t,cx,cy,R){const o=vis.o,e=E0(t),vote=o.vote?Math.min(1,e/2.5):0,by=cy+R*.3;let i=0;
-  for(let r=0;r<5;r++){const rr=R*(.42+r*.14),n=12+r*5;for(let j=0;j<n;j++,i++){const a=Math.PI+(j+.5)/n*Math.PI,k=(i*.618)%1,on=k<vote;
-    dot(cx+Math.cos(a)*rr,by+Math.sin(a)*rr,3,on?(o.red?COL.red:COL.amber):COL.ice,on?1:.42+.1*Math.sin(t/700+i))}}
-  x.strokeStyle=COL.line;x.beginPath();x.moveTo(cx-R*1.05,by+10);x.lineTo(cx+R*1.05,by+10);x.stroke();
-  if(o.one){x.fillStyle=`rgba(246,189,75,${.18+.08*Math.sin(t/500)})`;x.beginPath();x.arc(cx,by-R*.08,R*.16,0,7);x.fill();dot(cx,by-R*.08,7,COL.amber)}else dot(cx,by-R*.08,4,COL.amber)}
-
+/* Senát: sál v perspektivě, řady pultů do půlkruhu, uprostřed řečniště s hologramem planety. vote = hlasování (pulty se rozsvěcují), red = spor/válka, one = jediná moc */
+function holoGlobe(px,py,r,t,col,al){x.save();x.globalAlpha=al;const g=x.createRadialGradient(px,py,0,px,py,r*1.6);g.addColorStop(0,col.replace('A','.28'));g.addColorStop(1,col.replace('A','0'));x.fillStyle=g;x.beginPath();x.arc(px,py,r*1.6,0,7);x.fill();
+  x.strokeStyle=col.replace('A','.85');x.lineWidth=1.3;x.beginPath();x.arc(px,py,r,0,7);x.stroke();x.lineWidth=1;x.strokeStyle=col.replace('A','.45');
+  for(let i=0;i<4;i++){const w=Math.cos(t*.0008+i*Math.PI/4)*r;x.beginPath();x.ellipse(px,py,Math.abs(w),r,0,0,7);x.stroke()}
+  for(const b of [-.5,0,.5]){x.beginPath();x.ellipse(px,py+b*r,r*Math.sqrt(1-b*b),r*.18*Math.sqrt(1-b*b),0,0,7);x.stroke()}x.restore()}
+function senate(t,cx,cy,R){if(W>800)cx+=R*.22;const o=vis.o||{},e=E0(t),vote=o.vote?Math.min(1,(reduce?9:e)/2.5):0,by=cy+R*.42,sq=.42,hot=o.red?'240,110,95':'246,189,75',hc=o.red?'rgba(255,140,120,A)':o.one?'rgba(246,189,75,A)':'rgba(150,215,245,A)';
+  const fg=x.createRadialGradient(cx,by,0,cx,by,R*1.2);fg.addColorStop(0,`rgba(${o.red?'240,110,95':'120,190,240'},.12)`);fg.addColorStop(1,'rgba(0,0,0,0)');x.fillStyle=fg;x.beginPath();x.ellipse(cx,by,R*1.2,R*1.2*sq,0,0,7);x.fill();
+  let idx=0;const seats=[];for(let r=0;r<5;r++){const rr=R*(.5+r*.15),n=9+r*4;for(let j=0;j<n;j++){seats.push([r,Math.PI+.12+(j+.5)/n*(Math.PI-.24),rr])}}
+  for(let r=4;r>=0;r--){const rr=R*(.5+r*.15),lift=r*R*.035;x.fillStyle='rgba(18,36,60,.9)';x.strokeStyle='rgba(160,200,235,.22)';x.lineWidth=1;x.beginPath();x.ellipse(cx,by-lift,rr+R*.06,(rr+R*.06)*sq,0,Math.PI,2*Math.PI);x.ellipse(cx,by-lift,rr-R*.05,(rr-R*.05)*sq,0,2*Math.PI,Math.PI,true);x.closePath();x.fill();x.stroke();
+    seats.forEach(([sr,a,srr],i)=>{if(sr!==r)return;const px=cx+Math.cos(a)*srr,py=by-lift+Math.sin(a)*srr*sq,k=(i*.618)%1,on=o.vote?k<vote:(o.red&&!o.vote?Math.sin(t/400+i*1.3)>.55:false),w=R*.055*(1-r*.06),h=R*.02;
+      x.fillStyle='#2a4262';x.fillRect(px-w/2,py-h,w,h*1.6);x.fillStyle=on?`rgba(${hot},.95)`:`rgba(150,215,245,${o.one?.15:.35+.15*Math.sin(t/900+i)})`;x.fillRect(px-w/2,py-h,w,h*.5);
+      if(on){x.fillStyle=`rgba(${hot},.25)`;x.beginPath();x.arc(px,py-h,w*.6,0,7);x.fill()}})}
+  const pdx=cx,pdy=by-R*.02;x.fillStyle='#1d3352';x.strokeStyle='rgba(191,227,245,.5)';x.lineWidth=1.2;x.beginPath();x.moveTo(pdx-R*.14,pdy+R*.06);x.lineTo(pdx-R*.09,pdy-R*.04);x.lineTo(pdx+R*.09,pdy-R*.04);x.lineTo(pdx+R*.14,pdy+R*.06);x.closePath();x.fill();x.stroke();
+  const gy=by-R*.5,bg=x.createLinearGradient(0,pdy-R*.04,0,gy);bg.addColorStop(0,hc.replace('A','.35'));bg.addColorStop(1,hc.replace('A','0'));x.fillStyle=bg;x.beginPath();x.moveTo(pdx-R*.05,pdy-R*.04);x.lineTo(pdx+R*.05,pdy-R*.04);x.lineTo(pdx+R*.16,gy);x.lineTo(pdx-R*.16,gy);x.fill();
+  holoGlobe(pdx,gy,R*(o.one?.17:.14),t,hc,.6+.4*cl(e/1));
+  if(o.vote){const bw=R*.7,bx=cx-bw/2,yy=gy-R*.32;x.strokeStyle='rgba(191,227,245,.45)';x.strokeRect(bx,yy,bw,R*.05);x.fillStyle=`rgba(${hot},.85)`;x.fillRect(bx+2,yy+2,(bw-4)*vote*.78,R*.05-4)}}
 /* Tři pilíře: fall = pád a nástup jediné moci */
 function pillars(t,cx,cy,R){const o=vis.o,e=E0(t),w=R*.17,h=R*.85,base=cy+R*.45;
   x.strokeStyle=COL.line;x.lineWidth=1;x.beginPath();x.moveTo(cx-R*.8,base);x.lineTo(cx+R*.8,base);x.stroke();
