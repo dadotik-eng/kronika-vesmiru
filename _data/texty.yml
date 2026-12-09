@@ -262,6 +262,9 @@ kap-3:
     text: Lidé mu začali říkat Jerry. Když později zjistil, že to zní podobně jako jeho jméno, přijal ho s hrdostí a nechtěl slyšet jiné. Ochotně pomáhal s překladem. Odtajněné dokumenty zmiňují i to, že když mu lidé nabídli jídlo, snědl všechno, včetně obalů od sendviče. Mírovou dohodu nakonec podepsal i on, jako čestný signatář. Mohl v Davienu zůstat. Vrátil se ale domů, aby si odsloužil zbytek smlouvy. Čekal oslavy. Místo toho ho přijali s opovržením jako zloděje a únosce lodi a posadili ho k datům pod přísný dohled. Když se smlouvy zbavil, chtěl založit vlastní soul pro styky s lidmi. Trh už ale byl plný jiných, kteří uměli lidskou řeč mnohem lépe. S posledními úsporami se tedy vrátil tam, kde byl nejšťastnější. Do Davienu. Teprve tam zjistil, že je mezi lidmi slavný. Jerry, Banu, díky kterému první kontakt dopadl mírem. Jeho přítelkyně z delegace Natalia Gordillo o něm napsala knihu. Vyšla v roce 2447 a stala se bestsellerem. Jerry zemřel 2. listopadu 2456 ve svém domě v Davienu, obklopený
       lidskými i banuskými přáteli. Banu, kteří slavné postavy svých dějin neuctívají, na něj zapomněli. Lidé si ho pamatují dodnes.
     obrazky:
+    - src: assets/dejiny/jerry-sendvic.webp
+      popisek: Lidské jídlo
+      zdroj: Ilustrační obrázek
     - src: assets/dejiny/jerry-domov.webp
       popisek: Davien · 2. listopadu 2456
       zdroj: Ilustrační obrázek
