@@ -1,0 +1,503 @@
+1
+00:00:05,472 --> 00:00:09,105
+Kapitola první. Hvězdy na dosah.
+
+2
+00:00:09,932 --> 00:00:15,885
+Ráno 3. května 2075 začalo jako každé jiné.
+
+3
+00:00:16,106 --> 00:00:20,332
+Malá Rebecca seděla u jídelního stolu a kreslila si,
+
+4
+00:00:20,332 --> 00:00:23,745
+zatímco její matka sledovala ranní zprávy.
+
+5
+00:00:23,977 --> 00:00:26,645
+Pak na hologramu uviděla tátu.
+
+6
+00:00:26,874 --> 00:00:32,505
+Stál vedle prezidenta, měl nový plnovous a mluvil o vesmíru.
+
+7
+00:00:32,738 --> 00:00:34,785
+Dlouho ho neviděli.
+
+8
+00:00:35,019 --> 00:00:40,565
+Kdykoli odcházel do práce, ptala se ho, proč musí pořád pracovat.
+
+9
+00:00:40,798 --> 00:00:46,185
+A on jí vždycky odpověděl stejně: snaží se jí dát hvězdy.
+
+10
+00:00:46,425 --> 00:00:49,285
+Ta slova si zapsala do deníku.
+
+11
+00:00:49,522 --> 00:00:52,185
+Toho rána se začala plnit.
+
+12
+00:00:52,408 --> 00:00:55,681
+Jejím otcem byl doktor Scott Childress,
+
+13
+00:00:55,681 --> 00:01:00,045
+hlavní inženýr společnosti Roberts Space Industries.
+
+14
+00:01:00,269 --> 00:01:04,244
+K pohonu, o kterém toho rána mluvil Rebeccin otec,
+
+15
+00:01:04,244 --> 00:01:07,265
+vedla cesta dlouhá několik desetiletí.
+
+16
+00:01:07,504 --> 00:01:13,045
+Firmu založil v roce 2038 vynálezce Chris Roberts.
+
+17
+00:01:13,271 --> 00:01:18,105
+Slovo vesmír v jejím názvu bylo dlouho jen přáním.
+
+18
+00:01:18,343 --> 00:01:23,018
+Prvním výrobkem byl úsporný měnič baterií pro auta,
+
+19
+00:01:23,018 --> 00:01:27,326
+pak přišly čističky vody a dokonce chov cvrčků.
+
+20
+00:01:27,551 --> 00:01:32,184
+V roce 2061 narazil Roberts na disertaci čerstvého
+
+21
+00:01:32,184 --> 00:01:37,186
+absolventa o dostupnějších motorech pro kosmické lodě.
+
+22
+00:01:37,418 --> 00:01:43,526
+Probudila v něm dávný sen a jejího autora Scotta Childresse hned přijal.
+
+23
+00:01:43,747 --> 00:01:50,026
+Čtrnáct let nato dokončil se svým týmem první soběstačný kvantový pohon.
+
+24
+00:01:50,255 --> 00:01:53,966
+Loď s ním dosáhla setiny rychlosti světla.
+
+25
+00:01:54,191 --> 00:01:58,130
+Sluneční soustava se najednou zmenšila a lidstvo
+
+26
+00:01:58,130 --> 00:02:01,986
+ji poprvé mohlo prozkoumávat takovou rychlostí.
+
+27
+00:02:02,213 --> 00:02:06,586
+Do té doby byl vesmír místem, kam se vysílaly mise.
+
+28
+00:02:06,820 --> 00:02:14,286
+Po roce 2075 se začal stávat místem, kam se jednou budou stěhovat lidé.
+
+29
+00:02:14,518 --> 00:02:18,422
+Jenže hvězdy, které Scott sliboval své dceři,
+
+30
+00:02:18,422 --> 00:02:24,146
+zatím patřily jen vládám, armádě, velkým korporacím a nejbohatším.
+
+31
+00:02:24,372 --> 00:02:28,966
+Další velký krok přišel o necelých čtyřicet let později.
+
+32
+00:02:29,190 --> 00:02:32,669
+V dubnu 2113 představila RSI stroj,
+
+33
+00:02:32,669 --> 00:02:39,626
+který dokázal přeměnit atmosféru planety tak, aby se v ní dalo dýchat.
+
+34
+00:02:39,861 --> 00:02:41,486
+Terraformace.
+
+35
+00:02:41,717 --> 00:02:46,466
+Věc, kterou lidé do té doby znali jen z vědecké fantastiky.
+
+36
+00:02:46,698 --> 00:02:50,806
+Pro Chrise Robertse to byla celoživotní posedlost.
+
+37
+00:02:51,043 --> 00:02:55,466
+Průlomu se ale nedožil, zemřel o pět let dřív.
+
+38
+00:02:55,696 --> 00:02:57,746
+Svět jásal.
+
+39
+00:02:57,969 --> 00:02:59,847
+Ale ne všichni.
+
+40
+00:03:00,077 --> 00:03:05,044
+Novinář Hannigan Terrell tehdy v listu United Times napsal,
+
+41
+00:03:05,044 --> 00:03:10,347
+že když něco dokážeme, ještě to neznamená, že to musíme udělat.
+
+42
+00:03:10,584 --> 00:03:14,885
+Lidé podle něj nejsou bohové a přetvářet samotný
+
+43
+00:03:14,885 --> 00:03:19,007
+vzduch celé planety je arogantní a nebezpečné.
+
+44
+00:03:19,235 --> 00:03:24,387
+Svůj sloupek zakončil slibem: Nic dobrého z toho nevzejde.
+
+45
+00:03:25,125 --> 00:03:27,787
+Lidstvo přesto pokračovalo.
+
+46
+00:03:28,025 --> 00:03:30,607
+Mělo pro to vážný důvod.
+
+47
+00:03:30,848 --> 00:03:33,847
+Země se dusila přelidněním.
+
+48
+00:03:34,074 --> 00:03:40,107
+Docházelo jídlo, voda i energie a kvůli nim propukaly války.
+
+49
+00:03:40,343 --> 00:03:43,998
+Chráněné přírodní divy padly pod buldozery,
+
+50
+00:03:43,998 --> 00:03:50,287
+aby uvolnily místo osadám a polím, a vymíraly celé druhy zvířat i rostlin.
+
+51
+00:03:50,517 --> 00:03:56,147
+Lidé potřebovali nový domov a nejbližším kandidátem byl Mars.
+
+52
+00:03:56,372 --> 00:04:00,605
+V roce 2120 spojily vlády světa své znalosti
+
+53
+00:04:00,605 --> 00:04:05,607
+i peníze a pustily se do první přeměny celé planety.
+
+54
+00:04:05,845 --> 00:04:09,147
+Na povrch odletěly týmy průzkumníků.
+
+55
+00:04:09,378 --> 00:04:14,279
+Mapovaly terén, vybíraly místa pro atmosférické procesory
+
+56
+00:04:14,279 --> 00:04:19,007
+a zkoumaly vzorky půdy, aby nic neohrozilo nový vzduch.
+
+57
+00:04:19,238 --> 00:04:26,308
+Byla to první opravdu důkladná výprava na Mars a vlády nechtěly nic ponechat náhodě.
+
+58
+00:04:26,533 --> 00:04:32,888
+V září roku 2125 byl Mars v závěrečné fázi přeměny.
+
+59
+00:04:33,113 --> 00:04:38,508
+Už dva týdny tam existovalo prostředí, ve kterém se dalo dýchat.
+
+60
+00:04:38,739 --> 00:04:43,854
+Vědci systém ještě prověřovali, ale od oficiálního prohlášení,
+
+61
+00:04:43,854 --> 00:04:47,648
+že je planeta bezpečná, je dělily jen dva dny.
+
+62
+00:04:47,873 --> 00:04:52,248
+Lidé na povrchu proto pracovali bez dýchacích přístrojů.
+
+63
+00:04:52,474 --> 00:04:59,228
+Porušovali tím předpisy, ale nic nenasvědčovalo tomu, že by vzduch nebyl stabilní.
+
+64
+00:05:00,061 --> 00:05:09,288
+13. září 2125, ve 4.38 ráno, se atmosféra zhroutila.
+
+65
+00:05:09,521 --> 00:05:11,390
+Stalo se to tak rychle,
+
+66
+00:05:11,390 --> 00:05:16,588
+že nikdo nestihl spustit poplach ani utěsnit ventilaci základen.
+
+67
+00:05:16,823 --> 00:05:23,808
+Nový vzduch se rozplynul a 4 876 lidí se udusilo.
+
+68
+00:05:26,842 --> 00:05:29,889
+Úředník, který nechtěl být jmenován,
+
+69
+00:05:29,889 --> 00:05:34,628
+to novinářům shrnul jedinou větou: Atmosféra nevydržela.
+
+70
+00:05:34,855 --> 00:05:40,249
+Podle prvních zpráv šlo o chemickou chybu v atmosférických procesorech.
+
+71
+00:05:40,486 --> 00:05:46,530
+Prezidentka zmínila možnost mezinárodní komise a mrtvé nazvala hrdiny Marsu,
+
+72
+00:05:46,530 --> 00:05:50,029
+kteří zemřeli, když posouvali lidstvo vpřed.
+
+73
+00:05:50,254 --> 00:05:57,249
+Tragédie ale znovu rozdmýchala staré spory o to, zda má terraformace vůbec smysl.
+
+74
+00:05:57,477 --> 00:06:02,263
+Otázka, kterou Hannigan Terrell položil o dvanáct let dřív,
+
+75
+00:06:02,263 --> 00:06:05,589
+najednou nezněla jako přehnaná opatrnost.
+
+76
+00:06:05,825 --> 00:06:11,049
+Vlna veřejného odporu zastavila vývoj terraformace na dvacet let.
+
+77
+00:06:11,280 --> 00:06:15,617
+Až po letech vláda připustila, že na tragédii mohla mít
+
+78
+00:06:15,617 --> 00:06:20,269
+podíl porucha umělé inteligence, která terraformaci řídila.
+
+79
+00:06:20,493 --> 00:06:26,369
+Byl to jeden z omylů, které lidstvo postupně odradily od myslících strojů.
+
+80
+00:06:27,099 --> 00:06:32,030
+Mezitím rostl zájem o kvantový pohon pro obyčejné lidi.
+
+81
+00:06:32,259 --> 00:06:38,929
+Ve třicátých letech postavila RSI prototyp první lodi pro běžné zákazníky.
+
+82
+00:06:39,152 --> 00:06:41,509
+Jmenovala se Zeus.
+
+83
+00:06:41,742 --> 00:06:46,409
+Zkušební lety ale odhalovaly problémy s pevností trupu.
+
+84
+00:06:46,640 --> 00:06:54,749
+23. června 2136 se jeden z letů vysílal živě do celého světa.
+
+85
+00:06:54,983 --> 00:06:59,730
+Když loď opouštěla zemskou atmosféru, trup se roztrhl.
+
+86
+00:07:00,951 --> 00:07:05,169
+Zeus se rozpadl a zkušební pilot zahynul.
+
+87
+00:07:08,004 --> 00:07:13,459
+Jedenáct let po Marsu lidé znovu viděli, jakou cenu má pokrok,
+
+88
+00:07:13,459 --> 00:07:17,330
+a nadšení z levného létání vystřídal strach.
+
+89
+00:07:18,063 --> 00:07:23,930
+RSI se obrátila na námořnictvo a zkušební pilotku Michelle Saleno.
+
+90
+00:07:24,157 --> 00:07:30,430
+Byla prvním člověkem, který s kvantovým pohonem doletěl za oběžnou dráhu Jupiteru.
+
+91
+00:07:30,662 --> 00:07:34,569
+Přesvědčila námořnictvo, aby založilo 999.
+
+92
+00:07:34,569 --> 00:07:41,730
+zkušební letku pro testování nejmodernějších lodí, a ta pomohla Zeus vyladit.
+
+93
+00:07:41,957 --> 00:07:46,470
+Saleno a její piloti pak celý rok trvali na změnách.
+
+94
+00:07:46,707 --> 00:07:51,790
+Dokud RSI trup nepřepracuje, nikdo z nich do lodi nesedne.
+
+95
+00:07:52,020 --> 00:07:56,769
+RSI nakonec trup úplně přestavěla a 19.
+
+96
+00:07:56,769 --> 00:08:02,370
+března 2137 Saleno v nové lodi poprvé vzlétla.
+
+97
+00:08:02,604 --> 00:08:08,974
+V roce 2140 se Zeus dostal na trh jako první loď s kvantovým pohonem,
+
+98
+00:08:08,974 --> 00:08:12,390
+kterou si mohl koupit i běžný člověk.
+
+99
+00:08:12,618 --> 00:08:15,690
+Hvězdy už nepatřily jen vládám.
+
+100
+00:08:16,414 --> 00:08:17,650
+A Mars?
+
+101
+00:08:17,883 --> 00:08:22,550
+Data, která po sobě tragédie zanechala, nakonec pomohla.
+
+102
+00:08:22,780 --> 00:08:27,278
+V polovině padesátých let přišly přísnější bezpečnostní
+
+103
+00:08:27,278 --> 00:08:31,530
+předpisy a přesnější normy pro zpracování atmosféry.
+
+104
+00:08:31,753 --> 00:08:37,370
+V roce 2157, po téměř čtyřiceti letech zkoušek a tragédií,
+
+105
+00:08:37,370 --> 00:08:43,471
+byl Mars oficiálně prohlášen za planetu, na které se dá dýchat.
+
+106
+00:08:43,702 --> 00:08:48,211
+U města Port Renatus pak odhalili pomník obětem.
+
+107
+00:08:48,448 --> 00:08:52,015
+Hlavní řeč pronesl senátor Stephen Nguyen,
+
+108
+00:08:52,015 --> 00:08:55,751
+jehož mladší bratr Sean při tragédii zemřel.
+
+109
+00:08:55,982 --> 00:09:02,633
+Když Stephen kdysi poprvé vyhrál volby, nechal mu Sean vzkaz:
+
+110
+00:09:02,633 --> 00:09:08,411
+Buď statečný, buď sám sebou a všechno bude v pořádku.
+
+111
+00:09:08,639 --> 00:09:15,231
+Senátor nechtěl, aby jména vytesaná do kamene vedla jen k tichému vzpomínání.
+
+112
+00:09:15,466 --> 00:09:18,851
+Měla být výzvou vyrazit do vesmíru.
+
+113
+00:09:19,075 --> 00:09:23,485
+Řeč zakončil bratrovými slovy: Buďte stateční,
+
+114
+00:09:23,485 --> 00:09:27,511
+buďte sami sebou a všechno bude v pořádku.
+
+115
+00:09:28,335 --> 00:09:32,106
+Téhož roku se na Marsu narodila Abeni Okon,
+
+116
+00:09:32,106 --> 00:09:36,051
+první člověk, který přišel na svět mimo Zemi.
+
+117
+00:09:36,280 --> 00:09:40,705
+Lidstvo nevstupovalo do vesmíru jako nepřemožitelný druh,
+
+118
+00:09:40,705 --> 00:09:43,111
+který všechno zvládne napoprvé.
+
+119
+00:09:43,336 --> 00:09:48,091
+Učilo se pokusem, omylem a někdy katastrofou.
+
+120
+00:09:48,324 --> 00:09:51,951
+Scott Childress se ničeho z toho nedožil.
+
+121
+00:09:52,185 --> 00:09:55,891
+Zemřel už v roce 2121.
+
+122
+00:09:56,114 --> 00:10:01,211
+Hvězdy, které sliboval své dceři, však byly konečně na dosah.
+
+123
+00:10:01,440 --> 00:10:06,820
+Lidé měli kvantové lodě, druhou obyvatelnou planetu a techniku,
+
+124
+00:10:06,820 --> 00:10:09,552
+která dokázala měnit celé světy.
+
+125
+00:10:09,783 --> 00:10:14,212
+Přesto pořád nedokázali opustit Sluneční soustavu.
+
+126
+00:10:14,438 --> 00:10:19,774
+Na jejím okraji už ale čekalo něco, co nikdo nedokázal vysvětlit.
