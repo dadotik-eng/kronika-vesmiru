@@ -11,7 +11,8 @@ zdroje:
   nazev: Battle of Fabela
   url: https://robertsspaceindustries.com/en/comm-link/spectrum-dispatch/17862-Battle-Of-Fabela
   hash: 5c47ba5caff683dcc2aa5d6d28ededd0e28891c5ab9d67b4c44dcce211581221
-kapitoly: []
+kapitoly:
+- bitva-o-fabelu
 rad: 2795
 obdobi: naprava
 ilustrace: true
