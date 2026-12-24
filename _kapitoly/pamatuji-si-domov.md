@@ -377,6 +377,7 @@ animace:
   - {veta: "Laurence si na", vis: domov, lbl: "Na frontě", o: {"m": "zvykl"}}
   - {veta: "Kdo s ním", vis: domov, lbl: "Laurencův humor", o: {"m": "smich"}}
   - {veta: "Velitelka Ava Toll,", vis: domov, lbl: "Ava Toll", o: {"m": "mluvci", "n": "AVA TOLL", "r": "VELITELKA VE VÝSLUŽBĚ", "c": "246,189,75"}}
+  - {veta: "„Vím, že to", vis: domov, lbl: "Může to znít otravně", o: {"m": "otravne"}}
   - {veta: "Jenže on uměl", vis: domov, lbl: "Uměl číst lidi", o: {"m": "cist"}}
   - {veta: "Dokázal se k", vis: domov, lbl: "Dostal se blíž", o: {"m": "blizko"}}
   - {veta: "Takže ano, viděla", vis: domov, lbl: "Z těžkých chvil", o: {"m": "vytahl"}}
