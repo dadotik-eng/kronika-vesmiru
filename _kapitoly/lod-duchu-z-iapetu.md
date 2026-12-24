@@ -80,10 +80,10 @@ zdroje:
   url: https://robertsspaceindustries.com/en/comm-link/spectrum-dispatch/18793-Untold-Tales-Ghost-Ship-From-Beyond-Saturn
   hash: 5da7ba7ba46a8e41617700e1e5c7d1fc10a5576f516b391899be25a05798ab6d
 dabing:
-- veta: V roce 2944 byla průzkumná loď Tintern Abbey na rutinní obhlídce.
-  v: V roce dva tisíce devět set čtyřicet čtyři byla průzkumná loď Tintrn Ebi na rutinní obhlídce.
-- veta: Nad Iapetem, měsícem Saturnu, ale senzory ukázaly něco, co tam nemělo být.
-  v: Nad Japetem, měsícem Saturnu, ale senzory ukázaly něco, co tam nemělo být.
+- veta: Nad Iapetem, měsícem Saturnu, ukázaly senzory něco, co tam nemělo být.
+  v: Nad Japetem, měsícem Saturnu, ukázaly senzory něco, co tam nemělo být.
+- veta: Psal se rok 2944 a průzkumná loď Tintern Abbey byla na rutinní obhlídce.
+  v: Psal se rok dva tisíce devět set čtyřicet čtyři a průzkumná loď Tintrn Ebi byla na rutinní obhlídce.
 - veta: Iapetus má dvě tváře.
   v: Japetus má dvě tváře.
 - veta: Byl to Zeus od Roberts Space Industries, první loď s kvantovým pohonem, kterou si mohli koupit i civilisté.
@@ -100,8 +100,6 @@ dabing:
   v: Na ocasu prosvítalo skrz led označení cé šest.
 - veta: 'V záznamech výrobce k němu patřilo jediné datum: 10. srpna 2255.'
   v: 'V záznamech výrobce k němu patřilo jediné datum: desátého srpna dva tisíce dvě stě padesát pět.'
-- veta: To bylo osmnáct let před zkouškou C-6.
-  v: To bylo osmnáct let před zkouškou cé šest.
 - veta: Zeus C-6 toho dne vezl na zkoušku nový komunikační systém pro hluboký vesmír.
   v: Zeus cé šest toho dne vezl na zkoušku nový komunikační systém pro hluboký vesmír.
 - veta: Velela Brooke Cloverly, v té době nejmladší velitelka celého programu.
@@ -128,8 +126,6 @@ dabing:
   v: Při jednom z nich narazili na skafandr s nášivkou cé šest.
 - veta: Příběh lodi C-6 převyprávěl divákům pořad Untold Tales, který se věnuje nevysvětleným událostem.
   v: Příběh lodi cé šest převyprávěl divákům pořad Antould Tejls, který se věnuje nevysvětleným událostem.
-- veta: 'Jednou to opravdu vyšlo: anonymní tip pomohl v roce 2948 najít člověka osm let po únosu.'
-  v: 'Jednou to opravdu vyšlo: anonymní tip pomohl v roce dva tisíce devět set čtyřicet osm najít člověka osm let po únosu.'
 - veta: U C-6 se na odpověď pořád čeká.
   v: U cé šest se na odpověď pořád čeká.
 - veta: RSI postavila novou loď, Zeus Mk II, jako poctu té původní.
@@ -143,7 +139,13 @@ obrazek:
   alt: Loď Zeus nad Zemí
   popisek: Zeus od Roberts Space Industries – obrázek z komunitní wiki · © Cloud Imperium Games
 animace:
-- veta: V roce 2944 byla průzkumná loď Tintern Abbey na rutinní obhlídce.
+- veta: Nad Iapetem, měsícem Saturnu, ukázaly senzory něco, co tam nemělo být.
+  vis: iapetus
+  lbl: Iapetus · nečekaný signál
+  o:
+    m: sken
+    hit: 1
+- veta: Psal se rok 2944 a průzkumná loď Tintern Abbey byla na rutinní obhlídce.
   vis: iapetus
   lbl: Průzkumná loď Tintern Abbey · 2944
   o:
@@ -153,29 +155,11 @@ animace:
   lbl: Vnější planety Sluneční soustavy
   o:
     m: planety
-- veta: Nad Iapetem, měsícem Saturnu, ale senzory ukázaly něco, co tam nemělo být.
-  vis: iapetus
-  lbl: Iapetus · nečekaný signál
-  o:
-    m: sken
-    hit: 1
 - veta: Několik metrů pod povrchem ležel předmět, který nikdo neuměl určit.
   vis: iapetus
   lbl: Několik metrů pod povrchem
   o:
     m: hloubka
-- veta: Saturn je druhá největší planeta soustavy a lidé se na něj odjakživa rádi dívají.
-  vis: img
-  lbl: Saturn
-  o:
-    src: assets/dejiny/iapetus-saturn.webp
-    cap: Obrázek z Galactapedie · © Cloud Imperium Games
-    box: true
-- veta: Prázdninové domy s výhledem na prstence patří k nejžádanějším nemovitostem v soustavě a ty nejhonosnější stojí miliardy.
-  vis: iapetus
-  lbl: Dům s výhledem na prstence
-  o:
-    m: vyhled
 - veta: Iapetus má dvě tváře.
   vis: iapetus
   lbl: Iapetus · dvě tváře
@@ -242,7 +226,7 @@ animace:
   lbl: Zeus · první zkoušky
 - veta: V roce 2136 se prototypu při letu, který sledoval celý svět, roztrhl trup a zkušební pilot zahynul.
   vis: img
-  lbl: 2136 · prototyp Zeusu
+  lbl: '2136 · prototyp Zeusu'
   o:
     src: assets/dejiny/zeus-trhani.webp
     cap: Ilustrační obrázek
@@ -262,11 +246,6 @@ animace:
   lbl: Rok změn
   o:
     m: zmeny
-- veta: Práce zkušebního pilota podle ní nebyla o riziku, ale o výsledcích, a bezpečně přistát bylo stejně důležité jako nebojácně letět vpřed.
-  vis: iapetus
-  lbl: Bezpečně přistát
-  o:
-    m: pristani
 - veta: Sama prohlašovala, že hodlá zemřít stářím, ne při zkušebním letu.
   vis: iapetus
   lbl: Život Michelle Saleno
@@ -296,15 +275,6 @@ animace:
     m: zaznam
 - veta: Lidé tehdy ještě neznali zkratku k cizím hvězdám.
   vis: bezskoku
-- veta: Do prvního známého průletu skokovým bodem zbývalo šestnáct let.
-  vis: iapetus
-  lbl: První známý průlet
-  o:
-    m: roky
-    a: 2255
-    b: 2271
-    ta: zkouška C-6
-    tb: skokový bod
 - veta: Cesta k jinému slunci měla trvat přes sto let.
   vis: cesta
 - veta: Vydala se na ni Artemis s pěti tisíci kolonisty, ale po pěti letech přestala posílat denní hlášení a nikdo už ji nespatřil.
@@ -314,15 +284,6 @@ animace:
     src: assets/dejiny/artemis.webp
     cap: Obrázek z Galactapedie · © Cloud Imperium Games
     box: true
-- veta: To bylo osmnáct let před zkouškou C-6.
-  vis: iapetus
-  lbl: Artemis a C-6
-  o:
-    m: roky
-    a: 2237
-    b: 2255
-    ta: Artemis utichla
-    tb: zkouška C-6
 - veta: Zeus C-6 toho dne vezl na zkoušku nový komunikační systém pro hluboký vesmír.
   vis: iapetus
   lbl: Zeus C-6 · zkušební let
@@ -437,11 +398,6 @@ animace:
   lbl: Lidstvo mezi hvězdami
   o:
     spread: 1
-- veta: Výrobce Zeusu za vlády Messerů přišel o armádní zakázky a po jejich pádu je zase získal zpátky.
-  vis: iapetus
-  lbl: Armádní zakázky
-  o:
-    m: zakazky
 - veta: C-6 celou tu dobu ležel pod ledem, v kraji, kde se později zkoušely těžké zbraně.
   vis: iapetus
   lbl: C-6 pod ledem
@@ -526,7 +482,18 @@ animace:
   lbl: Posádka loď opustila
   o:
     m: odchod
-- veta: Kam šla, to neprozradily ani dva týdny hledání v okolí.
+- veta: A pak tu byla signální pistole, jediná na palubě.
+  vis: iapetus
+  lbl: Signální pistole
+  o:
+    m: pistole
+- veta: Lidé, kteří odnesli jídlo, vodu i stan, nechali ležet věc, která měla záchranářům ukázat, kde jsou.
+  vis: iapetus
+  lbl: Světlice, která nevzlétla
+  o:
+    m: pistole
+    svetlice: 1
+- veta: Kam posádka šla, neprozradily ani dva týdny hledání v okolí.
   vis: iapetus
   lbl: Dva týdny hledání
   o:
@@ -541,30 +508,7 @@ animace:
   lbl: Laboratoře RSI
   o:
     m: laborator
-- veta: Nová vysílačka byla v naprostém pořádku.
-  vis: iapetus
-  lbl: Nová vysílačka
-  o:
-    m: vysilacka
-- veta: Pozdější zkušební lety dokázaly, že ten systém funguje.
-  vis: iapetus
-  lbl: Pozdější zkušební lety
-  o:
-    m: mrtva
-    ok: 1
-- veta: 'Posádka tedy měla po ruce přístroj, který měl umět přesně to, co potřebovala: zavolat o pomoc z místa, odkud se nikdo nedovolá.'
-  vis: iapetus
-  lbl: Přístroj na zavolání pomoci
-  o:
-    m: vysilacka
-    volat: 1
-- veta: Proč to neudělala, dodnes nikdo neví.
-  vis: iapetus
-  lbl: Proč nezavolali?
-  o:
-    m: vysilacka
-    proc: 1
-- veta: Ve starém palubním počítači se našel ještě jeden záznam.
+- veta: Ve starém palubním počítači se zachoval záznam z letu.
   vis: iapetus
   lbl: Palubní počítač
   o:
@@ -591,17 +535,34 @@ animace:
   o:
     m: skrinka
     pryc: 1
-- veta: A pak tu byla signální pistole, jediná na palubě.
+- veta: Největší hádankou ale byla nová vysílačka.
   vis: iapetus
-  lbl: Signální pistole
+  lbl: Nová vysílačka
   o:
-    m: pistole
-- veta: Lidé, kteří odnesli jídlo, vodu i stan, nechali ležet věc, která měla záchranářům ukázat, kde jsou.
+    m: vysilacka
+- veta: Byla v naprostém pořádku.
   vis: iapetus
-  lbl: Světlice, která nevzlétla
+  lbl: Nová vysílačka
   o:
-    m: pistole
-    svetlice: 1
+    m: vysilacka
+- veta: Pozdější zkušební lety dokázaly, že ten systém funguje.
+  vis: iapetus
+  lbl: Pozdější zkušební lety
+  o:
+    m: mrtva
+    ok: 1
+- veta: 'Posádka tedy měla po ruce přístroj, který měl umět přesně to, co potřebovala: zavolat o pomoc z místa, odkud se nikdo nedovolá.'
+  vis: iapetus
+  lbl: Přístroj na zavolání pomoci
+  o:
+    m: vysilacka
+    volat: 1
+- veta: Proč to neudělala, dodnes nikdo neví.
+  vis: iapetus
+  lbl: Proč nezavolali?
+  o:
+    m: vysilacka
+    proc: 1
 - veta: Uplynuly tři roky.
   vis: iapetus
   lbl: O tři roky později
@@ -678,11 +639,6 @@ animace:
   lbl: Otázky pro diváky
   o:
     m: divaci
-- veta: 'Jednou to opravdu vyšlo: anonymní tip pomohl v roce 2948 najít člověka osm let po únosu.'
-  vis: iapetus
-  lbl: Anonymní tip · 2948
-  o:
-    m: tip
 - veta: U C-6 se na odpověď pořád čeká.
   vis: iapetus
   lbl: Případ C-6
@@ -743,19 +699,17 @@ animace:
     tma: 1
 ---
 
-V roce 2944 byla průzkumná loď Tintern Abbey na rutinní obhlídce. Mapovala vnější planety Sluneční soustavy. Nad Iapetem, měsícem Saturnu, ale senzory ukázaly něco, co tam nemělo být. Několik metrů pod povrchem ležel předmět, který nikdo neuměl určit.
-
-Saturn je druhá největší planeta soustavy a lidé se na něj odjakživa rádi dívají. Prázdninové domy s výhledem na prstence patří k nejžádanějším nemovitostem v soustavě a ty nejhonosnější stojí miliardy.
+Nad Iapetem, měsícem Saturnu, ukázaly senzory něco, co tam nemělo být. Psal se rok 2944 a průzkumná loď Tintern Abbey byla na rutinní obhlídce. Mapovala vnější planety Sluneční soustavy. Několik metrů pod povrchem ležel předmět, který nikdo neuměl určit.
 
 Iapetus má dvě tváře. Jedna polovina je světlá, druhá temná, zasypaná prachem ze Saturnových prstenců. Na té temné nikdo nežije. V předchozích desetiletích se tam zkoušely těžké zbraně, a tak všichni čekali velkou nevybuchlou munici. Námořnictvo poslalo skupinu, která ji měla prozkoumat a uklidit. Bagry se prokousaly kamenitým ledem. Bomba tam nebyla. Pod ledem ležela loď, skoro celá.
 
 Byl to Zeus od Roberts Space Industries, první loď s kvantovým pohonem, kterou si mohli koupit i civilisté. Historici ho považují za praotce dnešních osobních lodí, od Aurory po Constellation. Námořnictvo hned povolalo archeology.
 
-Zeus měl krušné začátky. V roce 2136 se prototypu při letu, který sledoval celý svět, roztrhl trup a zkušební pilot zahynul. Firma tehdy požádala o pomoc zkušební pilotku námořnictva Michelle Saleno. Ta celý rok trvala na změnách, než do lodi poprvé usedla. Práce zkušebního pilota podle ní nebyla o riziku, ale o výsledcích, a bezpečně přistát bylo stejně důležité jako nebojácně letět vpřed. Sama prohlašovala, že hodlá zemřít stářím, ne při zkušebním letu. Do prodeje šel Zeus až s úplně novým trupem, v roce 2140. Že ten trup něco vydrží, ukázal i vrak pod ledem.
+Zeus měl krušné začátky. V roce 2136 se prototypu při letu, který sledoval celý svět, roztrhl trup a zkušební pilot zahynul. Firma tehdy požádala o pomoc zkušební pilotku námořnictva Michelle Saleno. Ta celý rok trvala na změnách, než do lodi poprvé usedla. Sama prohlašovala, že hodlá zemřít stářím, ne při zkušebním letu. Do prodeje šel Zeus až s úplně novým trupem, v roce 2140. Že ten trup něco vydrží, ukázal i vrak pod ledem.
 
 Na ocasu prosvítalo skrz led označení C-6. V záznamech výrobce k němu patřilo jediné datum: 10. srpna 2255.
 
-Lidé tehdy ještě neznali zkratku k cizím hvězdám. Do prvního známého průletu skokovým bodem zbývalo šestnáct let. Cesta k jinému slunci měla trvat přes sto let. Vydala se na ni Artemis s pěti tisíci kolonisty, ale po pěti letech přestala posílat denní hlášení a nikdo už ji nespatřil. To bylo osmnáct let před zkouškou C-6.
+Lidé tehdy ještě neznali zkratku k cizím hvězdám. Cesta k jinému slunci měla trvat přes sto let. Vydala se na ni Artemis s pěti tisíci kolonisty, ale po pěti letech přestala posílat denní hlášení a nikdo už ji nespatřil.
 
 Zeus C-6 toho dne vezl na zkoušku nový komunikační systém pro hluboký vesmír. Měl se dovolat i z mrtvých oblastí, odkud běžné vysílání neprojde.
 
@@ -767,19 +721,19 @@ Ve dvanáct hodin čekaly týmy na světlé straně na první zprávu. Nepřišl
 
 Záchranáři oblast prohledali, jak nejlépe mohli. Krátce předtím tam ale spadly mohutné laviny a po lodi se nenašla jediná stopa. Po týdnu byla posádka prohlášena za mrtvou. Tři jména přibyla na zeď cti v sídle firmy na Zemi a jsou na ní dodnes. Na skoro sedm set let to byl konec příběhu.
 
-O sedm let později, také v srpnu, zmizela u Neptunu nákladní loď Goodman. Během několika měsíců po ní dvě další. Tam se nakonec vysvětlení našlo: roku 2271 v těch místech Nick Croshaw proletěl skokovým bodem do cizí soustavy. Lidstvo se rozletělo ke hvězdám. Výrobce Zeusu za vlády Messerů přišel o armádní zakázky a po jejich pádu je zase získal zpátky. C-6 celou tu dobu ležel pod ledem, v kraji, kde se později zkoušely těžké zbraně.
+O sedm let později, také v srpnu, zmizela u Neptunu nákladní loď Goodman. Během několika měsíců po ní dvě další. Tam se nakonec vysvětlení našlo: roku 2271 v těch místech Nick Croshaw proletěl skokovým bodem do cizí soustavy. Lidstvo se rozletělo ke hvězdám. C-6 celou tu dobu ležel pod ledem, v kraji, kde se později zkoušely těžké zbraně.
 
 Teď stála loď znovu před lidmi. Jeden motor vytržený z uložení a ožehlý, příď pomačkaná od nárazu, jinak skoro bez poškození. Vyšetřovatelé usoudili, že nejspíš dosedla poměrně měkce a teprve potom ji pohřbila lavina. Jestli spadla dřív, než posádka loď opustila, nebo až po ní, není jasné. Kabina zůstala celou dobu uzavřená. Historici ji otevřeli a čekali, že v ní najdou tři mrtvé. Nebyl tam nikdo.
 
 Chyběly všechny tři skafandry. Chyběl stan pro přežití, jídlo, voda a uhlíkové filtry, podle odhadu zásoby pro tři lidi na pět dní. Chyběla i černá skříňka. Vykradači hrobů by ale sotva nechali na místě cenné součástky, a kabinu zjevně nikdo neprohledával. V odpadcích ležely použité obvazy a prázdné obaly od jídla. Posádka tedy náraz nejspíš přežila. Někdo z ní byl možná zraněný. A potom loď opustila.
 
-Kam šla, to neprozradily ani dva týdny hledání v okolí. Zeus proto odvezli na Zemi, do laboratoří RSI. Tam se záhada ještě prohloubila.
-
-Nová vysílačka byla v naprostém pořádku. Pozdější zkušební lety dokázaly, že ten systém funguje. Posádka tedy měla po ruce přístroj, který měl umět přesně to, co potřebovala: zavolat o pomoc z místa, odkud se nikdo nedovolá. Proč to neudělala, dodnes nikdo neví.
-
-Ve starém palubním počítači se našel ještě jeden záznam. Krátce po vstupu nad temnou stranu přešlo řízení lodi z velitelky Cloverly na Eve Price Murray. Důvod v něm nebyl. Mohlo to být obyčejné střídání, nebo první známka, že je něco špatně. Odpověď by snad znala černá skříňka, jenže ta je pryč.
-
 A pak tu byla signální pistole, jediná na palubě. Lidé, kteří odnesli jídlo, vodu i stan, nechali ležet věc, která měla záchranářům ukázat, kde jsou.
+
+Kam posádka šla, neprozradily ani dva týdny hledání v okolí. Zeus proto odvezli na Zemi, do laboratoří RSI. Tam se záhada ještě prohloubila.
+
+Ve starém palubním počítači se zachoval záznam z letu. Krátce po vstupu nad temnou stranu přešlo řízení lodi z velitelky Cloverly na Eve Price Murray. Důvod v něm nebyl. Mohlo to být obyčejné střídání, nebo první známka, že je něco špatně. Odpověď by snad znala černá skříňka, jenže ta je pryč.
+
+Největší hádankou ale byla nová vysílačka. Byla v naprostém pořádku. Pozdější zkušební lety dokázaly, že ten systém funguje. Posádka tedy měla po ruce přístroj, který měl umět přesně to, co potřebovala: zavolat o pomoc z místa, odkud se nikdo nedovolá. Proč to neudělala, dodnes nikdo neví.
 
 Uplynuly tři roky. Na temné straně se chystala těžba vody a průzkumníci tam hloubili zkušební vrty. Při jednom z nich narazili na skafandr s nášivkou C-6. Byl prázdný.
 
@@ -787,6 +741,6 @@ Od vraku ho dělilo skoro pět set kilometrů. Ležel na opačnou stranu, než b
 
 Zásoby na pět dní odnesli z lodi tři lidé. Čí skafandr to byl a proč v něm nikdo nebyl, se neví. Zabloudil ten člověk v ledové pustině? Nebo před něčím utíkal?
 
-Příběh lodi C-6 převyprávěl divákům pořad Untold Tales, který se věnuje nevysvětleným událostem. Jeho díly obvykle končí otázkami bez odpovědi a výzvou, ať je diváci zkusí rozluštit. Jednou to opravdu vyšlo: anonymní tip pomohl v roce 2948 najít člověka osm let po únosu. U C-6 se na odpověď pořád čeká.
+Příběh lodi C-6 převyprávěl divákům pořad Untold Tales, který se věnuje nevysvětleným událostem. Jeho díly obvykle končí otázkami bez odpovědi a výzvou, ať je diváci zkusí rozluštit. U C-6 se na odpověď pořád čeká.
 
 Jméno Zeus se mezitím vrátilo do vesmíru. RSI postavila novou loď, Zeus Mk II, jako poctu té původní. Ta z Iapetu ale svůj příběh nedopověděla. O zbylých dvou skafandrech není žádná zpráva. Černá skříňka se nikdy nenašla. Historici doufají, že kdyby se jednou objevila, řekne víc. Do té doby zůstává jen obraz, který nedává smysl. Posádka zřejmě přežila náraz a měla vysílačku, která fungovala. Přesto od ní odešla do tmy.

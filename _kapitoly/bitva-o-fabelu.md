@@ -104,59 +104,23 @@ zdroje:
 dabing:
 - veta: „Mariňák sám zastavil útok Vanduulů.“
   v: „Mariňák sám zastavil útok Vandúlů.“
-- veta: Tak zněl titulek listu Terra Gazette po
+- veta: Tak zněl titulek listu Terra Gazette po bitvě o Fabelu.
   v: Tak zněl titulek listu Tera Gazet po bitvě o Fabelu.
 - veta: Impérium mu uvěřilo.
   v: Impérium mu uvěřilo.
-- veta: Fabela byla odlehlá hornická osada v
+- veta: Fabela byla odlehlá hornická osada v soustavě Caliban, na kterou se dávno zapomnělo. 15. srpna 2825 ji napadl vanduulský klan.
   v: Fabela byla odlehlá hornická osada v soustavě Kaliban, na kterou se dávno zapomnělo. Patnáctého srpna dva tisíce osm set dvacet pět ji napadl vandúlský klan.
 - veta: Potom se do ní sjeli novináři.
   v: Potom se do ní sjeli novináři.
-- veta: Ukazovali doutnající trosky a obyvatele,
+- veta: Ukazovali doutnající trosky a obyvatele, kteří byli pevně odhodlaní osadu znovu postavit.
   v: Ukazovali doutnající trosky a obyvatele, kteří byli pevně odhodlaní osadu znovu postavit.
-- veta: Vládní činitelé zatím ve vysílání
+- veta: Vládní činitelé zatím ve vysílání vysvětlovali, že útok odrazila jejich nová strategie.
   v: Vládní činitelé zatím ve vysílání vysvětlovali, že útok odrazila jejich nová strategie.
-- veta: Takovou zprávu impérium potřebovalo.
-  v: Takovou zprávu impérium potřebovalo.
-- veta: S Vanduuly se lidé poprvé setkali roku 2681
-  v: S Vandúly se lidé poprvé setkali roku dva tisíce šest set osmdesát jedna v soustavě Orion.
-- veta: Klan tehdy přepadl osadu Dell Township a ze
-  v: Klan tehdy přepadl osadu Del Taunšip a ze všech osadníků přežil jediný.
-- veta: V roce 2712 padl celý Orion.
-  v: V roce dva tisíce sedm set dvanáct padl celý Orion.
-- veta: Na konci roku 2736 podlehl po čtyřletém
-  v: Na konci roku dva tisíce sedm set třicet šest podlehl po čtyřletém obléhání Tiber a za pár dní ho následoval Virgil.
-- veta: Miliony lidí přišly o domov.
-  v: Miliony lidí přišly o domov.
-- veta: Dva roky po pádu Virgilu se nájezdníci
-  v: Dva roky po pádu Virgilu se nájezdníci objevili i v Kalibanu.
-- veta: Vraceli se dvakrát až pětkrát do roka.
-  v: Vraceli se dvakrát až pětkrát do roka.
-- veta: Klanům šlo podle všeho hlavně o suroviny.
-  v: Klanům šlo podle všeho hlavně o suroviny.
-- veta: Udeřily a zmizely.
-  v: Udeřily a zmizely.
-- veta: Messerové poslali do soustavy malou posádku
-  v: Messerové poslali do soustavy malou posádku námořnictva a nechali rozmístit senzory.
-- veta: Obyvatelům to nestačilo, další pomoc ale
-  v: Obyvatelům to nestačilo, další pomoc ale nepřišla.
-- veta: A když se v roce 2792 jejich režim hroutil,
-  v: A když se v roce dva tisíce sedm set devadesát dva jejich režim hroutil, odvolali vojáky i odtud, aby jinde potlačovali nepokoje.
-- veta: Do téměř nechráněné soustavy tehdy vtrhl
-  v: Do téměř nechráněné soustavy tehdy vtrhl klan a zahynulo přes sto lidí.
-- veta: Nová vláda to chtěla změnit.
-  v: Nová vláda to chtěla změnit.
-- veta: Imperátorka Erin Toi a Senát obrátili armádu
-  v: Imperátorka Erin Toj a Senát obrátili armádu od politických odpůrců k vandúlské hranici.
-- veta: Ve městech a osadách Calibanu, Elysia a Vegy
-  v: Ve městech a osadách Kalibanu, Elysia a Vegy vyrostly základny mariňáků a objevila se tam moderní technika.
-- veta: Fabela vypadala jako důkaz, že to funguje.
-  v: Fabela vypadala jako důkaz, že to funguje.
-- veta: A měla i svého hrdinu.
-  v: A měla i svého hrdinu.
+- veta: Fabela měla i svého hrdinu.
+  v: Fabela měla i svého hrdinu.
 - veta: Jmenoval se Paul Barlow.
   v: Jmenoval se Pól Bárlou.
-- veta: Patřil k mariňákům, kteří si nové lidi sami
+- veta: Patřil k mariňákům, kteří si nové lidi sami vybírají z ostatních složek ozbrojených sil.
   v: Patřil k mariňákům, kteří si nové lidi sami vybírají z ostatních složek ozbrojených sil.
 - veta: Ze svého družstva přežil jako jediný.
   v: Ze svého družstva přežil jako jediný.
@@ -164,61 +128,95 @@ dabing:
   v: Oficiální příběh zněl takto.
 - veta: Barlow zázrakem přečkal první nálet.
   v: Bárlou zázrakem přečkal první nálet.
-- veta: Vyhrabal se z trosek a běžel k Ballistě,
+- veta: Vyhrabal se z trosek a běžel k Ballistě, pojízdnému odpalovači protiletadlových raket, aby vyslal nouzové volání.
   v: Vyhrabal se z trosek a běžel k Balistě, pojízdnému odpalovači protiletadlových raket, aby vyslal nouzové volání.
-- veta: Když se bombardéry vrátily, zničil z ní
+- veta: Když se bombardéry vrátily, zničil z ní několik cílů.
   v: Když se bombardéry vrátily, zničil z ní několik cílů.
 - veta: Přežil i druhý nálet.
   v: Přežil i druhý nálet.
-- veta: Zbylé lodě přiletěly z jiného směru a
+- veta: Zbylé lodě přiletěly z jiného směru a dopadly stejně.
   v: Zbylé lodě přiletěly z jiného směru a dopadly stejně.
-- veta: Posily pak ohlásily, že jediný mariňák
+- veta: Posily pak ohlásily, že jediný mariňák porazil celou vanduulskou letku.
   v: Posily pak ohlásily, že jediný mariňák porazil celou vandúlskou letku.
-- veta: Reportéři se předháněli, kdo přinese
+- veta: Reportéři se předháněli, kdo přinese exkluzivní zprávu.
   v: Reportéři se předháněli, kdo přinese exkluzivní zprávu.
-- veta: Ani Terra Gazette přitom nebyla bezvýznamný
+- veta: Ani Terra Gazette přitom nebyla bezvýznamný plátek.
   v: Ani Tera Gazet přitom nebyla bezvýznamný plátek.
-- veta: Za Messerů patřila k několika velkým médiím,
+- veta: Za Messerů patřila k několika velkým médiím, která se snažila zůstat nezávislá, než ji v roce 2638 donutili psát ve prospěch režimu.
   v: Za Messerů patřila k několika velkým médiím, která se snažila zůstat nezávislá, než ji v roce dva tisíce šest set třicet osm donutili psát ve prospěch režimu.
 - veta: Teď oslavovala osamělého mariňáka.
   v: Teď oslavovala osamělého mariňáka.
+- veta: Takovou zprávu impérium potřebovalo.
+  v: Takovou zprávu impérium potřebovalo.
+- veta: S Vanduuly se lidé poprvé setkali roku 2681 v soustavě Orion.
+  v: S Vandúly se lidé poprvé setkali roku dva tisíce šest set osmdesát jedna v soustavě Orion.
+- veta: Klan tehdy přepadl osadu Dell Township a ze všech osadníků přežil jediný.
+  v: Klan tehdy přepadl osadu Del Taunšip a ze všech osadníků přežil jediný.
+- veta: V roce 2712 padl celý Orion.
+  v: V roce dva tisíce sedm set dvanáct padl celý Orion.
+- veta: Na konci roku 2736 podlehl po čtyřletém obléhání Tiber a za pár dní ho následoval Virgil.
+  v: Na konci roku dva tisíce sedm set třicet šest podlehl po čtyřletém obléhání Tiber a za pár dní ho následoval Virgil.
+- veta: Miliony lidí přišly o domov.
+  v: Miliony lidí přišly o domov.
+- veta: Dva roky po pádu Virgilu se nájezdníci objevili i v Calibanu.
+  v: Dva roky po pádu Virgilu se nájezdníci objevili i v Kalibanu.
+- veta: Vraceli se dvakrát až pětkrát do roka.
+  v: Vraceli se dvakrát až pětkrát do roka.
+- veta: Klanům šlo podle všeho hlavně o suroviny.
+  v: Klanům šlo podle všeho hlavně o suroviny.
+- veta: Udeřily a zmizely.
+  v: Udeřily a zmizely.
+- veta: Messerové poslali do soustavy malou posádku námořnictva a nechali rozmístit senzory.
+  v: Messerové poslali do soustavy malou posádku námořnictva a nechali rozmístit senzory.
+- veta: Obyvatelům to nestačilo, další pomoc ale nepřišla.
+  v: Obyvatelům to nestačilo, další pomoc ale nepřišla.
+- veta: A když se v roce 2792 jejich režim hroutil, odvolali vojáky i odtud, aby jinde potlačovali nepokoje.
+  v: A když se v roce dva tisíce sedm set devadesát dva jejich režim hroutil, odvolali vojáky i odtud, aby jinde potlačovali nepokoje.
+- veta: Do téměř nechráněné soustavy tehdy vtrhl klan a zahynulo přes sto lidí.
+  v: Do téměř nechráněné soustavy tehdy vtrhl klan a zahynulo přes sto lidí.
+- veta: Nová vláda to chtěla změnit.
+  v: Nová vláda to chtěla změnit.
+- veta: Imperátorka Erin Toi a Senát obrátili armádu od politických odpůrců k vanduulské hranici.
+  v: Imperátorka Erin Toj a Senát obrátili armádu od politických odpůrců k vandúlské hranici.
+- veta: Ve městech a osadách Calibanu, Elysia a Vegy vyrostly základny mariňáků a objevila se tam moderní technika.
+  v: Ve městech a osadách Kalibanu, Elysia a Vegy vyrostly základny mariňáků a objevila se tam moderní technika.
+- veta: První Ballisty vznikly v roce 2822, jen tři roky před útokem, na podvozku vysloužilé plošiny Atlas.
+  v: První Balisty vznikly v roce dva tisíce osm set dvacet dva, jen tři roky před útokem, na podvozku vysloužilé plošiny Atlas.
+- veta: Společnost Anvil je navrhla právě proti nepříteli, který přilétá ze vzduchu a z vesmíru.
+  v: Společnost Envil je navrhla právě proti nepříteli, který přilétá ze vzduchu a z vesmíru.
+- veta: Fabela vypadala jako důkaz, že to funguje.
+  v: Fabela vypadala jako důkaz, že to funguje.
 - veta: Barlowa vozili po celém impériu jako hrdinu.
   v: Bárlova vozili po celém impériu jako hrdinu.
 - veta: Roky plynuly a z bitvy se stala legenda.
   v: Roky plynuly a z bitvy se stala legenda.
 - veta: V Calibanu nájezdy pokračovaly.
   v: V Kalibanu nájezdy pokračovaly.
-- veta: V roce 2859 se v tamním pásu asteroidů
+- veta: V roce 2859 se v tamním pásu asteroidů střetl velký klan s 31. bojovou skupinou.
   v: V roce dva tisíce osm set padesát devět se v tamním pásu asteroidů střetl velký klan s třicátou první bojovou skupinou.
 - veta: Pak Vanduulové na čtvrt století zmizeli.
   v: Pak Vandúlové na čtvrt století zmizeli.
-- veta: V roce 2870 dostala bojová skupina jiný úkol
+- veta: V roce 2870 dostala bojová skupina jiný úkol a soustavu zůstala hlídat jediná logistická letka.
   v: V roce dva tisíce osm set sedmdesát dostala bojová skupina jiný úkol a soustavu zůstala hlídat jediná logistická letka.
 - veta: Vanduulové se vrátili v červenci 2884.
   v: Vandúlové se vrátili v červenci dva tisíce osm set osmdesát čtyři.
 - veta: Klan tentokrát vedla obří loď Kingship.
   v: Klan tentokrát vedla obří loď Kingšip.
-- veta: Letka získala čas, díky kterému uprchly přes
+- veta: Letka získala čas, díky kterému uprchly přes tři miliony lidí, a téměř celá při tom zahynula.
   v: Letka získala čas, díky kterému uprchly přes tři miliony lidí, a téměř celá při tom zahynula.
 - veta: Caliban padl.
   v: Kaliban padl.
-- veta: Podle odhadů zemřelo přes pět a půl milionu
+- veta: Podle odhadů zemřelo přes pět a půl milionu lidí.
   v: Podle odhadů zemřelo přes pět a půl milionu lidí.
-- veta: Novináři vyhledali nejslavnějšího žijícího
+- veta: Novináři vyhledali nejslavnějšího žijícího hrdinu námořní pěchoty a chtěli slyšet, co tomu říká.
   v: Novináři vyhledali nejslavnějšího žijícího hrdinu námořní pěchoty a chtěli slyšet, co tomu říká.
-- veta: Od bitvy o Fabelu tehdy uplynulo padesát
+- veta: Od bitvy o Fabelu tehdy uplynulo padesát devět let.
   v: Od bitvy o Fabelu tehdy uplynulo padesát devět let.
-- veta: Paul Barlow se přiznal, že o ní celou tu
+- veta: Paul Barlow se přiznal, že o ní celou tu dobu lhal.
   v: Pól Bárlou se přiznal, že o ní celou tu dobu lhal.
-- veta: „Nejsem žádný zatracený hrdina,“ řekl listu
+- veta: „Nejsem žádný zatracený hrdina,“ řekl listu New United. „Jen přeživší, který se snaží žít ve vlastním stínu.“
   v: '[vážně] „Nejsem žádný zatracený hrdina,“ řekl listu Ňú Junajtid. „Jen přeživší, který se snaží žít ve vlastním stínu.“'
-- veta: Rozhovor otiskl list, který měl s lží
-  v: Rozhovor otiskl list, který měl s lží vlastní zkušenost.
-- veta: Za Messerů sloužil propagandě.
-  v: Za Messerů sloužil propagandě.
-- veta: V roce 2792 změnil jméno na New United, aby
-  v: V roce dva tisíce sedm set devadesát dva změnil jméno na Ňú Junajtid, aby se od své minulosti oddělil.
-- veta: Barlow pak s novinářkou Melanií Andrieux
+- veta: Barlow pak s novinářkou Melanií Andrieux napsal knihu, v níž postavil obě verze té noci vedle sebe.
   v: Bárlou pak s novinářkou Melánií Andrijé napsal knihu, v níž postavil obě verze té noci vedle sebe.
 - veta: Jmenuje se A Good Lie.
   v: Jmenuje se E Gud Laj.
@@ -228,25 +226,25 @@ dabing:
   v: Podle Bárlova začala ta noc jako každá jiná.
 - veta: Většinu družstva vystřídala třetí hlídka.
   v: Většinu družstva vystřídala třetí hlídka.
-- veta: Mariňáci se sešli v kasárnách, pili a hráli
+- veta: Mariňáci se sešli v kasárnách, pili a hráli Trigger.
   v: Mariňáci se sešli v kasárnách, pili a hráli Trigr.
-- veta: Barlow měl nejnižší hodnost, a tak ho
+- veta: Barlow měl nejnižší hodnost, a tak ho poslali pro pivo.
   v: Bárlou měl nejnižší hodnost, a tak ho poslali pro pivo.
-- veta: Opilý se potácel k malému obchodu, když
+- veta: Opilý se potácel k malému obchodu, když noční oblohu prořízl děsivý zvuk.
   v: Opilý se potácel k malému obchodu, když noční oblohu prořízl děsivý zvuk.
-- veta: O pár vteřin později ležel kosmodrom i
+- veta: O pár vteřin později ležel kosmodrom i vojenské zázemí v troskách.
   v: O pár vteřin později ležel kosmodrom i vojenské zázemí v troskách.
-- veta: Barlow se vyprostil z trosek a dusil se
+- veta: Barlow se vyprostil z trosek a dusil se zvířeným prachem.
   v: Bárlou se vyprostil z trosek a dusil se zvířeným prachem.
-- veta: V oficiální verzi právě tady pochopil, že
+- veta: V oficiální verzi právě tady pochopil, že osadu může zachránit jen on.
   v: V oficiální verzi právě tady pochopil, že osadu může zachránit jen on.
 - veta: Ve skutečnosti utíkal.
   v: Ve skutečnosti utíkal.
-- veta: Chtěl se schovat v dole a počkat, až bude po
+- veta: Chtěl se schovat v dole a počkat, až bude po všem.
   v: Chtěl se schovat v dole a počkat, až bude po všem.
-- veta: Na malém prostranství u dolu narazil na
+- veta: Na malém prostranství u dolu narazil na Ignacia Assafa.
   v: Na malém prostranství u dolu narazil na Ignásia Asafa.
-- veta: Assaf býval horník a živil se sběrem starého
+- veta: Assaf býval horník a živil se sběrem starého vybavení.
   v: Asaf býval horník a živil se sběrem starého vybavení.
 - veta: Při prvním náletu ho zranily střepiny.
   v: Při prvním náletu ho zranily střepiny.
@@ -254,75 +252,65 @@ dabing:
   v: Neschovával se.
 - veta: Promýšlel, jak Vanduuly zastavit.
   v: Promýšlel, jak Vandúly zastavit.
-- veta: Nedaleko stála Ballista, která čekala na
+- veta: Nedaleko stála Ballista, která čekala na údržbu.
   v: Nedaleko stála Balista, která čekala na údržbu.
-- veta: Nebyla v hlavním skladu, a proto patřila k
+- veta: Nebyla v hlavním skladu, a proto patřila k několika málo strojům, které nálet přečkaly.
   v: Nebyla v hlavním skladu, a proto patřila k několika málo strojům, které nálet přečkaly.
-- veta: K jejímu zpřístupnění bylo potřeba vojenské
+- veta: K jejímu zpřístupnění bylo potřeba vojenské oprávnění.
   v: K jejímu zpřístupnění bylo potřeba vojenské oprávnění.
 - veta: Barlow je měl.
   v: Bárlou je měl.
-- veta: Byl to na tu dobu nový stroj.
-  v: Byl to na tu dobu nový stroj.
-- veta: První Ballisty vznikly v roce 2822, jen tři
-  v: První Balisty vznikly v roce dva tisíce osm set dvacet dva, jen tři roky před útokem, na podvozku vysloužilé plošiny Atlas.
-- veta: Společnost Anvil je navrhla právě proti
-  v: Společnost Envil je navrhla právě proti nepříteli, který přilétá ze vzduchu a z vesmíru.
-- veta: Teď stála jedna z nich před člověkem, který
-  v: Teď stála jedna z nich před člověkem, který ji chtěl použít, a před vojákem, který chtěl utéct.
-- veta: Assaf opilého a otřeseného mariňáka uklidnil
+- veta: Stroj teď stál mezi člověkem, který ho chtěl použít, a vojákem, který chtěl utéct.
+  v: Stroj teď stál mezi člověkem, který ho chtěl použít, a vojákem, který chtěl utéct.
+- veta: Assaf opilého a otřeseného mariňáka uklidnil a přesvědčil ho, aby Ballistu odemkl.
   v: Asaf opilého a otřeseného mariňáka uklidnil a přesvědčil ho, aby Balistu odemkl.
 - veta: Oba vlezli dovnitř.
   v: Oba vlezli dovnitř.
-- veta: Barlow skočil na místo řidiče a vyslal
+- veta: Barlow skočil na místo řidiče a vyslal nouzové volání.
   v: Bárlou skočil na místo řidiče a vyslal nouzové volání.
 - veta: Na místo střelce usedl Assaf.
   v: Na místo střelce usedl Asaf.
-- veta: Když se Vanduulové vrátili, Assaf těžce
+- veta: Když se Vanduulové vrátili, Assaf těžce poškodil bombardér Void, který napáchal nejvíc škod.
   v: Když se Vandúlové vrátili, Asaf těžce poškodil bombardér Vojd, který napáchal nejvíc škod.
-- veta: Stroje tohoto typu nosí torpéda i výsadkové
-  v: Stroje tohoto typu nosí torpéda i výsadkové čluny.
-- veta: Ostatní se rozdělili a začali útočit
+- veta: Ostatní se rozdělili a začali útočit postupně z různých stran.
   v: Ostatní se rozdělili a začali útočit postupně z různých stran.
 - veta: Assaf pálil, jak nejrychleji to šlo.
   v: Asaf pálil, jak nejrychleji to šlo.
-- veta: Sestřelil druhý bombardér a dvě stíhačky
+- veta: Sestřelil druhý bombardér a dvě stíhačky Scythe, stroje, které se staly symbolem hrůzy z vanduulských nájezdů.
   v: Sestřelil druhý bombardér a dvě stíhačky Sajt, stroje, které se staly symbolem hrůzy z vandúlských nájezdů.
 - veta: Pak Ballistě došly rakety.
   v: Pak Balistě došly rakety.
-- veta: Vojenské zázemí osady leželo v troskách a
-  v: Vojenské zázemí osady leželo v troskách a další nebylo kde vzít.
-- veta: Barlow si byl jistý, že ji Vanduulové při
+- veta: Barlow si byl jistý, že ji Vanduulové při dalším průletu zničí.
   v: Bárlou si byl jistý, že ji Vandúlové při dalším průletu zničí.
-- veta: Vytáhl raněného Assafa ven a spěchal s ním k
+- veta: Vytáhl raněného Assafa ven a spěchal s ním k dolu.
   v: Vytáhl raněného Asafa ven a spěchal s ním k dolu.
-- veta: Ještě tam nedošli, když se nebe zaplnilo
+- veta: Ještě tam nedošli, když se nebe zaplnilo zvukem blížících se lodí.
   v: Ještě tam nedošli, když se nebe zaplnilo zvukem blížících se lodí.
 - veta: Barlow myslel, že je po nich.
   v: Bárlou myslel, že je po nich.
 - veta: Byla to letka námořnictva.
   v: Byla to letka námořnictva.
-- veta: Posily našly na bojišti zničené vanduulské
+- veta: Posily našly na bojišti zničené vanduulské lodě a mariňáka, který na ně mával.
   v: Posily našly na bojišti zničené vandúlské lodě a mariňáka, který na ně mával.
 - veta: Pro Assafa přiletěly pozdě.
   v: Pro Asafa přiletěly pozdě.
 - veta: Svým zraněním podlehl.
   v: Svým zraněním podlehl.
-- veta: Barlowovi nadřízení se pravdu dozvěděli, až
+- veta: Barlowovi nadřízení se pravdu dozvěděli, až když ho důkladně vyslechli.
   v: Bárlovovi nadřízení se pravdu dozvěděli, až když ho důkladně vyslechli.
-- veta: To už ale světem běžely titulky o osamělém
+- veta: To už ale světem běžely titulky o osamělém hrdinovi.
   v: To už ale světem běžely titulky o osamělém hrdinovi.
-- veta: Velení se rozhodlo, že neopraví zprávy, ale
+- veta: Velení se rozhodlo, že neopraví zprávy, ale výpověď.
   v: Velení se rozhodlo, že neopraví zprávy, ale výpověď.
-- veta: Barlow měl děj zjednodušit a trapné
+- veta: Barlow měl děj zjednodušit a trapné podrobnosti vynechat, jinak mu hrozil vojenský soud.
   v: Bárlou měl děj zjednodušit a trapné podrobnosti vynechat, jinak mu hrozil vojenský soud.
-- veta: Od pádu Messerů, za nichž se dějiny psaly na
+- veta: Od pádu Messerů, za nichž se dějiny psaly na rozkaz, uplynulo třiatřicet let.
   v: Od pádu Messerů, za nichž se dějiny psaly na rozkaz, uplynulo třiatřicet let.
 - veta: Mladý mariňák souhlasil.
   v: Mladý mariňák souhlasil.
-- veta: Věřil, že je to dobrá lež a že impériu
+- veta: Věřil, že je to dobrá lež a že impériu prospěje.
   v: Věřil, že je to dobrá lež a že impériu prospěje.
-- veta: To rozhodnutí ho pronásledovalo do konce
+- veta: To rozhodnutí ho pronásledovalo do konce života.
   v: To rozhodnutí ho pronásledovalo do konce života.
 - veta: Obě verze se přitom v mnohém shodují.
   v: Obě verze se přitom v mnohém shodují.
@@ -332,31 +320,27 @@ dabing:
   v: Zničené lodě také.
 - veta: Nouzové volání opravdu vyslal Barlow.
   v: Nouzové volání opravdu vyslal Bárlou.
-- veta: Oficiální příběh ale mluvil o celé poražené
-  v: Oficiální příběh ale mluvil o celé poražené letce.
-- veta: V Barlowově vyprávění Ballista sestřelila
-  v: V Bárlovově vyprávění Balista sestřelila tři stroje, čtvrtý těžce poškodila a zbylé útočníky zachytilo námořnictvo.
-- veta: Hlavní rozdíl byl v tom, kdo seděl na místě
+- veta: Hlavní rozdíl byl v tom, kdo seděl na místě střelce.
   v: Hlavní rozdíl byl v tom, kdo seděl na místě střelce.
-- veta: Barlowovo přiznání impérium nakrátko
+- veta: Barlowovo přiznání impérium nakrátko ohromilo.
   v: Bárlovovo přiznání impérium nakrátko ohromilo.
 - veta: Legendu ale z paměti lidí nevytlačilo.
   v: Legendu ale z paměti lidí nevytlačilo.
-- veta: Námořní pěchota trvala na své verzi a
+- veta: Námořní pěchota trvala na své verzi a Barlowova slova odmítla komentovat.
   v: Námořní pěchota trvala na své verzi a Bárlovova slova odmítla komentovat.
 - veta: Oficiální vyšetřování nikdy neproběhlo.
   v: Oficiální vyšetřování nikdy neproběhlo.
-- veta: Z Barlowova družstva nepřežil nikdo, kdo by
+- veta: Z Barlowova družstva nepřežil nikdo, kdo by mohl svědčit, a Assaf byl mrtvý.
   v: Z Bárlovova družstva nepřežil nikdo, kdo by mohl svědčit, a Asaf byl mrtvý.
-- veta: Proti legendě tak zůstalo slovo jediného
+- veta: Proti legendě tak zůstalo slovo jediného muže.
   v: Proti legendě tak zůstalo slovo jediného muže.
-- veta: Barlow zbytek života pomáhal veteránům s
+- veta: Barlow zbytek života pomáhal veteránům s posttraumatickou stresovou poruchou.
   v: Bárlou zbytek života pomáhal veteránům s posttraumatickou stresovou poruchou.
-- veta: Veškerý výtěžek z knihy dostala Assafova
+- veta: Veškerý výtěžek z knihy dostala Assafova rodina.
   v: Veškerý výtěžek z knihy dostala Asafova rodina.
-- veta: Soustavu Caliban dnes ovládají Vanduulové a
+- veta: Soustavu Caliban dnes ovládají Vanduulové a nejsou v ní známí žádní lidští obyvatelé.
   v: Soustavu Kaliban dnes ovládají Vandúlové a nejsou v ní známí žádní lidští obyvatelé.
-- veta: Po muži, který tu noc bránil Fabelu, zůstalo
+- veta: 'Po muži, který tu noc bránil Fabelu, zůstalo v Barlowově knize věnování:'
   v: 'Po muži, který tu noc bránil Fabelu, zůstalo v Bárlovově knize věnování:'
 - veta: „Dějiny na tebe možná zapomenou.
   v: '[vážně] „Dějiny na tebe možná zapomenou.'
@@ -369,432 +353,600 @@ obrazek:
   alt: Ballista odpaluje rakety na vanduulské lodě nad osadou Fabela
   popisek: "Bitva o Fabelu · obrázek z comm-linku RSI · © Cloud Imperium Games"
 animace:
-- veta: "„Mariňák sám zastavil útok Vanduulů.“"
+- veta: „Mariňák sám zastavil útok Vanduulů.“
   vis: img
-  o: {"src": "assets/dejiny/fabela-bitva.webp", "cap": "Obrázek z comm-linku RSI · © Cloud Imperium Games", "fx": "glow", "gx": 0.36, "gy": 0.15, "gr": 0.05}
-- veta: "Tak zněl titulek listu Terra Gazette po"
+  o:
+    src: assets/dejiny/fabela-bitva.webp
+    cap: Obrázek z comm-linku RSI · © Cloud Imperium Games
+    fx: glow
+    gx: 0.36
+    gy: 0.15
+    gr: 0.05
+- veta: Tak zněl titulek listu Terra Gazette po bitvě o Fabelu.
   vis: fabela
-  lbl: "Terra Gazette, srpen 2825"
-  o: {"s": "noviny"}
-- veta: "Impérium mu uvěřilo."
+  lbl: Terra Gazette, srpen 2825
+  o:
+    s: noviny
+- veta: Impérium mu uvěřilo.
   vis: fabela
-  o: {"s": "dav"}
-- veta: "Fabela byla odlehlá hornická osada v"
+  o:
+    s: dav
+- veta: Fabela byla odlehlá hornická osada v soustavě Caliban, na kterou se dávno zapomnělo. 15. srpna 2825 ji napadl vanduulský klan.
   vis: fabela
-  lbl: "Fabela, soustava Caliban"
-  o: {"s": "osada", "utok": 1}
-- veta: "Potom se do ní sjeli novináři."
+  lbl: Fabela, soustava Caliban
+  o:
+    s: osada
+    utok: 1
+- veta: Potom se do ní sjeli novináři.
   vis: fabela
-  o: {"s": "reporteri"}
-- veta: "Ukazovali doutnající trosky a obyvatele,"
+  o:
+    s: reporteri
+- veta: Ukazovali doutnající trosky a obyvatele, kteří byli pevně odhodlaní osadu znovu postavit.
   vis: fabela
-  o: {"s": "obnova"}
-- veta: "Vládní činitelé zatím ve vysílání"
+  o:
+    s: obnova
+- veta: Vládní činitelé zatím ve vysílání vysvětlovali, že útok odrazila jejich nová strategie.
   vis: fabela
-  o: {"s": "vysilani"}
-- veta: "Takovou zprávu impérium potřebovalo."
+  o:
+    s: vysilani
+- veta: Fabela měla i svého hrdinu.
   vis: fabela
-  o: {"s": "zprava"}
-- veta: "S Vanduuly se lidé poprvé setkali roku 2681"
+  o:
+    s: hrdina
+    z: 1
+- veta: Jmenoval se Paul Barlow.
   vis: img
-  o: {"src": "assets/dejiny/orion-krajina.webp", "cap": "Obrázek z Galactapedie · © Cloud Imperium Games"}
-- veta: "Klan tehdy přepadl osadu Dell Township a ze"
-  vis: fabela
-  o: {"s": "jediny"}
-- veta: "V roce 2712 padl celý Orion."
+  o:
+    src: assets/osoby/paul-barlow.webp
+    cap: Ilustrační obrázek
+    fx: glow
+    gx: 0.12
+    gy: 0.1
+    gr: 0.06
+- veta: Patřil k mariňákům, kteří si nové lidi sami vybírají z ostatních složek ozbrojených sil.
   vis: img
-  o: {"src": "assets/dejiny/orion-trosky.webp", "cap": "Obrázek z Galactapedie · © Cloud Imperium Games"}
-- veta: "Na konci roku 2736 podlehl po čtyřletém"
+  o:
+    src: assets/dejiny/fabela-marinaci.webp
+    cap: Obrázek z komunitní wiki · © Cloud Imperium Games
+- veta: Ze svého družstva přežil jako jediný.
+  vis: fabela
+  o:
+    s: druzstvo
+- veta: Oficiální příběh zněl takto.
+  vis: fabela
+  o:
+    s: spis
+- veta: Barlow zázrakem přečkal první nálet.
+  vis: fabela
+  lbl: Oficiální verze
+  o:
+    s: nalet
+    z: 1
+- veta: Vyhrabal se z trosek a běžel k Ballistě, pojízdnému odpalovači protiletadlových raket, aby vyslal nouzové volání.
+  vis: fabela
+  lbl: Oficiální verze
+  o:
+    s: kballiste
+    z: 1
+- veta: Když se bombardéry vrátily, zničil z ní několik cílů.
+  vis: fabela
+  lbl: Oficiální verze
+  o:
+    s: palba
+    z: 1
+- veta: Přežil i druhý nálet.
+  vis: fabela
+  lbl: Oficiální verze
+  o:
+    s: nalet
+    z: 1
+    b: 1
+- veta: Zbylé lodě přiletěly z jiného směru a dopadly stejně.
+  vis: fabela
+  lbl: Oficiální verze
+  o:
+    s: palba
+    z: 1
+    v: 1
+- veta: Posily pak ohlásily, že jediný mariňák porazil celou vanduulskou letku.
+  vis: fabela
+  lbl: Hlášení posil
+  o:
+    s: hlaseni
+- veta: Reportéři se předháněli, kdo přinese exkluzivní zprávu.
+  vis: fabela
+  o:
+    s: mikrofony
+- veta: Ani Terra Gazette přitom nebyla bezvýznamný plátek.
   vis: img
-  o: {"src": "assets/dejiny/tiber-obleh.webp", "cap": "Obrázek z Galactapedie · © Cloud Imperium Games"}
-- veta: "Miliony lidí přišly o domov."
+  o:
+    src: assets/dejiny/fabela-terra.webp
+    cap: Obrázek z komunitní wiki · © Cloud Imperium Games
+    box: true
+- veta: Za Messerů patřila k několika velkým médiím, která se snažila zůstat nezávislá, než ji v roce 2638 donutili psát ve prospěch režimu.
   vis: fabela
-  o: {"s": "domov"}
-- veta: "Dva roky po pádu Virgilu se nájezdníci"
+  o:
+    s: prepsano
+- veta: Teď oslavovala osamělého mariňáka.
   vis: fabela
-  o: {"s": "pady"}
-- veta: "Vraceli se dvakrát až pětkrát do roka."
+  o:
+    s: noviny
+    foto: 1
+    h: OSAMĚLÝ MARIŇÁK
+- veta: Takovou zprávu impérium potřebovalo.
   vis: fabela
-  o: {"s": "najezdy"}
-- veta: "Klanům šlo podle všeho hlavně o suroviny."
-  vis: fabela
-  o: {"s": "suroviny"}
-- veta: "Udeřily a zmizely."
-  vis: fabela
-  o: {"s": "zmizely"}
-- veta: "Messerové poslali do soustavy malou posádku"
-  vis: fabela
-  lbl: "Posádka a senzory"
-  o: {"s": "senzory"}
-- veta: "Obyvatelům to nestačilo, další pomoc ale"
-  vis: fabela
-  o: {"s": "ticho"}
-- veta: "A když se v roce 2792 jejich režim hroutil,"
-  vis: fabela
-  o: {"s": "odvolani"}
-- veta: "Do téměř nechráněné soustavy tehdy vtrhl"
-  vis: fabela
-  o: {"s": "stovka"}
-- veta: "Nová vláda to chtěla změnit."
+  o:
+    s: zprava
+- veta: S Vanduuly se lidé poprvé setkali roku 2681 v soustavě Orion.
   vis: img
-  o: {"src": "assets/dejiny/erin-toi.webp", "cap": "Ilustrační obrázek", "fx": "face", "gx": 0.5, "gy": 0.4}
-- veta: "Imperátorka Erin Toi a Senát obrátili armádu"
+  o:
+    src: assets/dejiny/orion-krajina.webp
+    cap: Obrázek z Galactapedie · © Cloud Imperium Games
+- veta: Klan tehdy přepadl osadu Dell Township a ze všech osadníků přežil jediný.
   vis: fabela
-  o: {"s": "obrat"}
-- veta: "Ve městech a osadách Calibanu, Elysia a Vegy"
-  vis: fabela
-  o: {"s": "zakladny"}
-- veta: "Fabela vypadala jako důkaz, že to funguje."
-  vis: fabela
-  o: {"s": "dukaz"}
-- veta: "A měla i svého hrdinu."
-  vis: fabela
-  o: {"s": "hrdina", "z": 1}
-- veta: "Jmenoval se Paul Barlow."
+  o:
+    s: jediny
+- veta: V roce 2712 padl celý Orion.
   vis: img
-  o: {"src": "assets/osoby/paul-barlow.webp", "cap": "Ilustrační obrázek", "fx": "glow", "gx": 0.12, "gy": 0.1, "gr": 0.06}
-- veta: "Patřil k mariňákům, kteří si nové lidi sami"
+  o:
+    src: assets/dejiny/orion-trosky.webp
+    cap: Obrázek z Galactapedie · © Cloud Imperium Games
+- veta: Na konci roku 2736 podlehl po čtyřletém obléhání Tiber a za pár dní ho následoval Virgil.
   vis: img
-  o: {"src": "assets/dejiny/fabela-marinaci.webp", "cap": "Obrázek z komunitní wiki · © Cloud Imperium Games"}
-- veta: "Ze svého družstva přežil jako jediný."
+  o:
+    src: assets/dejiny/tiber-obleh.webp
+    cap: Obrázek z Galactapedie · © Cloud Imperium Games
+- veta: Miliony lidí přišly o domov.
   vis: fabela
-  o: {"s": "druzstvo"}
-- veta: "Oficiální příběh zněl takto."
+  o:
+    s: domov
+- veta: Dva roky po pádu Virgilu se nájezdníci objevili i v Calibanu.
   vis: fabela
-  o: {"s": "spis"}
-- veta: "Barlow zázrakem přečkal první nálet."
+  o:
+    s: pady
+- veta: Vraceli se dvakrát až pětkrát do roka.
   vis: fabela
-  lbl: "Oficiální verze"
-  o: {"s": "nalet", "z": 1}
-- veta: "Vyhrabal se z trosek a běžel k Ballistě,"
+  o:
+    s: najezdy
+- veta: Klanům šlo podle všeho hlavně o suroviny.
   vis: fabela
-  lbl: "Oficiální verze"
-  o: {"s": "kballiste", "z": 1}
-- veta: "Když se bombardéry vrátily, zničil z ní"
+  o:
+    s: suroviny
+- veta: Udeřily a zmizely.
   vis: fabela
-  lbl: "Oficiální verze"
-  o: {"s": "palba", "z": 1}
-- veta: "Přežil i druhý nálet."
+  o:
+    s: zmizely
+- veta: Messerové poslali do soustavy malou posádku námořnictva a nechali rozmístit senzory.
   vis: fabela
-  lbl: "Oficiální verze"
-  o: {"s": "nalet", "z": 1, "b": 1}
-- veta: "Zbylé lodě přiletěly z jiného směru a"
+  lbl: Posádka a senzory
+  o:
+    s: senzory
+- veta: Obyvatelům to nestačilo, další pomoc ale nepřišla.
   vis: fabela
-  lbl: "Oficiální verze"
-  o: {"s": "palba", "z": 1, "v": 1}
-- veta: "Posily pak ohlásily, že jediný mariňák"
+  o:
+    s: ticho
+- veta: A když se v roce 2792 jejich režim hroutil, odvolali vojáky i odtud, aby jinde potlačovali nepokoje.
   vis: fabela
-  lbl: "Hlášení posil"
-  o: {"s": "hlaseni"}
-- veta: "Reportéři se předháněli, kdo přinese"
+  o:
+    s: odvolani
+- veta: Do téměř nechráněné soustavy tehdy vtrhl klan a zahynulo přes sto lidí.
   vis: fabela
-  o: {"s": "mikrofony"}
-- veta: "Ani Terra Gazette přitom nebyla bezvýznamný"
+  o:
+    s: stovka
+- veta: Nová vláda to chtěla změnit.
   vis: img
-  o: {"src": "assets/dejiny/fabela-terra.webp", "cap": "Obrázek z komunitní wiki · © Cloud Imperium Games", "box": true}
-- veta: "Za Messerů patřila k několika velkým médiím,"
+  o:
+    src: assets/dejiny/erin-toi.webp
+    cap: Ilustrační obrázek
+    fx: face
+    gx: 0.5
+    gy: 0.4
+- veta: Imperátorka Erin Toi a Senát obrátili armádu od politických odpůrců k vanduulské hranici.
   vis: fabela
-  o: {"s": "prepsano"}
-- veta: "Teď oslavovala osamělého mariňáka."
+  o:
+    s: obrat
+- veta: Ve městech a osadách Calibanu, Elysia a Vegy vyrostly základny mariňáků a objevila se tam moderní technika.
   vis: fabela
-  o: {"s": "noviny", "foto": 1, "h": "OSAMĚLÝ MARIŇÁK"}
-- veta: "Barlowa vozili po celém impériu jako hrdinu."
+  o:
+    s: zakladny
+- veta: První Ballisty vznikly v roce 2822, jen tři roky před útokem, na podvozku vysloužilé plošiny Atlas.
   vis: fabela
-  o: {"s": "turne"}
-- veta: "Roky plynuly a z bitvy se stala legenda."
+  lbl: Ballista
+  o:
+    s: podvozek
+- veta: Společnost Anvil je navrhla právě proti nepříteli, který přilétá ze vzduchu a z vesmíru.
   vis: fabela
-  o: {"s": "stin", "z": 1, "r": 1}
-- veta: "V Calibanu nájezdy pokračovaly."
+  o:
+    s: dosah
+- veta: Fabela vypadala jako důkaz, že to funguje.
+  vis: fabela
+  o:
+    s: dukaz
+- veta: Barlowa vozili po celém impériu jako hrdinu.
+  vis: fabela
+  o:
+    s: turne
+- veta: Roky plynuly a z bitvy se stala legenda.
+  vis: fabela
+  o:
+    s: stin
+    z: 1
+    r: 1
+- veta: V Calibanu nájezdy pokračovaly.
   vis: img
-  o: {"src": "assets/dejiny/vanduul-najezd.webp", "cap": "Obrázek z Galactapedie · © Cloud Imperium Games"}
-- veta: "V roce 2859 se v tamním pásu asteroidů"
+  o:
+    src: assets/dejiny/vanduul-najezd.webp
+    cap: Obrázek z Galactapedie · © Cloud Imperium Games
+- veta: V roce 2859 se v tamním pásu asteroidů střetl velký klan s 31. bojovou skupinou.
   vis: img
-  o: {"src": "assets/dejiny/fabela-pas.webp", "cap": "Obrázek z Galactapedie · © Cloud Imperium Games"}
-- veta: "Pak Vanduulové na čtvrt století zmizeli."
+  o:
+    src: assets/dejiny/fabela-pas.webp
+    cap: Obrázek z Galactapedie · © Cloud Imperium Games
+- veta: Pak Vanduulové na čtvrt století zmizeli.
   vis: fabela
-  o: {"s": "prazdno"}
-- veta: "V roce 2870 dostala bojová skupina jiný úkol"
+  o:
+    s: prazdno
+- veta: V roce 2870 dostala bojová skupina jiný úkol a soustavu zůstala hlídat jediná logistická letka.
   vis: fabela
-  o: {"s": "odchod"}
-- veta: "Vanduulové se vrátili v červenci 2884."
+  o:
+    s: odchod
+- veta: Vanduulové se vrátili v červenci 2884.
   vis: fabela
-  o: {"s": "navrat"}
-- veta: "Klan tentokrát vedla obří loď Kingship."
+  o:
+    s: navrat
+- veta: Klan tentokrát vedla obří loď Kingship.
   vis: img
-  o: {"src": "assets/dejiny/kingship.webp", "cap": "Obrázek z Galactapedie · © Cloud Imperium Games"}
-- veta: "Letka získala čas, díky kterému uprchly přes"
+  o:
+    src: assets/dejiny/kingship.webp
+    cap: Obrázek z Galactapedie · © Cloud Imperium Games
+- veta: Letka získala čas, díky kterému uprchly přes tři miliony lidí, a téměř celá při tom zahynula.
   vis: fabela
-  o: {"s": "unik"}
-- veta: "Caliban padl."
+  o:
+    s: unik
+- veta: Caliban padl.
   vis: img
-  o: {"src": "assets/dejiny/pad-calibanu.webp", "cap": "Obrázek z Galactapedie · © Cloud Imperium Games"}
-- veta: "Podle odhadů zemřelo přes pět a půl milionu"
+  o:
+    src: assets/dejiny/pad-calibanu.webp
+    cap: Obrázek z Galactapedie · © Cloud Imperium Games
+- veta: Podle odhadů zemřelo přes pět a půl milionu lidí.
   vis: fabela
-  o: {"s": "obeti"}
-- veta: "Novináři vyhledali nejslavnějšího žijícího"
+  o:
+    s: obeti
+- veta: Novináři vyhledali nejslavnějšího žijícího hrdinu námořní pěchoty a chtěli slyšet, co tomu říká.
   vis: fabela
-  o: {"s": "mikrofony", "star": 1}
-- veta: "Od bitvy o Fabelu tehdy uplynulo padesát"
+  o:
+    s: mikrofony
+    star: 1
+- veta: Od bitvy o Fabelu tehdy uplynulo padesát devět let.
   vis: fabela
-  lbl: "Od bitvy o Fabelu"
-  o: {"s": "roky", "a": 2825, "b": 2884, "n": 59}
-- veta: "Paul Barlow se přiznal, že o ní celou tu"
+  lbl: Od bitvy o Fabelu
+  o:
+    s: roky
+    a: 2825
+    b: 2884
+    n: 59
+- veta: Paul Barlow se přiznal, že o ní celou tu dobu lhal.
   vis: fabela
-  o: {"s": "maska"}
-- veta: "„Nejsem žádný zatracený hrdina,“ řekl listu"
+  o:
+    s: maska
+- veta: „Nejsem žádný zatracený hrdina,“ řekl listu New United. „Jen přeživší, který se snaží žít ve vlastním stínu.“
   vis: fabela
-  lbl: "Paul Barlow pro New United, 2884"
-  o: {"s": "stin", "z": 1, "hned": 1, "star": 1}
-- veta: "Rozhovor otiskl list, který měl s lží"
+  lbl: Paul Barlow pro New United, 2884
+  o:
+    s: stin
+    z: 1
+    hned: 1
+    star: 1
+- veta: Barlow pak s novinářkou Melanií Andrieux napsal knihu, v níž postavil obě verze té noci vedle sebe.
+  vis: fabela
+  o:
+    s: kniha
+- veta: Jmenuje se A Good Lie.
+  vis: fabela
+  o:
+    s: obalka
+- veta: Dobrá lež.
+  vis: fabela
+  o:
+    s: obalka
+    cz: 1
+- veta: Podle Barlowa začala ta noc jako každá jiná.
+  vis: fabela
+  lbl: Barlowova verze
+  o:
+    s: klid
+- veta: Většinu družstva vystřídala třetí hlídka.
+  vis: fabela
+  o:
+    s: hlidka
+- veta: Mariňáci se sešli v kasárnách, pili a hráli Trigger.
+  vis: fabela
+  o:
+    s: trigger
+- veta: Barlow měl nejnižší hodnost, a tak ho poslali pro pivo.
+  vis: fabela
+  o:
+    s: pivo
+- veta: Opilý se potácel k malému obchodu, když noční oblohu prořízl děsivý zvuk.
+  vis: fabela
+  o:
+    s: potaci
+- veta: O pár vteřin později ležel kosmodrom i vojenské zázemí v troskách.
+  vis: fabela
+  o:
+    s: kosmodrom
+- veta: Barlow se vyprostil z trosek a dusil se zvířeným prachem.
+  vis: fabela
+  o:
+    s: prach
+- veta: V oficiální verzi právě tady pochopil, že osadu může zachránit jen on.
+  vis: fabela
+  lbl: Oficiální verze
+  o:
+    s: odhodlani
+    z: 1
+- veta: Ve skutečnosti utíkal.
+  vis: fabela
+  lbl: Barlowova verze
+  o:
+    s: utek
+- veta: Chtěl se schovat v dole a počkat, až bude po všem.
+  vis: fabela
+  o:
+    s: dul
+- veta: Na malém prostranství u dolu narazil na Ignacia Assafa.
+  vis: fabela
+  o:
+    s: setkani
+- veta: Assaf býval horník a živil se sběrem starého vybavení.
+  vis: fabela
+  o:
+    s: srot
+- veta: Při prvním náletu ho zranily střepiny.
+  vis: fabela
+  o:
+    s: strepiny
+- veta: Neschovával se.
+  vis: fabela
+  o:
+    s: stoji
+- veta: Promýšlel, jak Vanduuly zastavit.
+  vis: fabela
+  o:
+    s: plan
+- veta: Nedaleko stála Ballista, která čekala na údržbu.
   vis: img
-  o: {"src": "assets/dejiny/fabela-newunited.webp", "cap": "Obrázek z comm-linku RSI · © Cloud Imperium Games", "box": true}
-- veta: "Za Messerů sloužil propagandě."
+  o:
+    src: assets/dejiny/fabela-hangar.webp
+    cap: Obrázek z komunitní wiki · © Cloud Imperium Games
+- veta: Nebyla v hlavním skladu, a proto patřila k několika málo strojům, které nálet přečkaly.
   vis: fabela
-  o: {"s": "propaganda"}
-- veta: "V roce 2792 změnil jméno na New United, aby"
+  o:
+    s: sklad
+- veta: K jejímu zpřístupnění bylo potřeba vojenské oprávnění.
   vis: fabela
-  o: {"s": "prejmenovani"}
-- veta: "Barlow pak s novinářkou Melanií Andrieux"
+  o:
+    s: zamek
+- veta: Barlow je měl.
   vis: fabela
-  o: {"s": "kniha"}
-- veta: "Jmenuje se A Good Lie."
+  o:
+    s: zamek
+    ok: 1
+- veta: Stroj teď stál mezi člověkem, který ho chtěl použít, a vojákem, který chtěl utéct.
   vis: fabela
-  o: {"s": "obalka"}
-- veta: "Dobrá lež."
+  o:
+    s: volba
+- veta: Assaf opilého a otřeseného mariňáka uklidnil a přesvědčil ho, aby Ballistu odemkl.
   vis: fabela
-  o: {"s": "obalka", "cz": 1}
-- veta: "Podle Barlowa začala ta noc jako každá jiná."
+  o:
+    s: presvedcil
+- veta: Oba vlezli dovnitř.
   vis: fabela
-  lbl: "Barlowova verze"
-  o: {"s": "klid"}
-- veta: "Většinu družstva vystřídala třetí hlídka."
-  vis: fabela
-  o: {"s": "hlidka"}
-- veta: "Mariňáci se sešli v kasárnách, pili a hráli"
-  vis: fabela
-  o: {"s": "trigger"}
-- veta: "Barlow měl nejnižší hodnost, a tak ho"
-  vis: fabela
-  o: {"s": "pivo"}
-- veta: "Opilý se potácel k malému obchodu, když"
-  vis: fabela
-  o: {"s": "potaci"}
-- veta: "O pár vteřin později ležel kosmodrom i"
-  vis: fabela
-  o: {"s": "kosmodrom"}
-- veta: "Barlow se vyprostil z trosek a dusil se"
-  vis: fabela
-  o: {"s": "prach"}
-- veta: "V oficiální verzi právě tady pochopil, že"
-  vis: fabela
-  lbl: "Oficiální verze"
-  o: {"s": "odhodlani", "z": 1}
-- veta: "Ve skutečnosti utíkal."
-  vis: fabela
-  lbl: "Barlowova verze"
-  o: {"s": "utek"}
-- veta: "Chtěl se schovat v dole a počkat, až bude po"
-  vis: fabela
-  o: {"s": "dul"}
-- veta: "Na malém prostranství u dolu narazil na"
-  vis: fabela
-  o: {"s": "setkani"}
-- veta: "Assaf býval horník a živil se sběrem starého"
-  vis: fabela
-  o: {"s": "srot"}
-- veta: "Při prvním náletu ho zranily střepiny."
-  vis: fabela
-  o: {"s": "strepiny"}
-- veta: "Neschovával se."
-  vis: fabela
-  o: {"s": "stoji"}
-- veta: "Promýšlel, jak Vanduuly zastavit."
-  vis: fabela
-  o: {"s": "plan"}
-- veta: "Nedaleko stála Ballista, která čekala na"
+  o:
+    s: nastup
+- veta: Barlow skočil na místo řidiče a vyslal nouzové volání.
   vis: img
-  o: {"src": "assets/dejiny/fabela-hangar.webp", "cap": "Obrázek z komunitní wiki · © Cloud Imperium Games"}
-- veta: "Nebyla v hlavním skladu, a proto patřila k"
-  vis: fabela
-  o: {"s": "sklad"}
-- veta: "K jejímu zpřístupnění bylo potřeba vojenské"
-  vis: fabela
-  o: {"s": "zamek"}
-- veta: "Barlow je měl."
-  vis: fabela
-  o: {"s": "zamek", "ok": 1}
-- veta: "Byl to na tu dobu nový stroj."
+  o:
+    src: assets/dejiny/fabela-ridic.webp
+    cap: Obrázek z komunitní wiki · © Cloud Imperium Games
+- veta: Na místo střelce usedl Assaf.
   vis: img
-  o: {"src": "assets/dejiny/fabela-ballista.webp", "cap": "Obrázek z komunitní wiki · © Cloud Imperium Games", "fx": "glow", "gx": 0.46, "gy": 0.42, "gr": 0.07}
-- veta: "První Ballisty vznikly v roce 2822, jen tři"
+  o:
+    src: assets/dejiny/fabela-strelec.webp
+    cap: Obrázek z komunitní wiki · © Cloud Imperium Games
+- veta: Když se Vanduulové vrátili, Assaf těžce poškodil bombardér Void, který napáchal nejvíc škod.
   vis: fabela
-  lbl: "Ballista"
-  o: {"s": "podvozek"}
-- veta: "Společnost Anvil je navrhla právě proti"
+  o:
+    s: zasah
+- veta: Ostatní se rozdělili a začali útočit postupně z různých stran.
   vis: fabela
-  o: {"s": "dosah"}
-- veta: "Teď stála jedna z nich před člověkem, který"
-  vis: fabela
-  o: {"s": "volba"}
-- veta: "Assaf opilého a otřeseného mariňáka uklidnil"
-  vis: fabela
-  o: {"s": "presvedcil"}
-- veta: "Oba vlezli dovnitř."
-  vis: fabela
-  o: {"s": "nastup"}
-- veta: "Barlow skočil na místo řidiče a vyslal"
+  o:
+    s: rozdeleni
+- veta: Assaf pálil, jak nejrychleji to šlo.
   vis: img
-  o: {"src": "assets/dejiny/fabela-ridic.webp", "cap": "Obrázek z komunitní wiki · © Cloud Imperium Games"}
-- veta: "Na místo střelce usedl Assaf."
-  vis: img
-  o: {"src": "assets/dejiny/fabela-strelec.webp", "cap": "Obrázek z komunitní wiki · © Cloud Imperium Games"}
-- veta: "Když se Vanduulové vrátili, Assaf těžce"
+  o:
+    src: assets/osoby/ignacio-assaf.webp
+    cap: Ilustrační obrázek
+    fx: sparks
+    gx: 0.46
+    gy: 0.25
+    gr: 0.08
+- veta: Sestřelil druhý bombardér a dvě stíhačky Scythe, stroje, které se staly symbolem hrůzy z vanduulských nájezdů.
   vis: fabela
-  o: {"s": "zasah"}
-- veta: "Stroje tohoto typu nosí torpéda i výsadkové"
-  vis: img
-  o: {"src": "assets/dejiny/fabela-void2.webp", "cap": "Obrázek z komunitní wiki · © Cloud Imperium Games", "fx": "glow", "gx": 0.57, "gy": 0.48, "gr": 0.06}
-- veta: "Ostatní se rozdělili a začali útočit"
+  o:
+    s: sestrely
+- veta: Pak Ballistě došly rakety.
   vis: fabela
-  o: {"s": "rozdeleni"}
-- veta: "Assaf pálil, jak nejrychleji to šlo."
-  vis: img
-  o: {"src": "assets/osoby/ignacio-assaf.webp", "cap": "Ilustrační obrázek", "fx": "sparks", "gx": 0.46, "gy": 0.25, "gr": 0.08}
-- veta: "Sestřelil druhý bombardér a dvě stíhačky"
+  o:
+    s: prazdna
+- veta: Barlow si byl jistý, že ji Vanduulové při dalším průletu zničí.
   vis: fabela
-  o: {"s": "sestrely"}
-- veta: "Pak Ballistě došly rakety."
+  o:
+    s: zamer
+- veta: Vytáhl raněného Assafa ven a spěchal s ním k dolu.
   vis: fabela
-  o: {"s": "prazdna"}
-- veta: "Vojenské zázemí osady leželo v troskách a"
+  o:
+    s: vytahl
+- veta: Ještě tam nedošli, když se nebe zaplnilo zvukem blížících se lodí.
   vis: fabela
-  o: {"s": "zazemi"}
-- veta: "Barlow si byl jistý, že ji Vanduulové při"
+  o:
+    s: zvuk
+- veta: Barlow myslel, že je po nich.
   vis: fabela
-  o: {"s": "zamer"}
-- veta: "Vytáhl raněného Assafa ven a spěchal s ním k"
+  o:
+    s: zvuk
+    konec: 1
+- veta: Byla to letka námořnictva.
   vis: fabela
-  o: {"s": "vytahl"}
-- veta: "Ještě tam nedošli, když se nebe zaplnilo"
+  o:
+    s: letka
+- veta: Posily našly na bojišti zničené vanduulské lodě a mariňáka, který na ně mával.
   vis: fabela
-  o: {"s": "zvuk"}
-- veta: "Barlow myslel, že je po nich."
+  o:
+    s: mava
+- veta: Pro Assafa přiletěly pozdě.
   vis: fabela
-  o: {"s": "zvuk", "konec": 1}
-- veta: "Byla to letka námořnictva."
+  o:
+    s: pozde
+- veta: Svým zraněním podlehl.
   vis: fabela
-  o: {"s": "letka"}
-- veta: "Posily našly na bojišti zničené vanduulské"
+  o:
+    s: svetlo
+- veta: Barlowovi nadřízení se pravdu dozvěděli, až když ho důkladně vyslechli.
   vis: fabela
-  o: {"s": "mava"}
-- veta: "Pro Assafa přiletěly pozdě."
+  o:
+    s: vyslech
+- veta: To už ale světem běžely titulky o osamělém hrdinovi.
   vis: fabela
-  o: {"s": "pozde"}
-- veta: "Svým zraněním podlehl."
+  o:
+    s: titulky
+- veta: Velení se rozhodlo, že neopraví zprávy, ale výpověď.
   vis: fabela
-  o: {"s": "svetlo"}
-- veta: "Barlowovi nadřízení se pravdu dozvěděli, až"
+  o:
+    s: vypoved
+- veta: Barlow měl děj zjednodušit a trapné podrobnosti vynechat, jinak mu hrozil vojenský soud.
   vis: fabela
-  o: {"s": "vyslech"}
-- veta: "To už ale světem běžely titulky o osamělém"
+  o:
+    s: soud
+- veta: Od pádu Messerů, za nichž se dějiny psaly na rozkaz, uplynulo třiatřicet let.
   vis: fabela
-  o: {"s": "titulky"}
-- veta: "Velení se rozhodlo, že neopraví zprávy, ale"
+  lbl: Od pádu Messerů
+  o:
+    s: roky
+    a: 2792
+    b: 2825
+    n: 33
+    t: '33 LET'
+- veta: Mladý mariňák souhlasil.
   vis: fabela
-  o: {"s": "vypoved"}
-- veta: "Barlow měl děj zjednodušit a trapné"
+  o:
+    s: podpis
+- veta: Věřil, že je to dobrá lež a že impériu prospěje.
   vis: fabela
-  o: {"s": "soud"}
-- veta: "Od pádu Messerů, za nichž se dějiny psaly na"
+  o:
+    s: zlaceni
+- veta: To rozhodnutí ho pronásledovalo do konce života.
   vis: fabela
-  lbl: "Od pádu Messerů"
-  o: {"s": "roky", "a": 2792, "b": 2825, "n": 33, "t": "33 LET"}
-- veta: "Mladý mariňák souhlasil."
+  o:
+    s: stin
+    z: 1
+    star: 1
+- veta: Obě verze se přitom v mnohém shodují.
   vis: fabela
-  o: {"s": "podpis"}
-- veta: "Věřil, že je to dobrá lež a že impériu"
+  o:
+    s: shoda
+    n: 0
+- veta: Nálet byl skutečný.
   vis: fabela
-  o: {"s": "zlaceni"}
-- veta: "To rozhodnutí ho pronásledovalo do konce"
+  o:
+    s: shoda
+    n: 1
+- veta: Zničené lodě také.
   vis: fabela
-  o: {"s": "stin", "z": 1, "star": 1}
-- veta: "Obě verze se přitom v mnohém shodují."
+  o:
+    s: shoda
+    n: 2
+- veta: Nouzové volání opravdu vyslal Barlow.
   vis: fabela
-  o: {"s": "shoda", "n": 0}
-- veta: "Nálet byl skutečný."
+  o:
+    s: shoda
+    n: 3
+- veta: Hlavní rozdíl byl v tom, kdo seděl na místě střelce.
   vis: fabela
-  o: {"s": "shoda", "n": 1}
-- veta: "Zničené lodě také."
+  o:
+    s: sedadlo
+- veta: Barlowovo přiznání impérium nakrátko ohromilo.
   vis: fabela
-  o: {"s": "shoda", "n": 2}
-- veta: "Nouzové volání opravdu vyslal Barlow."
+  o:
+    s: vlna
+- veta: Legendu ale z paměti lidí nevytlačilo.
   vis: fabela
-  o: {"s": "shoda", "n": 3}
-- veta: "Oficiální příběh ale mluvil o celé poražené"
+  o:
+    s: socha
+    z: 1
+- veta: Námořní pěchota trvala na své verzi a Barlowova slova odmítla komentovat.
   vis: fabela
-  lbl: "Oficiální verze"
-  o: {"s": "pocty", "vse": 1}
-- veta: "V Barlowově vyprávění Ballista sestřelila"
+  o:
+    s: bezkomentare
+- veta: Oficiální vyšetřování nikdy neproběhlo.
   vis: fabela
-  lbl: "Barlowova verze"
-  o: {"s": "pocty"}
-- veta: "Hlavní rozdíl byl v tom, kdo seděl na místě"
+  o:
+    s: slozka
+- veta: Z Barlowova družstva nepřežil nikdo, kdo by mohl svědčit, a Assaf byl mrtvý.
   vis: fabela
-  o: {"s": "sedadlo"}
-- veta: "Barlowovo přiznání impérium nakrátko"
+  o:
+    s: druzstvo
+    nikdo: 1
+- veta: Proti legendě tak zůstalo slovo jediného muže.
   vis: fabela
-  o: {"s": "vlna"}
-- veta: "Legendu ale z paměti lidí nevytlačilo."
+  o:
+    s: vahy
+- veta: Barlow zbytek života pomáhal veteránům s posttraumatickou stresovou poruchou.
   vis: fabela
-  o: {"s": "socha", "z": 1}
-- veta: "Námořní pěchota trvala na své verzi a"
+  o:
+    s: kruh
+- veta: Veškerý výtěžek z knihy dostala Assafova rodina.
   vis: fabela
-  o: {"s": "bezkomentare"}
-- veta: "Oficiální vyšetřování nikdy neproběhlo."
+  o:
+    s: vytezek
+- veta: Soustavu Caliban dnes ovládají Vanduulové a nejsou v ní známí žádní lidští obyvatelé.
   vis: fabela
-  o: {"s": "slozka"}
-- veta: "Z Barlowova družstva nepřežil nikdo, kdo by"
+  lbl: Caliban dnes
+  o:
+    s: dnes
+- veta: 'Po muži, který tu noc bránil Fabelu, zůstalo v Barlowově knize věnování:'
   vis: fabela
-  o: {"s": "druzstvo", "nikdo": 1}
-- veta: "Proti legendě tak zůstalo slovo jediného"
+  o:
+    s: venovani
+- veta: „Dějiny na tebe možná zapomenou.
   vis: fabela
-  o: {"s": "vahy"}
-- veta: "Barlow zbytek života pomáhal veteránům s"
+  o:
+    s: venovani
+    n: 1
+- veta: Já nikdy.“
   vis: fabela
-  o: {"s": "kruh"}
-- veta: "Veškerý výtěžek z knihy dostala Assafova"
-  vis: fabela
-  o: {"s": "vytezek"}
-- veta: "Soustavu Caliban dnes ovládají Vanduulové a"
-  vis: fabela
-  lbl: "Caliban dnes"
-  o: {"s": "dnes"}
-- veta: "Po muži, který tu noc bránil Fabelu, zůstalo"
-  vis: fabela
-  o: {"s": "venovani"}
-- veta: "„Dějiny na tebe možná zapomenou."
-  vis: fabela
-  o: {"s": "venovani", "n": 1}
-- veta: "Já nikdy.“"
-  vis: fabela
-  o: {"s": "venovani", "n": 2}
+  o:
+    s: venovani
+    n: 2
 ---
 
 „Mariňák sám zastavil útok Vanduulů.“ Tak zněl titulek listu Terra Gazette po bitvě o Fabelu. Impérium mu uvěřilo.
 
 Fabela byla odlehlá hornická osada v soustavě Caliban, na kterou se dávno zapomnělo. 15. srpna 2825 ji napadl vanduulský klan. Potom se do ní sjeli novináři. Ukazovali doutnající trosky a obyvatele, kteří byli pevně odhodlaní osadu znovu postavit. Vládní činitelé zatím ve vysílání vysvětlovali, že útok odrazila jejich nová strategie.
 
+Fabela měla i svého hrdinu. Jmenoval se Paul Barlow. Patřil k mariňákům, kteří si nové lidi sami vybírají z ostatních složek ozbrojených sil. Ze svého družstva přežil jako jediný.
+
+Oficiální příběh zněl takto. Barlow zázrakem přečkal první nálet. Vyhrabal se z trosek a běžel k Ballistě, pojízdnému odpalovači protiletadlových raket, aby vyslal nouzové volání. Když se bombardéry vrátily, zničil z ní několik cílů. Přežil i druhý nálet. Zbylé lodě přiletěly z jiného směru a dopadly stejně. Posily pak ohlásily, že jediný mariňák porazil celou vanduulskou letku.
+
+Reportéři se předháněli, kdo přinese exkluzivní zprávu. Ani Terra Gazette přitom nebyla bezvýznamný plátek. Za Messerů patřila k několika velkým médiím, která se snažila zůstat nezávislá, než ji v roce 2638 donutili psát ve prospěch režimu. Teď oslavovala osamělého mariňáka.
+
 Takovou zprávu impérium potřebovalo. S Vanduuly se lidé poprvé setkali roku 2681 v soustavě Orion. Klan tehdy přepadl osadu Dell Township a ze všech osadníků přežil jediný. V roce 2712 padl celý Orion. Na konci roku 2736 podlehl po čtyřletém obléhání Tiber a za pár dní ho následoval Virgil. Miliony lidí přišly o domov.
 
 Dva roky po pádu Virgilu se nájezdníci objevili i v Calibanu. Vraceli se dvakrát až pětkrát do roka. Klanům šlo podle všeho hlavně o suroviny. Udeřily a zmizely. Messerové poslali do soustavy malou posádku námořnictva a nechali rozmístit senzory. Obyvatelům to nestačilo, další pomoc ale nepřišla. A když se v roce 2792 jejich režim hroutil, odvolali vojáky i odtud, aby jinde potlačovali nepokoje. Do téměř nechráněné soustavy tehdy vtrhl klan a zahynulo přes sto lidí.
 
-Nová vláda to chtěla změnit. Imperátorka Erin Toi a Senát obrátili armádu od politických odpůrců k vanduulské hranici. Ve městech a osadách Calibanu, Elysia a Vegy vyrostly základny mariňáků a objevila se tam moderní technika. Fabela vypadala jako důkaz, že to funguje.
+Nová vláda to chtěla změnit. Imperátorka Erin Toi a Senát obrátili armádu od politických odpůrců k vanduulské hranici. Ve městech a osadách Calibanu, Elysia a Vegy vyrostly základny mariňáků a objevila se tam moderní technika. První Ballisty vznikly v roce 2822, jen tři roky před útokem, na podvozku vysloužilé plošiny Atlas. Společnost Anvil je navrhla právě proti nepříteli, který přilétá ze vzduchu a z vesmíru. Fabela vypadala jako důkaz, že to funguje.
 
-A měla i svého hrdinu. Jmenoval se Paul Barlow. Patřil k mariňákům, kteří si nové lidi sami vybírají z ostatních složek ozbrojených sil. Ze svého družstva přežil jako jediný.
-
-Oficiální příběh zněl takto. Barlow zázrakem přečkal první nálet. Vyhrabal se z trosek a běžel k Ballistě, pojízdnému odpalovači protiletadlových raket, aby vyslal nouzové volání. Když se bombardéry vrátily, zničil z ní několik cílů. Přežil i druhý nálet. Zbylé lodě přiletěly z jiného směru a dopadly stejně. Posily pak ohlásily, že jediný mariňák porazil celou vanduulskou letku.
-
-Reportéři se předháněli, kdo přinese exkluzivní zprávu. Ani Terra Gazette přitom nebyla bezvýznamný plátek. Za Messerů patřila k několika velkým médiím, která se snažila zůstat nezávislá, než ji v roce 2638 donutili psát ve prospěch režimu. Teď oslavovala osamělého mariňáka. Barlowa vozili po celém impériu jako hrdinu. Roky plynuly a z bitvy se stala legenda.
+Barlowa vozili po celém impériu jako hrdinu. Roky plynuly a z bitvy se stala legenda.
 
 V Calibanu nájezdy pokračovaly. V roce 2859 se v tamním pásu asteroidů střetl velký klan s 31. bojovou skupinou. Pak Vanduulové na čtvrt století zmizeli. V roce 2870 dostala bojová skupina jiný úkol a soustavu zůstala hlídat jediná logistická letka.
 
@@ -803,8 +955,6 @@ Vanduulové se vrátili v červenci 2884. Klan tentokrát vedla obří loď King
 Novináři vyhledali nejslavnějšího žijícího hrdinu námořní pěchoty a chtěli slyšet, co tomu říká. Od bitvy o Fabelu tehdy uplynulo padesát devět let. Paul Barlow se přiznal, že o ní celou tu dobu lhal.
 
 „Nejsem žádný zatracený hrdina,“ řekl listu New United. „Jen přeživší, který se snaží žít ve vlastním stínu.“
-
-Rozhovor otiskl list, který měl s lží vlastní zkušenost. Za Messerů sloužil propagandě. V roce 2792 změnil jméno na New United, aby se od své minulosti oddělil.
 
 Barlow pak s novinářkou Melanií Andrieux napsal knihu, v níž postavil obě verze té noci vedle sebe. Jmenuje se A Good Lie. Dobrá lež.
 
@@ -816,11 +966,11 @@ Na malém prostranství u dolu narazil na Ignacia Assafa. Assaf býval horník a
 
 Nedaleko stála Ballista, která čekala na údržbu. Nebyla v hlavním skladu, a proto patřila k několika málo strojům, které nálet přečkaly. K jejímu zpřístupnění bylo potřeba vojenské oprávnění. Barlow je měl.
 
-Byl to na tu dobu nový stroj. První Ballisty vznikly v roce 2822, jen tři roky před útokem, na podvozku vysloužilé plošiny Atlas. Společnost Anvil je navrhla právě proti nepříteli, který přilétá ze vzduchu a z vesmíru. Teď stála jedna z nich před člověkem, který ji chtěl použít, a před vojákem, který chtěl utéct. Assaf opilého a otřeseného mariňáka uklidnil a přesvědčil ho, aby Ballistu odemkl.
+Stroj teď stál mezi člověkem, který ho chtěl použít, a vojákem, který chtěl utéct. Assaf opilého a otřeseného mariňáka uklidnil a přesvědčil ho, aby Ballistu odemkl.
 
 Oba vlezli dovnitř. Barlow skočil na místo řidiče a vyslal nouzové volání. Na místo střelce usedl Assaf.
 
-Když se Vanduulové vrátili, Assaf těžce poškodil bombardér Void, který napáchal nejvíc škod. Stroje tohoto typu nosí torpéda i výsadkové čluny. Ostatní se rozdělili a začali útočit postupně z různých stran. Assaf pálil, jak nejrychleji to šlo. Sestřelil druhý bombardér a dvě stíhačky Scythe, stroje, které se staly symbolem hrůzy z vanduulských nájezdů. Pak Ballistě došly rakety. Vojenské zázemí osady leželo v troskách a další nebylo kde vzít.
+Když se Vanduulové vrátili, Assaf těžce poškodil bombardér Void, který napáchal nejvíc škod. Ostatní se rozdělili a začali útočit postupně z různých stran. Assaf pálil, jak nejrychleji to šlo. Sestřelil druhý bombardér a dvě stíhačky Scythe, stroje, které se staly symbolem hrůzy z vanduulských nájezdů. Pak Ballistě došly rakety.
 
 Barlow si byl jistý, že ji Vanduulové při dalším průletu zničí. Vytáhl raněného Assafa ven a spěchal s ním k dolu. Ještě tam nedošli, když se nebe zaplnilo zvukem blížících se lodí. Barlow myslel, že je po nich. Byla to letka námořnictva.
 
@@ -828,7 +978,7 @@ Posily našly na bojišti zničené vanduulské lodě a mariňáka, který na n�
 
 Barlowovi nadřízení se pravdu dozvěděli, až když ho důkladně vyslechli. To už ale světem běžely titulky o osamělém hrdinovi. Velení se rozhodlo, že neopraví zprávy, ale výpověď. Barlow měl děj zjednodušit a trapné podrobnosti vynechat, jinak mu hrozil vojenský soud. Od pádu Messerů, za nichž se dějiny psaly na rozkaz, uplynulo třiatřicet let. Mladý mariňák souhlasil. Věřil, že je to dobrá lež a že impériu prospěje. To rozhodnutí ho pronásledovalo do konce života.
 
-Obě verze se přitom v mnohém shodují. Nálet byl skutečný. Zničené lodě také. Nouzové volání opravdu vyslal Barlow. Oficiální příběh ale mluvil o celé poražené letce. V Barlowově vyprávění Ballista sestřelila tři stroje, čtvrtý těžce poškodila a zbylé útočníky zachytilo námořnictvo. Hlavní rozdíl byl v tom, kdo seděl na místě střelce.
+Obě verze se přitom v mnohém shodují. Nálet byl skutečný. Zničené lodě také. Nouzové volání opravdu vyslal Barlow. Hlavní rozdíl byl v tom, kdo seděl na místě střelce.
 
 Barlowovo přiznání impérium nakrátko ohromilo. Legendu ale z paměti lidí nevytlačilo. Námořní pěchota trvala na své verzi a Barlowova slova odmítla komentovat. Oficiální vyšetřování nikdy neproběhlo. Z Barlowova družstva nepřežil nikdo, kdo by mohl svědčit, a Assaf byl mrtvý. Proti legendě tak zůstalo slovo jediného muže.
 

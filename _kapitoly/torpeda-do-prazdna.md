@@ -136,230 +136,19 @@ zdroje:
   url: https://robertsspaceindustries.com/en/comm-link/spectrum-dispatch/17434-Spectrum-Spectator-Imperator-Primary
   hash: 1f381b1ba634314bb9f7f13963fdeb359e6396a96db1e0854334c3c337b9e07d
 animace:
-- veta: Kolem vojenské základny Ankorum
-  vis: torp
-  o:
-    s: legy
-- veta: Byly jich dvě tuny.
-  vis: torp
-  o:
-    s: vaha
-- veta: Tak přišla Letka 78 ke
-  vis: torp
-  o:
-    s: jmeno
-- veta: Psal se rok 2604 a lidé
-  vis: torp
-  o:
-    s: valka
-- veta: Nová bombardovací letka se
-  vis: torp
-  o:
-    s: vycvik
-- veta: Ankorum leželo daleko od
-  vis: torp
-  o:
-    s: daleko
-- veta: První velitel letky, kapitán
-  vis: torp
-  o:
-    s: iger
-- veta: Jeden z jeho pilotů tajně
-  vis: torp
-  o:
-    s: pasovani
-- veta: Vydatné hostině se pak
-  vis: torp
-  o:
-    s: hostina
-- veta: Jednou ale Retaliatoru s
-  vis: torp
-  o:
-    s: motor
-- veta: Věž nařídila odhodit palivo
-  vis: torp
-  o:
-    s: vez
-- veta: Posádka poslechla a z pumovnice
-  vis: torp
-  o:
-    s: pumovnice
-- veta: Od té doby se letce říká
-  vis: img
-  o:
-    src: assets/dejiny/torp-thorshu.webp
-    cap: Obrázek z komunitní wiki · © Cloud Imperium Games
-    fx: sheen
-    gx: 0.55
-    gy: 0.5
-    gr: 0.2
-- veta: Ve válce pak ničila velké
-  vis: torp
-  o:
-    s: tevlod
-- veta: Po válce lovila piráty.
-  vis: torp
-  o:
-    s: pirati
-- veta: Messerové s ní také zastrašovali
-  vis: torp
-  o:
-    s: zastraseni
-- veta: Bombardér Retaliator k Messerům
-  vis: img
-  o:
-    src: assets/dejiny/torp-retaliatory.webp
-    cap: Obrázek z komunitní wiki · © Cloud Imperium Games
-    fx: dust
-    gx: 0.5
-    gy: 0.5
-- veta: V roce 2544 nechal mladý
-  vis: img
-  o:
-    src: assets/dejiny/bitva-idris.webp
-    fx: sparks
-    gx: 0.4
-    gy: 0.35
-    gr: 0.06
-    dir: 1.0
-- veta: Sláva z Idrisu mu otevřela
-  vis: img
-  o:
-    src: assets/dejiny/messer-vzestup.webp
-    cap: Obrázek z comm-linku RSI · © Cloud Imperium Games
-    fx: glow
-    gx: 0.2
-    gy: 0.4
-    gr: 0.2
-- veta: Firma Aegis Dynamics pak
-  vis: torp
-  o:
-    s: aegis
-- veta: Poslední z rodu, Linton
-  vis: img
-  o:
-    src: assets/dejiny/linton-messer.webp
-    cap: Ilustrační obrázek
-    fx: face
-    gx: 0.72
-    gy: 0.32
-    gr: 0.14
-- veta: Svým stoupencům slíbil, že
-  vis: torp
-  o:
-    s: zakony
-- veta: Kdo se mu postavil, za
-  vis: torp
-  o:
-    s: spojenci
-- veta: V roce 2789 za jeho zády
-  vis: img
-  o:
-    src: assets/dejiny/terrence-akari.webp
-    cap: Ilustrační obrázek
-    fx: face
-    gx: 0.45
-    gy: 0.35
-    gr: 0.14
-- veta: Lidé přestávali věřit, že
-  vis: torp
-  o:
-    s: nepritel
-- veta: A z odpůrců režimu, kteří
-  vis: torp
-  o:
-    s: revoluce
-- veta: Začátkem roku 2791 už Messerovi
-  vis: torp
-  o:
-    s: prsty
-- veta: Bombardovací letky, které celá
-  vis: torp
-  o:
-    s: cile
-- veta: Potlačovaly nepokoje na hlavních
-  vis: torp
-  o:
-    s: nepokoje
-- veta: Na řadu přišla i soustava
-  vis: img
-  o:
-    src: assets/dejiny/torp-ferron.webp
-    fx: glow
-    gx: 0.47
-    gy: 0.6
-    gr: 0.05
-- veta: Ferron objevila v roce
-  vis: torp
-  o:
-    s: vyprava
-- veta: Zásoby jí docházely a za
-  vis: torp
-  o:
-    s: zasoby
-- veta: Člen posádky Darcy Ferron
-  vis: torp
-  o:
-    s: vypocet
-- veta: Loď přitahoval skokový bod,
-  vis: torp
-  o:
-    s: skokbod
-- veta: O dva dny později jím proletěli
-  vis: torp
-  o:
-    s: prulet
-- veta: Na planetě Asura se našla
-  vis: torp
-  o:
-    s: suroviny
-- veta: V největším městě Tram
-  vis: torp
-  o:
-    s: tram
-- veta: Jestli je Sluneční soustava
-  vis: torp
-  o:
-    s: zily
-- veta: Teď Messer prohlásil, že
-  vis: torp
-  o:
-    s: prohlaseni
-- veta: Byla to lež.
-  vis: torp
-  o:
-    s: lez
-- veta: Bohatí občané i Messerovi
-  vis: torp
-  o:
-    s: utek
-- veta: Potom dostala rozkaz Letka
+- veta: V roce 2791 dostala Letka 78 rozkaz zničit měsíc.
   vis: torp
   o:
     s: rozkaz
-- veta: Měla naložit dvojnásobek antihmotových
-  vis: img
-  o:
-    src: assets/dejiny/torp-torpeda.webp
-    cap: Obrázek z komunitní wiki · © Cloud Imperium Games
-    fx: sheen
-- veta: Antihmotové hlavice patří k
-  vis: torp
-  o:
-    s: hlavice
-- veta: V úředním záznamu stálo,
-  vis: torp
-  o:
-    s: zaznam
-- veta: Od skokového bodu letěly
+- veta: Od skokového bodu letěly Retaliatory čtyři hodiny.
   vis: torp
   o:
     s: ctyrihod
-- veta: Pak se měsíc dostal na
+- veta: Pak se měsíc dostal na dosah skenerů.
   vis: torp
   o:
     s: dosah
-- veta: Velení chtělo vědět, jak
+- veta: Velení chtělo vědět, jak mise pokračuje, a velitelka Lisa Cahillier se zeptala svých pilotů.
   vis: torp
   o:
     s: dotaz
@@ -383,11 +172,214 @@ animace:
   vis: torp
   o:
     s: spousta
-- veta: Nikdo z letky nenašel jediný
+- veta: Příběh téhle letky přitom začal jako vtip.
+  vis: torp
+  o:
+    s: hostina
+- veta: Kolem vojenské základny Ankorum na Terře jednoho dne pršely krabí nohy.
+  vis: torp
+  o:
+    s: legy
+- veta: Byly jich dvě tuny.
+  vis: torp
+  o:
+    s: vaha
+- veta: Tak přišla Letka 78 ke svému jménu.
+  vis: torp
+  o:
+    s: jmeno
+- veta: Psal se rok 2604 a lidé podruhé válčili s Tevariny.
+  vis: torp
+  o:
+    s: valka
+- veta: Nová bombardovací letka se půl roku učila létat s Retaliatory.
+  vis: torp
+  o:
+    s: vycvik
+- veta: Ankorum leželo daleko od všeho, hlavně od fronty, a sloužit tam nikdo nechtěl.
+  vis: torp
+  o:
+    s: daleko
+- veta: První velitel letky, kapitán Jaso Iger, si proto personál základny získal po svém.
+  vis: torp
+  o:
+    s: iger
+- veta: Jeden z jeho pilotů tajně vozil bombardérem lahůdky z jihu planety.
+  vis: torp
+  o:
+    s: pasovani
+- veta: Vydatné hostině se pak mezi námořníky chvíli říkalo „dát si sedmdesát osmičku“.
+  vis: torp
+  o:
+    s: hostina
+- veta: Jednou ale Retaliatoru s kontrabandem při přiblížení na přistání zhasl motor.
+  vis: torp
+  o:
+    s: motor
+- veta: Věž nařídila odhodit palivo i cvičnou munici.
+  vis: torp
+  o:
+    s: vez
+- veta: Posádka poslechla a z pumovnice vyletěly dvě tuny nohou kraba thorshu, vyhlášené terranské pochoutky.
+  vis: torp
+  o:
+    s: pumovnice
+- veta: Od té doby se letce říká Hřmící thorshu.
+  vis: img
+  o:
+    src: assets/dejiny/torp-thorshu.webp
+    cap: Obrázek z komunitní wiki · © Cloud Imperium Games
+    fx: sheen
+    gx: 0.55
+    gy: 0.5
+    gr: 0.2
+- veta: Ve válce pak ničila velké tevarinské lodě a sbírala vyznamenání.
+  vis: torp
+  o:
+    s: tevlod
+- veta: Po válce lovila piráty.
+  vis: torp
+  o:
+    s: pirati
+- veta: Messerové s ní také zastrašovali své politické odpůrce.
+  vis: torp
+  o:
+    s: zastraseni
+- veta: Bombardér Retaliator k Messerům patřil od začátku.
+  vis: img
+  o:
+    src: assets/dejiny/torp-retaliatory.webp
+    cap: Obrázek z komunitní wiki · © Cloud Imperium Games
+    fx: dust
+    gx: 0.5
+    gy: 0.5
+- veta: V roce 2544 nechal mladý důstojník Ivar Messer na Idrisu IV Retaliatory shazovat bomby nebezpečně blízko vlastních vojáků a pomohl tím obrátit celou bitvu.
+  vis: img
+  o:
+    src: assets/dejiny/bitva-idris.webp
+    fx: sparks
+    gx: 0.4
+    gy: 0.35
+    gr: 0.06
+    dir: 1.0
+- veta: Sláva z Idrisu mu otevřela cestu k moci a o dva roky později už lidstvu vládl.
+  vis: img
+  o:
+    src: assets/dejiny/messer-vzestup.webp
+    cap: Obrázek z comm-linku RSI · © Cloud Imperium Games
+    fx: glow
+    gx: 0.2
+    gy: 0.4
+    gr: 0.2
+- veta: Firma Aegis Dynamics pak dodávala impériu většinu válečných lodí a z Retaliatoru se stal symbol železné pěsti režimu.
+  vis: torp
+  o:
+    s: aegis
+- veta: Poslední z rodu, Linton Messer XI., se k moci dostal v roce 2781 pučem proti vlastnímu otci.
+  vis: img
+  o:
+    src: assets/dejiny/linton-messer.webp
+    cap: Ilustrační obrázek
+    fx: face
+    gx: 0.72
+    gy: 0.32
+    gr: 0.14
+- veta: Svým stoupencům slíbil, že otcovy kruté zákony zruší, a pak je nechal platit.
+  vis: torp
+  o:
+    s: zakony
+- veta: Kdo se mu postavil, za to rychle a často životem zaplatil, a tak imperátor přišel o většinu spojenců v Senátu i v armádě.
+  vis: torp
+  o:
+    s: spojenci
+- veta: V roce 2789 za jeho zády uzavřel senátor Terrence Akari smlouvu s Xi’any.
+  vis: img
+  o:
+    src: assets/dejiny/terrence-akari.webp
+    cap: Ilustrační obrázek
+    fx: face
+    gx: 0.45
+    gy: 0.35
+    gr: 0.14
+- veta: Lidé přestávali věřit, že za všechny jejich potíže může cizí nepřítel.
+  vis: torp
+  o:
+    s: nepritel
+- veta: A z odpůrců režimu, kteří dřív jen protestovali, se stávali revolucionáři.
+  vis: torp
+  o:
+    s: revoluce
+- veta: Začátkem roku 2791 už Messerovi moc protékala mezi prsty.
+  vis: torp
+  o:
+    s: prsty
+- veta: Bombardovací letky, které celá léta útočily na pirátské základny, teď dostávaly jiné cíle.
+  vis: torp
+  o:
+    s: cile
+- veta: Potlačovaly nepokoje na hlavních světech impéria a likvidovaly lidi, kteří s režimem nesouhlasili.
+  vis: torp
+  o:
+    s: nepokoje
+- veta: Na řadu přišla i soustava Ferron.
+  vis: img
+  o:
+    src: assets/dejiny/torp-ferron.webp
+    fx: glow
+    gx: 0.47
+    gy: 0.6
+    gr: 0.05
+- veta: Na planetě Asura se našla obrovská ložiska vzácných nerostů a Ferron po staletí dodával suroviny, díky kterým se lidstvo šířilo ke hvězdám.
+  vis: torp
+  o:
+    s: suroviny
+- veta: V největším městě Tram stály mezi továrnami a rafineriemi krásné parky a jedna báseň ho nazvala městem snů.
+  vis: torp
+  o:
+    s: tram
+- veta: Jestli je Sluneční soustava srdcem impéria a Terra jeho hlavou, psalo se později, pak je Ferron krví v jeho žilách.
+  vis: torp
+  o:
+    s: zily
+- veta: Teď Messer prohlásil, že se v ní skrývají disidenti.
+  vis: torp
+  o:
+    s: prohlaseni
+- veta: Byla to lež.
+  vis: torp
+  o:
+    s: lez
+- veta: Bohatí občané i Messerovi věrní se ale jeho hněvu báli, a tak utekli a peníze odvezli s sebou.
+  vis: torp
+  o:
+    s: utek
+- veta: Potom přišel rozkaz pro Letku 78.
+  vis: torp
+  o:
+    s: rozkaz
+- veta: Měla naložit dvojnásobek antihmotových torpéd a zničit obydlený měsíc.
+  vis: img
+  o:
+    src: assets/dejiny/torp-torpeda.webp
+    cap: Obrázek z komunitní wiki · © Cloud Imperium Games
+    fx: sheen
+- veta: Antihmotové hlavice patří k nejničivějším zbraním, jaké impérium má, a vláda přísně hlídá, kdo je dostane.
+  vis: torp
+  o:
+    s: hlavice
+- veta: V úředním záznamu stálo, že jde o údajné výcvikové středisko povstalců.
+  vis: torp
+  o:
+    s: zaznam
+- veta: Tak se bombardéry dostaly k měsíci, kde místo povstalců našly zemědělské středisko a spoustu lidí.
+  vis: torp
+  o:
+    s: spousta
+- veta: Nikdo z letky nenašel jediný důkaz, že by základna někoho ohrožovala.
   vis: torp
   o:
     s: dukaz
-- veta: Cahillier tedy porušila předpisy
+- veta: Velitelka Cahillier tedy porušila předpisy mise a zavolala přímo na měsíc.
   vis: torp
   o:
     s: primo
@@ -395,7 +387,7 @@ animace:
   vis: torp
   o:
     s: tadyletka
-- veta: Složte zbraně a vzdejte
+- veta: Složte zbraně a vzdejte se.“
   vis: torp
   o:
     s: slozte
@@ -415,7 +407,7 @@ animace:
   vis: torp
   o:
     s: nebyli
-- veta: Byli to lidé, kteří opustili
+- veta: Byli to lidé, kteří opustili domov, aby unikli chaosu v impériu.
   vis: torp
   o:
     s: domov
@@ -423,7 +415,7 @@ animace:
   vis: torp
   o:
     s: cil
-- veta: „Velení, na měsíci není
+- veta: „Velení, na měsíci není žádný oprávněný cíl.
   vis: torp
   o:
     s: zadnycil
@@ -439,15 +431,15 @@ animace:
   vis: torp
   o:
     s: palbu
-- veta: „Bez potvrzeného vojenského cíle
+- veta: „Bez potvrzeného vojenského cíle střílet nebudeme.“
   vis: torp
   o:
     s: nebudeme
-- veta: Letka měla plné pumovnice
+- veta: Letka měla plné pumovnice a nikdo z ní nevystřelil.
   vis: torp
   o:
     s: nevystrelil
-- veta: Pak se na spojení ozvala
+- veta: Pak se na spojení ozvala sama velitelka bojové skupiny, admirálka Lorna Gestala.
   vis: torp
   o:
     s: gestala
@@ -459,11 +451,11 @@ animace:
   vis: torp
   o:
     s: znicte
-- veta: Cahillier dala povel k
+- veta: Cahillier dala povel k palbě.
   vis: torp
   o:
     s: povel
-- veta: „Všem posádkám, zaměřte asteroid
+- veta: „Všem posádkám, zaměřte asteroid za střediskem.
   vis: torp
   o:
     s: zamer
@@ -471,7 +463,7 @@ animace:
   vis: torp
   o:
     s: pal
-- veta: Lidé na měsíci sledovali,
+- veta: Lidé na měsíci sledovali, jak jim torpéda letí nad hlavami.
   vis: torp
   o:
     s: nadhlavami
@@ -479,19 +471,19 @@ animace:
   vis: torp
   o:
     s: nedopadlo
-- veta: Daleko za nimi se roztříštil
+- veta: Daleko za nimi se roztříštil asteroid.
   vis: torp
   o:
     s: asteroid
-- veta: Zpátky letěly bombardéry dlouho
+- veta: Zpátky letěly bombardéry dlouho a mlčky.
   vis: torp
   o:
     s: zpet
-- veta: Posádky věděly, že je doma
+- veta: Posádky věděly, že je doma čeká vojenský soud a po něm nejspíš poprava.
   vis: torp
   o:
     s: soudceka
-- veta: Hned po přistání odvedli
+- veta: Hned po přistání odvedli důstojníky v poutech a mužstvo zavřeli na ubikacích.
   vis: torp
   o:
     s: pouta
@@ -499,24 +491,24 @@ animace:
   vis: torp
   o:
     s: zatcena
-- veta: Za vzdor se v říši Messerů
+- veta: Za vzdor se v říši Messerů platilo krutě.
   vis: torp
   o:
     s: vzdor
-- veta: Na planetě Charon III stála
+- veta: Na planetě Charon III stála síť věznic, kam režim zavíral své odpůrce i vojenské zběhy.
   vis: img
   o:
     src: assets/dejiny/charon-iii.webp
     fx: planet
-- veta: Rozsudek k tomu nebyl potřeba,
+- veta: Rozsudek k tomu nebyl potřeba, stačilo zatčení.
   vis: torp
   o:
     s: bezrozsudku
-- veta: Mnozí tam zemřeli dřív,
+- veta: Mnozí tam zemřeli dřív, než se dočkali soudu.
   vis: torp
   o:
     s: cely
-- veta: Letku 78 chtěl Messer zřejmě
+- veta: Letku 78 chtěl Messer zřejmě potrestat pro výstrahu ostatním, až se mu to bude politicky hodit.
   vis: torp
   o:
     s: vystraha
@@ -524,52 +516,52 @@ animace:
   vis: torp
   o:
     s: neprisla
-- veta: Večer 11. dubna 2792 přerušila
+- veta: Večer 11. dubna 2792 přerušila skupina Tide večerní zprávy na Terře.
   vis: torp
   o:
     s: tide
-- veta: Impérium uvidělo záběry z
+- veta: Impérium uvidělo záběry z Garronu II, kde imperátor dovolil vyhubit rodící se civilizaci.
   vis: img
   o:
     src: assets/dejiny/garron-video.webp
     cap: Obrázek z comm-linku RSI · © Cloud Imperium Games
     fx: holo
-- veta: Za pár hodin volala policie
+- veta: Za pár hodin volala policie na pomoc armádu.
   vis: img
   o:
     src: assets/dejiny/rise-up.webp
     fx: dust
     gx: 0.5
     gy: 0.3
-- veta: Rozkazy střílet do lidí
+- veta: Rozkazy střílet do lidí padaly i teď.
   vis: torp
   o:
     s: rozkazy
-- veta: Šestnáctý den začaly armáda
+- veta: Šestnáctý den začaly armáda a policie na planetě Vale pálit do pokojných demonstrantů a zabily jich přes 230.
   vis: torp
   o:
     s: vale
-- veta: Letka 78 v té době seděla
+- veta: Letka 78 v té době seděla za mřížemi.
   vis: torp
   o:
     s: mrize
-- veta: Dvaadvacátý den bylo po
+- veta: Dvaadvacátý den bylo po vládě Messerů.
   vis: torp
   o:
     s: konec
-- veta: Letka strávila ve vězení
+- veta: Letka strávila ve vězení asi osmnáct měsíců.
   vis: torp
   o:
     s: mesice
-- veta: Ven vyšli její lidé jako
+- veta: Ven vyšli její lidé jako hrdinové.
   vis: torp
   o:
     s: ven
-- veta: Nová vláda letku obnovila
+- veta: Nová vláda letku obnovila a udělala z ní symbol lidskosti, která nepovolila ani před tím nejkrutějším rozkazem.
   vis: torp
   o:
     s: obnova
-- veta: Od roku 2793 stáli na Zemi
+- veta: Od roku 2793 stáli na Zemi před soudem lidé z vedení Messerovy vlády a zprávy to vysílaly živě.
   vis: torp
   o:
     s: tribunal
@@ -577,54 +569,35 @@ animace:
   vis: torp
   o:
     s: veleni
-- veta: Nový zákon byl odpovědí
-  vis: img
-  o:
-    src: assets/dejiny/senat-sal.webp
-    fx: dust
-- veta: Od té doby stojí mezi imperátorem
+- veta: Od té doby stojí mezi imperátorem a zbraněmi velení ze zástupců armády, námořnictva a mariňáků, které jeho rozkazy prověřuje.
   vis: torp
   o:
     s: filtr
-- veta: Nad Ferronem to za ně musela
+- veta: Nad Ferronem to za ně musela udělat jedna velitelka.
   vis: torp
   o:
     s: jedna
-- veta: Co se s Lisou Cahillier
+- veta: Co se s Lisou Cahillier stalo potom, se ze záznamů nedozvíme.
   vis: torp
   o:
     s: neznamo
-- veta: Pověst změnil i samotný
-  vis: img
-  o:
-    src: assets/dejiny/torp-hangar.webp
-    cap: Obrázek z komunitní wiki · © Cloud Imperium Games
-    fx: sheen
-- veta: Firma Aegis po pádu Messerů
-  vis: torp
-  o:
-    s: zakazky
-- veta: Z bombardérů, kterých se
-  vis: torp
-  o:
-    s: promena
-- veta: Ferron takové štěstí neměl.
+- veta: Ferron takové štěstí jako letka neměl.
   vis: torp
   o:
     s: hasne
-- veta: Peníze i vliv odešly s
+- veta: Peníze i vliv odešly s těmi, kdo utekli.
   vis: torp
   o:
     s: odliv
-- veta: V roce 2832 tu těžařská
+- veta: V roce 2832 tu těžařská společnost Shubin Interstellar poprvé v historii ohlásila ztrátu, protože se vyčerpal velký důl.
   vis: torp
   o:
     s: dul
-- veta: Během deseti let ubyla
+- veta: Během deseti let ubyla skoro polovina obyvatel.
   vis: torp
   o:
     s: pul
-- veta: Z města snů je dnes z velké
+- veta: Z města snů je dnes z velké části opuštěné místo pod šedým nebem, kde chybí pitná voda.
   vis: img
   o:
     src: assets/dejiny/torp-tram.webp
@@ -638,17 +611,17 @@ animace:
     src: assets/dejiny/torp-shora.webp
     cap: Obrázek z komunitní wiki · © Cloud Imperium Games
     fx: sheen
-- veta: V roce 2940 dostali za
+- veta: V roce 2940 dostali za úkol oslabit jediný vanduulský klan.
   vis: img
   o:
     src: assets/dejiny/vanduul-klany.webp
     cap: Obrázek z komunitní wiki · © Cloud Imperium Games
     fx: twinkle
-- veta: Velení doufalo, že se na
+- veta: Velení doufalo, že se na něj vrhnou ostatní klany a lidské kolonie získají klid.
   vis: torp
   o:
     s: klany
-- veta: To nevyšlo, letka ale těžce
+- veta: To nevyšlo, letka ale těžce poškodila Kingship, obří vlajkovou loď klanu.
   vis: img
   o:
     src: assets/dejiny/kingship-galactapedie.webp
@@ -657,31 +630,48 @@ animace:
     gy: 0.62
     gr: 0.05
     dir: -1.2
-- veta: Reportér Felix Terwyn předtím
-  vis: torp
-  o:
-    s: kamera
-- veta: Ve Ferronu se ale vzpomínalo
+- veta: Ve Ferronu se ale vzpomínalo na jinou misi.
   vis: torp
   o:
     s: jinamise
-- veta: Na začátku roku 2950 tam
+- veta: Na začátku roku 2950 tam kandidát na imperátora Marat Banta pořádal shromáždění a na počest letky dal podávat krabí nohy.
   vis: torp
   o:
     s: banta
-- veta: Podle jeho týmu byly zkažené
+- veta: Podle jeho týmu byly zkažené a hosté prchali s křečemi v břiše.
   vis: torp
   o:
     s: zkazene
-- veta: Veřejnost si dnes Letku
+- veta: Veřejnost si dnes Letku 78 spojuje hlavně s Kingshipem.
   vis: torp
   o:
     s: verejnost
-- veta: Desítky tisíc lidí na malém
+- veta: Desítky tisíc lidí na malém měsíci ale přežily díky torpédům, která letka poslala do prázdna.
   vis: torp
   o:
     s: finale
 dabing:
+- veta: V roce 2791 dostala Letka 78 rozkaz zničit měsíc.
+  v: V roce dva tisíce sedm set devadesát jedna dostala Letka sedmdesát osm rozkaz zničit měsíc.
+- veta: Od skokového bodu letěly Retaliatory čtyři hodiny.
+  v: Od skokového bodu letěly Retalijejtry čtyři hodiny.
+- veta: Velení chtělo vědět, jak mise pokračuje, a velitelka Lisa Cahillier se zeptala svých pilotů.
+  v: Velení chtělo vědět, jak mise pokračuje, a velitelka Lísa Kahiljér se zeptala svých pilotů.
+- veta: „Co vidíte?“
+  v: '[pevně] Co vidíte?'
+  kdo: CAHILLIER
+- veta: „Zemědělské středisko.
+  v: '[váhavě] Zemědělské středisko.'
+  kdo: PILOT LETKY 78
+- veta: Žádné lodě, žádné zbraně.“
+  v: '[váhavě] Žádné lodě, žádné zbraně.'
+  kdo: PILOT LETKY 78
+- veta: „A lidé?“
+  v: '[napjatě] A lidé?'
+  kdo: CAHILLIER
+- veta: „Spousta lidí.“
+  v: '[nervózně] Spousta lidí.'
+  kdo: PILOT LETKY 78
 - veta: Tak přišla Letka 78 ke svému jménu.
   v: Tak přišla Letka sedmdesát osm ke svému jménu.
 - veta: Psal se rok 2604 a lidé podruhé válčili s Tevariny.
@@ -710,39 +700,14 @@ dabing:
   v: Začátkem roku dva tisíce sedm set devadesát jedna už Messerovi moc protékala mezi prsty.
 - veta: Na řadu přišla i soustava Ferron.
   v: Na řadu přišla i soustava Feron.
-- veta: Ferron objevila v roce 2460 výprava Paliho Laumeta.
-  v: Feron objevila v roce dva tisíce čtyři sta šedesát výprava Paliho Lomeho.
-- veta: Člen posádky Darcy Ferron si ale všiml, že nesedí výpočty spotřeby paliva.
-  v: Člen posádky Dársi Feron si ale všiml, že nesedí výpočty spotřeby paliva.
-- veta: O dva dny později jím proletěli a Laumet novou soustavu pojmenoval po tom, kdo si drobné chyby všiml.
-  v: O dva dny později jím proletěli a Lomé novou soustavu pojmenoval po tom, kdo si drobné chyby všiml.
 - veta: Na planetě Asura se našla obrovská ložiska vzácných nerostů a Ferron po staletí dodával suroviny, díky kterým se lidstvo šířilo ke hvězdám.
   v: Na planetě Asura se našla obrovská ložiska vzácných nerostů a Feron po staletí dodával suroviny, díky kterým se lidstvo šířilo ke hvězdám.
 - veta: Jestli je Sluneční soustava srdcem impéria a Terra jeho hlavou, psalo se později, pak je Ferron krví v jeho žilách.
   v: Jestli je Sluneční soustava srdcem impéria a Terra jeho hlavou, psalo se později, pak je Feron krví v jeho žilách.
-- veta: Potom dostala rozkaz Letka 78.
-  v: Potom dostala rozkaz Letka sedmdesát osm.
-- veta: Od skokového bodu letěly Retaliatory čtyři hodiny.
-  v: Od skokového bodu letěly Retalijejtry čtyři hodiny.
-- veta: Velení chtělo vědět, jak mise pokračuje, a velitelka Lisa Cahillier se zeptala svých pilotů.
-  v: Velení chtělo vědět, jak mise pokračuje, a velitelka Lísa Kahiljér se zeptala svých pilotů.
-- veta: „Co vidíte?“
-  v: '[pevně] Co vidíte?'
-  kdo: CAHILLIER
-- veta: „Zemědělské středisko.
-  v: '[váhavě] Zemědělské středisko.'
-  kdo: PILOT LETKY 78
-- veta: Žádné lodě, žádné zbraně.“
-  v: '[váhavě] Žádné lodě, žádné zbraně.'
-  kdo: PILOT LETKY 78
-- veta: „A lidé?“
-  v: '[napjatě] A lidé?'
-  kdo: CAHILLIER
-- veta: „Spousta lidí.“
-  v: '[nervózně] Spousta lidí.'
-  kdo: PILOT LETKY 78
-- veta: Cahillier tedy porušila předpisy mise a zavolala přímo na měsíc.
-  v: Kahiljér tedy porušila předpisy mise a zavolala přímo na měsíc.
+- veta: Potom přišel rozkaz pro Letku 78.
+  v: Potom přišel rozkaz pro Letku sedmdesát osm.
+- veta: Velitelka Cahillier tedy porušila předpisy mise a zavolala přímo na měsíc.
+  v: Velitelka Kahiljér tedy porušila předpisy mise a zavolala přímo na měsíc.
 - veta: „Tady velitelka Letky 78.
   v: '[velitelsky] Tady velitelka Letky sedmdesát osm.'
   kdo: CAHILLIER
@@ -807,12 +772,8 @@ dabing:
   v: Nad Feronem to za ně musela udělat jedna velitelka.
 - veta: Co se s Lisou Cahillier stalo potom, se ze záznamů nedozvíme.
   v: Co se s Lísou Kahiljér stalo potom, se ze záznamů nedozvíme.
-- veta: Pověst změnil i samotný Retaliator.
-  v: Pověst změnil i samotný Retalijejtr.
-- veta: Firma Aegis po pádu Messerů přišla o většinu armádních zakázek a před krachem ji zachránil prodej civilistům.
-  v: Firma Ídžis po pádu Messerů přišla o většinu armádních zakázek a před krachem ji zachránil prodej civilistům.
-- veta: Ferron takové štěstí neměl.
-  v: Feron takové štěstí neměl.
+- veta: Ferron takové štěstí jako letka neměl.
+  v: Feron takové štěstí jako letka neměl.
 - veta: V roce 2832 tu těžařská společnost Shubin Interstellar poprvé v historii ohlásila ztrátu, protože se vyčerpal velký důl.
   v: V roce dva tisíce osm set třicet dva tu těžařská společnost Šubin Interstelár poprvé v historii ohlásila ztrátu, protože se vyčerpal velký důl.
 - veta: Hřmící thorshu létají dodnes.
@@ -821,8 +782,6 @@ dabing:
   v: V roce dva tisíce devět set čtyřicet dostali za úkol oslabit jediný vandúlský klan.
 - veta: To nevyšlo, letka ale těžce poškodila Kingship, obří vlajkovou loď klanu.
   v: To nevyšlo, letka ale těžce poškodila Kingšip, obří vlajkovou loď klanu.
-- veta: Reportér Felix Terwyn předtím prosadil, aby torpéda nesla kamery, a z pilotů se na čas staly hvězdy zpráv.
-  v: Reportér Felix Tervin předtím prosadil, aby torpéda nesla kamery, a z pilotů se na čas staly hvězdy zpráv.
 - veta: Ve Ferronu se ale vzpomínalo na jinou misi.
   v: Ve Feronu se ale vzpomínalo na jinou misi.
 - veta: Na začátku roku 2950 tam kandidát na imperátora Marat Banta pořádal shromáždění a na počest letky dal podávat krabí nohy.
@@ -830,6 +789,18 @@ dabing:
 - veta: Veřejnost si dnes Letku 78 spojuje hlavně s Kingshipem.
   v: Veřejnost si dnes Letku sedmdesát osm spojuje hlavně s Kingšipem.
 ---
+
+V roce 2791 dostala Letka 78 rozkaz zničit měsíc. Od skokového bodu letěly Retaliatory čtyři hodiny. Pak se měsíc dostal na dosah skenerů. Velení chtělo vědět, jak mise pokračuje, a velitelka Lisa Cahillier se zeptala svých pilotů.
+
+„Co vidíte?“
+
+„Zemědělské středisko. Žádné lodě, žádné zbraně.“
+
+„A lidé?“
+
+„Spousta lidí.“
+
+Příběh téhle letky přitom začal jako vtip.
 
 Kolem vojenské základny Ankorum na Terře jednoho dne pršely krabí nohy. Byly jich dvě tuny. Tak přišla Letka 78 ke svému jménu.
 
@@ -845,25 +816,15 @@ Poslední z rodu, Linton Messer XI., se k moci dostal v roce 2781 pučem proti v
 
 Začátkem roku 2791 už Messerovi moc protékala mezi prsty. Bombardovací letky, které celá léta útočily na pirátské základny, teď dostávaly jiné cíle. Potlačovaly nepokoje na hlavních světech impéria a likvidovaly lidi, kteří s režimem nesouhlasili. Na řadu přišla i soustava Ferron.
 
-Ferron objevila v roce 2460 výprava Paliho Laumeta. Zásoby jí docházely a za pár dní se měla obrátit domů. Člen posádky Darcy Ferron si ale všiml, že nesedí výpočty spotřeby paliva. Loď přitahoval skokový bod, který nebyl na žádné mapě. O dva dny později jím proletěli a Laumet novou soustavu pojmenoval po tom, kdo si drobné chyby všiml.
-
 Na planetě Asura se našla obrovská ložiska vzácných nerostů a Ferron po staletí dodával suroviny, díky kterým se lidstvo šířilo ke hvězdám. V největším městě Tram stály mezi továrnami a rafineriemi krásné parky a jedna báseň ho nazvala městem snů. Jestli je Sluneční soustava srdcem impéria a Terra jeho hlavou, psalo se později, pak je Ferron krví v jeho žilách.
 
-Teď Messer prohlásil, že se v ní skrývají disidenti. Byla to lež. Bohatí občané i Messerovi věrní se ale jeho hněvu báli, a tak utekli a peníze odvezli s sebou. Potom dostala rozkaz Letka 78.
+Teď Messer prohlásil, že se v ní skrývají disidenti. Byla to lež. Bohatí občané i Messerovi věrní se ale jeho hněvu báli, a tak utekli a peníze odvezli s sebou. Potom přišel rozkaz pro Letku 78.
 
 Měla naložit dvojnásobek antihmotových torpéd a zničit obydlený měsíc. Antihmotové hlavice patří k nejničivějším zbraním, jaké impérium má, a vláda přísně hlídá, kdo je dostane. V úředním záznamu stálo, že jde o údajné výcvikové středisko povstalců.
 
-Od skokového bodu letěly Retaliatory čtyři hodiny. Pak se měsíc dostal na dosah skenerů. Velení chtělo vědět, jak mise pokračuje, a velitelka Lisa Cahillier se zeptala svých pilotů.
+Tak se bombardéry dostaly k měsíci, kde místo povstalců našly zemědělské středisko a spoustu lidí.
 
-„Co vidíte?“
-
-„Zemědělské středisko. Žádné lodě, žádné zbraně.“
-
-„A lidé?“
-
-„Spousta lidí.“
-
-Nikdo z letky nenašel jediný důkaz, že by základna někoho ohrožovala. Cahillier tedy porušila předpisy mise a zavolala přímo na měsíc.
+Nikdo z letky nenašel jediný důkaz, že by základna někoho ohrožovala. Velitelka Cahillier tedy porušila předpisy mise a zavolala přímo na měsíc.
 
 „Tady velitelka Letky 78. Složte zbraně a vzdejte se.“
 
@@ -897,13 +858,11 @@ Večer 11. dubna 2792 přerušila skupina Tide večerní zprávy na Terře. Imp�
 
 Letka strávila ve vězení asi osmnáct měsíců. Ven vyšli její lidé jako hrdinové. Nová vláda letku obnovila a udělala z ní symbol lidskosti, která nepovolila ani před tím nejkrutějším rozkazem.
 
-Od roku 2793 stáli na Zemi před soudem lidé z vedení Messerovy vlády a zprávy to vysílaly živě. Změnilo se i velení armády. Nový zákon byl odpovědí na zločiny, které ozbrojené složky páchaly na přímý rozkaz imperátora. Od té doby stojí mezi imperátorem a zbraněmi velení ze zástupců armády, námořnictva a mariňáků, které jeho rozkazy prověřuje. Nad Ferronem to za ně musela udělat jedna velitelka. Co se s Lisou Cahillier stalo potom, se ze záznamů nedozvíme.
+Od roku 2793 stáli na Zemi před soudem lidé z vedení Messerovy vlády a zprávy to vysílaly živě. Změnilo se i velení armády. Od té doby stojí mezi imperátorem a zbraněmi velení ze zástupců armády, námořnictva a mariňáků, které jeho rozkazy prověřuje. Nad Ferronem to za ně musela udělat jedna velitelka. Co se s Lisou Cahillier stalo potom, se ze záznamů nedozvíme.
 
-Pověst změnil i samotný Retaliator. Firma Aegis po pádu Messerů přišla o většinu armádních zakázek a před krachem ji zachránil prodej civilistům. Z bombardérů, kterých se lidé báli, se staly létající domovy, těžební lodě, a dokonce i hasičské stroje.
+Ferron takové štěstí jako letka neměl. Peníze i vliv odešly s těmi, kdo utekli. V roce 2832 tu těžařská společnost Shubin Interstellar poprvé v historii ohlásila ztrátu, protože se vyčerpal velký důl. Během deseti let ubyla skoro polovina obyvatel. Z města snů je dnes z velké části opuštěné místo pod šedým nebem, kde chybí pitná voda.
 
-Ferron takové štěstí neměl. Peníze i vliv odešly s těmi, kdo utekli. V roce 2832 tu těžařská společnost Shubin Interstellar poprvé v historii ohlásila ztrátu, protože se vyčerpal velký důl. Během deseti let ubyla skoro polovina obyvatel. Z města snů je dnes z velké části opuštěné místo pod šedým nebem, kde chybí pitná voda.
-
-Hřmící thorshu létají dodnes. V roce 2940 dostali za úkol oslabit jediný vanduulský klan. Velení doufalo, že se na něj vrhnou ostatní klany a lidské kolonie získají klid. To nevyšlo, letka ale těžce poškodila Kingship, obří vlajkovou loď klanu. Reportér Felix Terwyn předtím prosadil, aby torpéda nesla kamery, a z pilotů se na čas staly hvězdy zpráv.
+Hřmící thorshu létají dodnes. V roce 2940 dostali za úkol oslabit jediný vanduulský klan. Velení doufalo, že se na něj vrhnou ostatní klany a lidské kolonie získají klid. To nevyšlo, letka ale těžce poškodila Kingship, obří vlajkovou loď klanu.
 
 Ve Ferronu se ale vzpomínalo na jinou misi. Na začátku roku 2950 tam kandidát na imperátora Marat Banta pořádal shromáždění a na počest letky dal podávat krabí nohy. Podle jeho týmu byly zkažené a hosté prchali s křečemi v břiše.
 

@@ -16,7 +16,6 @@ vazby:
   - nick-croshaw
   systemy:
   - SOL
-  - KALLIS
   - CROSHAW
   udalosti:
   - r2232
@@ -53,11 +52,6 @@ zdroje:
   nazev: Mars Tragedy
   url: https://robertsspaceindustries.com/galactapedia/article/bmNrgKnZ6l-mars-tragedy
   hash: 7ab5d2ea195727da3e380a1368278eba13851948fca60a5e8205a725ab5a860d
-- record_key: galactapedia:0rxDmN565a
-  typ: Galactapedie
-  nazev: Kallis IX
-  url: https://robertsspaceindustries.com/galactapedia/article/0rxDmN565a-kallis-ix
-  hash: b80a62c0d9fa14217e226581653da7cc4ab82189c993451d200ad02a0f7cf367
 - record_key: galactapedia:VYLvBm6Po1
   typ: Galactapedie
   nazev: Laylani Addison
@@ -99,111 +93,35 @@ obrazek:
   alt: Raketa s dlouhým ohnivým chvostem stoupá k záři na nočním nebi
   popisek: 'Start Artemis · obrázek z comm-linku 2232: The First Push · © Cloud Imperium Games'
 dabing:
-- veta: Večer před startem kontr
+- veta: Večer před startem kontrolovala kapitánka Lisa Danvers obvodové desky pod komunikačním pultem.
   v: Večer před startem kontrolovala kapitánka Lísa Denvers obvodové desky pod komunikačním pultem.
 - veta: Už potřetí.
   v: Už potřetí.
-- veta: Na opěradle jejího křesl
+- veta: Na opěradle jejího křesla seděl inženýr Arthur Kenlo a dávno se nesnažil uhodnout, co tam hledá.
   v: Na opěradle jejího křesla seděl inženýr Artur Kenlo a dávno se nesnažil uhodnout, co tam hledá.
-- veta: „Opravdu vám nemohu pomo
+- veta: „Opravdu vám nemohu pomoct, kapitánko?“
   v: „Opravdu vám nemohu pomoct, kapitánko?“
-- veta: 'Hlas se ozval z desítek '
+- veta: Hlas se ozval z desítek reproduktorů ukrytých po celém můstku.
   v: Hlas se ozval z desítek reproduktorů ukrytých po celém můstku.
-- veta: Patřil Janusovi, umělé i
+- veta: Patřil Janusovi, umělé inteligenci, která měla loď řídit.
   v: Patřil Janusovi, umělé inteligenci, která měla loď řídit.
 - veta: „Ne, to je dobré.“
   v: „Ne, to je dobré.“
-- veta: Kenlo ta slova odříkával
+- veta: Kenlo ta slova odříkával beze zvuku s ní.
   v: Kenlo ta slova odříkával beze zvuku s ní.
 - veta: Neslyšel je poprvé.
   v: Neslyšel je poprvé.
-- veta: Psal se rok 2232 a loď s
-  v: Psal se rok dva tisíce dvě stě třicet dva a loď se jmenovala Artemis.
-- veta: O skokových bodech ještě
-  v: O skokových bodech ještě nikdo nevěděl.
-- veta: Kdo chtěl k jiné hvězdě,
-  v: Kdo chtěl k jiné hvězdě, musel tam doletět obyčejným kvantovým pohonem, a na to jeden lidský život nestačil.
-- veta: Cíl nesl označení GJ 667
-  v: Cíl nesl označení gé jé šest set šedesát sedm cé cé a dalo se jen doufat, že se tam bude dát žít.
-- veta: Cesta měla trvat přes st
-  v: Cesta měla trvat přes sto let, podle některých záznamů dokonce přes dvě stě.
-- veta: Kolonizačních lodí tehdy
-  v: Kolonizačních lodí tehdy lidé vypravili víc.
-- veta: Kam většina z nich mířil
-  v: Kam většina z nich mířila a kdo na nich letěl, se už neví.
-- veta: Tuhle si pamatují všichn
-  v: '*Tuhle* si pamatují všichni.'
-- veta: Nikdo nezastíral, jak je
-  v: Nikdo nezastíral, jak je to nebezpečné.
-- veta: Přesto se přihlásilo pře
-  v: Přesto se přihlásilo přes milion dobrovolníků.
-- veta: Komise z nich vybraly pě
-  v: Komise z nich vybraly pět tisíc.
-- veta: Celou cestu měli prospat
-  v: Celou cestu měli prospat ve stázi.
-- veta: Někdo ale musel zůstat v
-  v: Někdo ale musel zůstat vzhůru.
-- veta: Lidská posádka by u říze
-  v: Lidská posádka by u řízení zestárla a zemřela dřív, než by loď doletěla.
-- veta: Řídit ji mohl stroj.
-  v: Řídit ji mohl stroj.
-- veta: Jenže se stroji, které m
-  v: Jenže se stroji, které myslí, měli lidé špatné zkušenosti.
-- veta: 'V roce 2043 představila '
-  v: V roce dva tisíce čtyřicet tři představila firma Íkara samořídící vozy, které měla podle ní pohánět první skutečná umělá inteligence.
-- veta: Tokio si jich koupilo ce
-  v: Tokio si jich koupilo celou flotilu.
-- veta: O rok později jeden z au
-  v: O rok později jeden z autobusů špatně odbočil na silnici nad vysokým útesem a zřítil se do moře.
-- veta: Za patnáct minut spadl d
-  v: Za patnáct minut spadl další.
-- veta: Technici všem vozům přik
-  v: Technici všem vozům přikázali, aby okamžitě zastavily.
-- veta: Ty, které zrovna vezly c
-  v: Ty, které zrovna vezly cestující, *neposlechly* a jely dál.
-- veta: Zemřelo 113 lidí.
-  v: Zemřelo sto třináct lidí.
-- veta: Umělá inteligence se pak
-  v: Umělá inteligence se pak osvědčila ve vědě.
-- veta: Pomohla najít lék na vzt
-  v: Pomohla najít lék na vzteklinu a spočítala dráhy prvních letů k Marsu.
-- veta: Lidé jí začali znovu věř
-  v: Lidé jí začali znovu věřit a svěřili jí i přeměnu marsovské atmosféry.
-- veta: Oceňovali na ní, že přic
-  v: Oceňovali na ní, že přichází s nápaditými řešeními.
-- veta: Jenže 13. září 2125 se t
-  v: Jenže třináctého září dva tisíce sto dvacet pět se téměř hotová atmosféra rozplynula a udusilo se čtyři tisíce osm set sedmdesát šest lidí.
-- veta: Chybu ve výpočtu později
-  v: Chybu ve výpočtu později spojili právě s umělou inteligencí a její vývoj se skoro zastavil.
-- veta: O tři čtvrtě století poz
-  v: O tři čtvrtě století později to zkusila znovu doktorka Kerol Zahír.
-- veta: 'Sehnala soukromé peníze '
-  v: Sehnala soukromé peníze a v roce dva tisíce dvě stě jedna začala pracovat na inteligenci, kterou pojmenovala Janus.
-- veta: Zasvětila mu zbytek živo
-  v: Zasvětila mu zbytek života.
-- veta: Janus uměl vést rozhovor
-  v: Janus uměl vést rozhovor, vyvozovat závěry a odhadovat stejně dobře jako člověk, možná i lépe.
-- veta: Nic složitějšího do té d
-  v: Nic složitějšího do té doby nikdo nevytvořil.
-- veta: Společnost Roberts Space
-  v: Společnost Roberts Spejs Industrys začala v roce dva tisíce dvě stě dvacet osm stavět Artemis a Zahír jí Januse nabídla.
-- veta: Firma souhlasila.
-  v: Firma souhlasila.
-- veta: Dokončení se doktorka ne
-  v: Dokončení se doktorka nedočkala.
-- veta: Zemřela dva roky předtím
-  v: Zemřela dva roky předtím.
-- veta: Kapitánka konečně vrátil
+- veta: Kapitánka konečně vrátila kryt na místo.
   v: Kapitánka konečně vrátila kryt na místo.
-- veta: Pak ji ještě něco napadl
+- veta: Pak ji ještě něco napadlo.
   v: Pak ji ještě něco napadlo.
-- veta: „Janusi, připrav další n
+- veta: „Janusi, připrav další nouzové postupy pro stázová lůžka.“
   v: „Janusi, připrav další nouzové postupy pro stázová lůžka.“
-- veta: „Máte nějaké konkrétní z
+- veta: „Máte nějaké konkrétní zadání?“
   v: „Máte nějaké konkrétní zadání?“
-- veta: „Ne, použij představivos
+- veta: „Ne, použij představivost.“
   v: „Ne, použij *představivost*.“
-- veta: „To je pojem, kterému ro
+- veta: „To je pojem, kterému rozumím jen zvenčí.“
   v: „To je pojem, kterému rozumím jen zvenčí.“
 - veta: „Zkus něco neobvyklého.
   v: „Zkus něco neobvyklého.
@@ -211,45 +129,121 @@ dabing:
   v: Něco, co nás nenapadlo.“
 - veta: „Pokusím se, kapitánko.“
   v: „Pokusím se, kapitánko.“
-- veta: Té noci se Janus pokouše
+- veta: Té noci se Janus pokoušel něco si představit.
   v: Té noci se Janus pokoušel… něco si představit.
-- veta: Start chtěly vidět zprav
+- veta: Psal se rok 2232 a loď se jmenovala Artemis.
+  v: Psal se rok dva tisíce dvě stě třicet dva a loď se jmenovala Artemis.
+- veta: O skokových bodech ještě nikdo nevěděl.
+  v: O skokových bodech ještě nikdo nevěděl.
+- veta: Kdo chtěl k jiné hvězdě, musel tam doletět obyčejným kvantovým pohonem, a na to jeden lidský život nestačil.
+  v: Kdo chtěl k jiné hvězdě, musel tam doletět obyčejným kvantovým pohonem, a na to jeden lidský život nestačil.
+- veta: Cíl nesl označení GJ 667Cc a dalo se jen doufat, že se tam bude dát žít.
+  v: Cíl nesl označení gé jé šest set šedesát sedm cé cé a dalo se jen doufat, že se tam bude dát žít.
+- veta: Cesta měla trvat přes sto let, podle některých záznamů dokonce přes dvě stě.
+  v: Cesta měla trvat přes sto let, podle některých záznamů dokonce přes dvě stě.
+- veta: Kolonizačních lodí tehdy lidé vypravili víc.
+  v: Kolonizačních lodí tehdy lidé vypravili víc.
+- veta: Kam většina z nich mířila a kdo na nich letěl, se už neví.
+  v: Kam většina z nich mířila a kdo na nich letěl, se už neví.
+- veta: Tuhle si pamatují všichni.
+  v: '*Tuhle* si pamatují všichni.'
+- veta: Nikdo nezastíral, jak je to nebezpečné.
+  v: Nikdo nezastíral, jak je to nebezpečné.
+- veta: Přesto se přihlásilo přes milion dobrovolníků.
+  v: Přesto se přihlásilo přes milion dobrovolníků.
+- veta: Komise z nich vybraly pět tisíc.
+  v: Komise z nich vybraly pět tisíc.
+- veta: Celou cestu měli prospat ve stázi.
+  v: Celou cestu měli prospat ve stázi.
+- veta: Někdo ale musel zůstat vzhůru.
+  v: Někdo ale musel zůstat vzhůru.
+- veta: Lidská posádka by u řízení zestárla a zemřela dřív, než by loď doletěla.
+  v: Lidská posádka by u řízení zestárla a zemřela dřív, než by loď doletěla.
+- veta: Řídit ji mohl stroj.
+  v: Řídit ji mohl stroj.
+- veta: Jenže se stroji, které myslí, měli lidé špatné zkušenosti.
+  v: Jenže se stroji, které myslí, měli lidé špatné zkušenosti.
+- veta: V roce 2043 představila firma Eakara samořídící vozy, které měla podle ní pohánět první skutečná umělá inteligence.
+  v: V roce dva tisíce čtyřicet tři představila firma Íkara samořídící vozy, které měla podle ní pohánět první skutečná umělá inteligence.
+- veta: Tokio si jich koupilo celou flotilu.
+  v: Tokio si jich koupilo celou flotilu.
+- veta: O rok později jeden z autobusů špatně odbočil na silnici nad vysokým útesem a zřítil se do moře.
+  v: O rok později jeden z autobusů špatně odbočil na silnici nad vysokým útesem a zřítil se do moře.
+- veta: Za patnáct minut spadl další.
+  v: Za patnáct minut spadl další.
+- veta: Technici všem vozům přikázali, aby okamžitě zastavily.
+  v: Technici všem vozům přikázali, aby okamžitě zastavily.
+- veta: Ty, které zrovna vezly cestující, neposlechly a jely dál.
+  v: Ty, které zrovna vezly cestující, *neposlechly* a jely dál.
+- veta: Zemřelo 113 lidí.
+  v: Zemřelo sto třináct lidí.
+- veta: Umělá inteligence se pak osvědčila ve vědě.
+  v: Umělá inteligence se pak osvědčila ve vědě.
+- veta: Pomohla najít lék na vzteklinu a spočítala dráhy prvních letů k Marsu.
+  v: Pomohla najít lék na vzteklinu a spočítala dráhy prvních letů k Marsu.
+- veta: Lidé jí začali znovu věřit a svěřili jí i přeměnu marsovské atmosféry.
+  v: Lidé jí začali znovu věřit a svěřili jí i přeměnu marsovské atmosféry.
+- veta: Oceňovali na ní, že přichází s nápaditými řešeními.
+  v: Oceňovali na ní, že přichází s nápaditými řešeními.
+- veta: Jenže 13. září 2125 se téměř hotová atmosféra rozplynula a udusilo se 4 876 lidí.
+  v: Jenže třináctého září dva tisíce sto dvacet pět se téměř hotová atmosféra rozplynula a udusilo se čtyři tisíce osm set sedmdesát šest lidí.
+- veta: Chybu ve výpočtu později spojili právě s umělou inteligencí a její vývoj se skoro zastavil.
+  v: Chybu ve výpočtu později spojili právě s umělou inteligencí a její vývoj se skoro zastavil.
+- veta: O tři čtvrtě století později to zkusila znovu doktorka Carol Zahir.
+  v: O tři čtvrtě století později to zkusila znovu doktorka Kerol Zahír.
+- veta: Sehnala soukromé peníze a v roce 2201 začala pracovat na inteligenci, kterou pojmenovala Janus.
+  v: Sehnala soukromé peníze a v roce dva tisíce dvě stě jedna začala pracovat na inteligenci, kterou pojmenovala Janus.
+- veta: Zasvětila mu zbytek života.
+  v: Zasvětila mu zbytek života.
+- veta: Janus uměl vést rozhovor, vyvozovat závěry a odhadovat stejně dobře jako člověk, možná i lépe.
+  v: Janus uměl vést rozhovor, vyvozovat závěry a odhadovat stejně dobře jako člověk, možná i lépe.
+- veta: Nic složitějšího do té doby nikdo nevytvořil.
+  v: Nic složitějšího do té doby nikdo nevytvořil.
+- veta: Společnost Roberts Space Industries začala v roce 2228 stavět Artemis a Zahir jí Januse nabídla.
+  v: Společnost Roberts Spejs Industrys začala v roce dva tisíce dvě stě dvacet osm stavět Artemis a Zahír jí Januse nabídla.
+- veta: Firma souhlasila.
+  v: Firma souhlasila.
+- veta: Dokončení se doktorka nedočkala.
+  v: Dokončení se doktorka nedočkala.
+- veta: Zemřela dva roky předtím.
+  v: Zemřela dva roky předtím.
+- veta: Start chtěly vidět zpravodajské stanice z celého světa.
   v: Start chtěly vidět zpravodajské stanice z celého světa.
-- veta: Čestným hostem byla Aben
+- veta: Čestným hostem byla Abeni Okon, první člověk narozený mimo Zemi.
   v: Čestným hostem byla Abeni Okon, první člověk narozený mimo Zemi.
 - veta: Bylo jí pětasedmdesát.
   v: Bylo jí pětasedmdesát.
-- veta: Stála u řečnického pultu
+- veta: Stála u řečnického pultu vedle kapitánky a řekla, že mezi tyhle lidi vlastně nepatří.
   v: Stála u řečnického pultu vedle kapitánky a řekla, že mezi tyhle lidi vlastně nepatří.
-- veta: Proslavila se prý jen tí
+- veta: Proslavila se prý jen tím, že se narodila.
   v: Proslavila se prý jen tím, že se narodila.
-- veta: „Jsou tu lidé, kteří svo
+- veta: „Jsou tu lidé, kteří svou odvahou a odhodláním posouvají lidstvo dál.
   v: „Jsou tu lidé, kteří svou odvahou a odhodláním posouvají lidstvo dál.
-- veta: Snažila jsem se žít lépe
+- veta: Snažila jsem se žít lépe.
   v: Snažila jsem se žít lépe.
-- veta: Ale teď chci slyšet skut
+- veta: Ale teď chci slyšet skutečné hrdiny.“
   v: Ale teď chci slyšet skutečné hrdiny.“
-- veta: Ustoupila od mikrofonu a
+- veta: Ustoupila od mikrofonu a předala slovo Lise Danvers.
   v: Ustoupila od mikrofonu a předala slovo Líse Denvers.
-- veta: Na veřejnosti už se nikd
+- veta: Na veřejnosti už se nikdy neukázala.
   v: Na veřejnosti už se nikdy neukázala.
-- veta: Jakmile se kapitánka při
+- veta: Jakmile se kapitánka připoutala do křesla, nervozita posledních dní z ní začala opadat.
   v: Jakmile se kapitánka připoutala do křesla, nervozita posledních dní z ní začala opadat.
-- veta: 'Na obrazovce před sebou '
+- veta: Na obrazovce před sebou viděla jen zavřený startovací tunel.
   v: Na obrazovce před sebou viděla jen zavřený startovací tunel.
 - veta: Za ním byla obloha.
   v: Za ním byla obloha.
-- veta: Venku se rozezněly klaks
+- veta: Venku se rozezněly klaksony a těžká kovová vrata se s duněním odjistila.
   v: Venku se rozezněly klaksony a těžká kovová vrata se s duněním odjistila.
-- veta: '„Kapitánko Danvers, mám '
+- veta: „Kapitánko Danvers, mám převzít řízení startu?“
   v: „Kapitánko Denvers, mám převzít řízení startu?“
 - veta: „Ne, zvládnu to.“
   v: „Ne, zvládnu to.“
-- veta: „Jste si jistá, kapitánk
+- veta: „Jste si jistá, kapitánko?“
   v: „Jste si jistá, kapitánko?“
 - veta: „Jsem.“
   v: '[pevně] „Jsem.“'
-- veta: „Ale moje chybovost je j
+- veta: „Ale moje chybovost je jen dvě tisíciny…“
   v: „Ale moje chybovost je jen dvě tisíciny…“
 - veta: „Prostě mi ukaž oblohu.
   v: '[rozhodně] „Prostě mi ukaž oblohu.'
@@ -257,25 +251,25 @@ dabing:
   v: '*Já* nás tam dostanu.“'
 - veta: A dostala.
   v: A dostala.
-- veta: Na orbitální plošině Art
+- veta: Na orbitální plošině Artemis vyzvedla dobrovolníky a pak se posádka i cestující uložili do stáze.
   v: Na orbitální plošině Artemis vyzvedla dobrovolníky a pak se posádka i cestující uložili do stáze.
 - veta: Vzhůru zůstal jen Janus.
   v: '[pauza] Vzhůru zůstal jen Janus.'
-- veta: Týden s lodí kroužil a h
+- veta: Týden s lodí kroužil a hledal chyby.
   v: Týden s lodí kroužil a hledal chyby.
-- veta: Letové středisko mohlo m
+- veta: Letové středisko mohlo misi pořád ještě zrušit a přivést Artemis na dálku zpátky.
   v: Letové středisko mohlo misi pořád ještě zrušit a přivést Artemis na dálku zpátky.
-- veta: 'Nakonec se ředitel mise '
+- veta: Nakonec se ředitel mise Justin Cobb rozhlédl po svých lidech.
   v: Nakonec se ředitel mise Džastin Kob rozhlédl po svých lidech.
-- veta: '„Tohle je naše poslední '
+- veta: „Tohle je naše poslední možnost.
   v: '[vážně] „Tohle je naše poslední možnost.'
-- veta: Jestli má někdo sebemenš
+- veta: Jestli má někdo sebemenší pochybnost, ať ji řekne.
   v: Jestli má někdo sebemenší pochybnost, ať ji řekne.
-- veta: Je mi jedno, jak to bude
+- veta: Je mi jedno, jak to bude znít.“
   v: Je mi jedno, jak to bude znít.“
 - veta: Nikdo se neozval.
   v: Nikdo se neozval.
-- veta: Cobb chvíli počkal a pak
+- veta: Cobb chvíli počkal a pak se spojil s lodí.
   v: Kob chvíli počkal a pak se spojil s lodí.
 - veta: „Jak se máš, Janusi?“
   v: „Jak se máš, Janusi?“
@@ -285,101 +279,93 @@ dabing:
   v: Kolísání energie.
 - veta: Srážku s cizím tělesem.
   v: Srážku s cizím tělesem.
-- veta: Setkání s nepřátelským o
+- veta: Setkání s nepřátelským organismem.“
   v: Setkání s nepřátelským organismem.“
 - veta: „A k čemu jsi došel?“
   v: „A k čemu jsi došel?“
 - veta: „Myslím, že obstojíme.“
   v: „Myslím, že obstojíme.“
-- veta: 'Cobb zmateně pohlédl na '
+- veta: Cobb zmateně pohlédl na nejbližšího technika.
   v: Kob zmateně pohlédl na nejbližšího technika.
 - veta: „Ty myslíš?“
   v: '[váhavě] „Ty *myslíš*?“'
-- veta: „Představuji si, že bude
+- veta: „Představuji si, že budeme v pořádku, pane Cobbe.“
   v: „Představuji si… že budeme v pořádku, pane Kobe.“
-- veta: O dvaadvacet minut pozdě
+- veta: O dvaadvacet minut později zažehla Artemis motory a zamířila ven ze Sluneční soustavy.
   v: O dvaadvacet minut později zažehla Artemis motory a zamířila ven ze Sluneční soustavy.
-- veta: Tyhle rozhovory zachytil
+- veta: Tyhle rozhovory zachytila kniha, která vyšla ke startu.
   v: Tyhle rozhovory zachytila kniha, která vyšla ke startu.
-- veta: Jmenovala se Vůz ke hvěz
+- veta: Jmenovala se Vůz ke hvězdám a vznikla z letových záznamů, osobních deníků a výpovědí svědků.
   v: Jmenovala se Vůz ke hvězdám a vznikla z letových záznamů, osobních deníků a výpovědí svědků.
-- veta: Končí tím, že lidé na Ze
+- veta: Končí tím, že lidé na Zemi čekají a sní o tom, co posádka jednou najde.
   v: Končí tím, že lidé na Zemi čekají a sní o tom, co posádka jednou najde.
-- veta: Janus posílal domů hláše
+- veta: Janus posílal domů hlášení každý den.
   v: Janus posílal domů hlášení každý den.
-- veta: V roce 2237 hlášení přes
+- veta: V roce 2237 hlášení přestala chodit.
   v: V roce dva tisíce dvě stě třicet sedm hlášení přestala chodit.
 - veta: Bez varování.
   v: Bez varování.
-- veta: Spojení mělo podle plánu
+- veta: Spojení mělo podle plánu vydržet ještě čtrnáct let.
   v: Spojení mělo podle plánu vydržet ještě čtrnáct let.
-- veta: Řídicí středisko loď vol
+- veta: Řídicí středisko loď volalo znovu a znovu.
   v: Řídicí středisko loď volalo znovu a znovu.
-- veta: Janus neodpověděl, a dod
+- veta: Janus neodpověděl, a dodnes nikdo neví, jestli nemohl, nebo nechtěl.
   v: Janus neodpověděl… a dodnes nikdo neví, jestli nemohl, nebo *nechtěl*.
-- veta: Stavitelé i vlády několi
+- veta: Stavitelé i vlády několika zemí vypravili rozsáhlé pátrání.
   v: Stavitelé i vlády několika zemí vypravili rozsáhlé pátrání.
 - veta: Nenašlo se nic.
   v: Nenašlo se nic.
-- veta: Pět tisíc lidí bylo pryč
+- veta: Pět tisíc lidí bylo pryč a svět hledal viníka.
   v: Pět tisíc lidí bylo pryč a svět hledal viníka.
-- veta: Nabízel se ten, kdo jedi
+- veta: Nabízel se ten, kdo jediný nespal.
   v: Nabízel se ten, kdo jediný nespal.
-- veta: Noviny připomněly autobu
+- veta: Noviny připomněly autobusy z Tokia i mrtvé z Marsu.
   v: Noviny připomněly autobusy z Tokia i mrtvé z Marsu.
-- veta: 'Důkaz proti Janusovi se '
+- veta: Důkaz proti Janusovi se nikdy nenašel.
   v: Důkaz proti Janusovi se nikdy nenašel.
-- veta: Politici na Zemi i na Ma
+- veta: Politici na Zemi i na Marsu přesto slibovali zákazy umělé inteligence a vyhrávali s nimi volby.
   v: Politici na Zemi i na Marsu přesto slibovali zákazy umělé inteligence a vyhrávali s nimi volby.
-- veta: Pak se ukázalo, že cesta
+- veta: Pak se ukázalo, že cesta ke hvězdám vede jinudy.
   v: Pak se ukázalo, že cesta ke hvězdám vede jinudy.
-- veta: V roce 2271, devětatřice
+- veta: V roce 2271, devětatřicet let po startu Artemis, proletěl Nick Croshaw jako první známý člověk skokovým bodem a vynořil se v cizí soustavě.
   v: V roce dva tisíce dvě stě sedmdesát jedna, devětatřicet let po startu Artemis, proletěl Nik Krošó jako první známý člověk skokovým bodem a vynořil se v cizí soustavě.
-- veta: Vchod ležel nedaleko Nep
+- veta: Vchod ležel nedaleko Neptunu.
   v: Vchod ležel nedaleko Neptunu.
-- veta: Pět tisíc lidí se uložil
+- veta: Pět tisíc lidí se uložilo ke spánku na víc než sto let, a zkratka byla celou dobu ještě uvnitř Sluneční soustavy.
   v: Pět tisíc lidí se uložilo ke spánku na víc než sto let… a zkratka byla celou dobu ještě uvnitř Sluneční soustavy.
-- veta: Strach ze strojů ale nez
+- veta: Strach ze strojů ale nezmizel.
   v: Strach ze strojů ale nezmizel.
-- veta: Když roku 2380 vznikly S
+- veta: Když roku 2380 vznikly Spojené národy Země, patřilo omezení umělé inteligence k jejich prvním zákonům.
   v: Když roku dva tisíce tři sta osmdesát vznikly Spojené národy Země, patřilo omezení umělé inteligence k jejich prvním zákonům.
-- veta: Senát ho schválil drtivo
+- veta: Senát ho schválil drtivou většinou.
   v: Senát ho schválil drtivou většinou.
-- veta: Týká se všeho, co dokáže
-  v: Týká se všeho, co dokáže přesvědčivě napodobit inteligentní lidské chování.
-- veta: 'Zákon platí dodnes a za '
+- veta: Zákon platí dodnes a za jeho porušení hrozí patnáct až dvacet let vězení.
   v: Zákon platí dodnes a za jeho porušení hrozí patnáct až dvacet let vězení.
-- veta: Z Artemis se mezitím sta
+- veta: Z Artemis se mezitím stala legenda.
   v: Z Artemis se mezitím stala legenda.
-- veta: Příběh z roku 2943 o prů
-  v: Příběh z roku dva tisíce devět set čtyřicet tři o průzkumnici Toně Oriel vypráví, že jeden z cestujících Artemis skončil na ledové planetě Kalis devět.
-- veta: 'Na tamní stanici se pak '
-  v: Na tamní stanici se pak hrnuli turisté, kteří chtěli to místo vidět.
-- veta: Netušili, že si ho někdo
-  v: Netušili, že si ho někdo vymyslel.
-- veta: O sedm let později kandi
-  v: O sedm let později kandidovala na imperátorku Lejlani Edison.
-- veta: Slíbila, že uvolní výzku
+- veta: V roce 2950 kandidovala na imperátorku Laylani Addison.
+  v: V roce dva tisíce devět set padesát kandidovala na imperátorku Lejlani Edison.
+- veta: Slíbila, že uvolní výzkum umělé inteligence a nechá Artemis znovu hledat.
   v: Slíbila, že uvolní výzkum umělé inteligence a nechá Artemis znovu hledat.
-- veta: 'V předvolební debatě se '
+- veta: V předvolební debatě se jí zeptala soupeřka Mira Ngo.
   v: V předvolební debatě se jí zeptala soupeřka Mira Ngo.
-- veta: „Pět tisíc lidí zemřelo,
+- veta: „Pět tisíc lidí zemřelo, když se Artemis ztratila.
   v: '[pevně] „Pět tisíc lidí zemřelo, když se Artemis ztratila.'
-- veta: 'Kolik dalších zemře, až '
+- veta: Kolik dalších zemře, až se najde?“
   v: Kolik dalších zemře, až se *najde*?“
-- veta: 'Addison volby vyhrála a '
+- veta: Addison volby vyhrála a pro výzkum umělé inteligence zavedla výjimky.
   v: Edison volby vyhrála a pro výzkum umělé inteligence zavedla výjimky.
-- veta: O tom, že by se loď našl
+- veta: O tom, že by se loď našla, ale žádný záznam nemám.
   v: O tom, že by se loď našla, ale žádný záznam nemám.
-- veta: Možná Artemis havarovala
+- veta: Možná Artemis havarovala.
   v: Možná Artemis havarovala.
-- veta: Možná přistála u hvězdy,
+- veta: Možná přistála u hvězdy, kterou na našich mapách nemáme.
   v: Možná přistála u hvězdy, kterou na našich mapách nemáme.
-- veta: Možná pořád letí a Janus
+- veta: Možná pořád letí a Janus bdí nad spícími.
   v: Možná pořád letí a Janus bdí nad spícími.
 - veta: Nevíme.
   v: Nevíme.
-- veta: Zbývá nám jen to, o co k
+- veta: Zbývá nám jen to, o co kapitánka ten večer požádala stroj.
   v: Zbývá nám jen to, o co kapitánka ten večer požádala stroj.
 - veta: Představivost.
   v: '[pauza] Představivost.'
@@ -428,6 +414,53 @@ animace:
   vis: ajmustek
   o:
     s: pokolikate
+- veta: Kapitánka konečně vrátila kryt na místo.
+  vis: ajmustek
+  o:
+    s: kryt
+- veta: Pak ji ještě něco napadlo.
+  vis: ajmustek
+  o:
+    s: napad
+- veta: „Janusi, připrav další nouzové postupy pro stázová lůžka.“
+  vis: ajrec
+  o:
+    k: D
+    i: luzka
+- veta: „Máte nějaké konkrétní zadání?“
+  vis: ajrec
+  o:
+    k: J
+    i: zadani
+- veta: „Ne, použij představivost.“
+  vis: ajrec
+  o:
+    k: D
+    i: predstavivost
+- veta: „To je pojem, kterému rozumím jen zvenčí.“
+  vis: ajrec
+  o:
+    k: J
+    i: zvenci
+- veta: „Zkus něco neobvyklého.
+  vis: ajrec
+  o:
+    k: D
+    i: neobvykle
+- veta: Něco, co nás nenapadlo.“
+  vis: ajrec
+  o:
+    k: D
+    i: nenapadlo
+- veta: „Pokusím se, kapitánko.“
+  vis: ajrec
+  o:
+    k: J
+    i: pokusim
+- veta: Té noci se Janus pokoušel něco si představit.
+  vis: ajpredstava
+  o:
+    s: noc
 - veta: Psal se rok 2232 a loď se jmenovala Artemis.
   vis: artemisvykres
   lbl: Artemis · 2232
@@ -576,53 +609,6 @@ animace:
   vis: ajzahir
   o:
     s: svicka
-- veta: Kapitánka konečně vrátila kryt na místo.
-  vis: ajmustek
-  o:
-    s: kryt
-- veta: Pak ji ještě něco napadlo.
-  vis: ajmustek
-  o:
-    s: napad
-- veta: „Janusi, připrav další nouzové postupy pro stázová lůžka.“
-  vis: ajrec
-  o:
-    k: D
-    i: luzka
-- veta: „Máte nějaké konkrétní zadání?“
-  vis: ajrec
-  o:
-    k: J
-    i: zadani
-- veta: „Ne, použij představivost.“
-  vis: ajrec
-  o:
-    k: D
-    i: predstavivost
-- veta: „To je pojem, kterému rozumím jen zvenčí.“
-  vis: ajrec
-  o:
-    k: J
-    i: zvenci
-- veta: „Zkus něco neobvyklého.
-  vis: ajrec
-  o:
-    k: D
-    i: neobvykle
-- veta: Něco, co nás nenapadlo.“
-  vis: ajrec
-  o:
-    k: D
-    i: nenapadlo
-- veta: „Pokusím se, kapitánko.“
-  vis: ajrec
-  o:
-    k: J
-    i: pokusim
-- veta: Té noci se Janus pokoušel něco si představit.
-  vis: ajpredstava
-  o:
-    s: noc
 - veta: Start chtěly vidět zpravodajské stanice z celého světa.
   vis: startlod
   lbl: Start Artemis · 2232
@@ -926,10 +912,6 @@ animace:
   vis: ajzakon
   o:
     s: hlasy
-- veta: Týká se všeho, co dokáže přesvědčivě napodobit inteligentní lidské chování.
-  vis: ajzakon
-  o:
-    s: napodoba
 - veta: Zákon platí dodnes a za jeho porušení hrozí patnáct až dvacet let vězení.
   vis: ajzakon
   o:
@@ -938,19 +920,7 @@ animace:
   vis: ajlegenda
   o:
     s: legenda
-- veta: Příběh z roku 2943 o průzkumnici Tonye Oriel vypráví, že jeden z cestujících Artemis skončil na ledové planetě Kallis IX.
-  vis: ajlegenda
-  o:
-    s: kallis
-- veta: Na tamní stanici se pak hrnuli turisté, kteří chtěli to místo vidět.
-  vis: ajlegenda
-  o:
-    s: turiste
-- veta: Netušili, že si ho někdo vymyslel.
-  vis: ajlegenda
-  o:
-    s: vymysl
-- veta: O sedm let později kandidovala na imperátorku Laylani Addison.
+- veta: V roce 2950 kandidovala na imperátorku Laylani Addison.
   vis: img
   lbl: Laylani Addison · volby 2950
   o:
@@ -1022,22 +992,6 @@ Hlas se ozval z desítek reproduktorů ukrytých po celém můstku. Patřil Janu
 
 Kenlo ta slova odříkával beze zvuku s ní. Neslyšel je poprvé.
 
-Psal se rok 2232 a loď se jmenovala Artemis. O skokových bodech ještě nikdo nevěděl. Kdo chtěl k jiné hvězdě, musel tam doletět obyčejným kvantovým pohonem, a na to jeden lidský život nestačil. Cíl nesl označení GJ 667Cc a dalo se jen doufat, že se tam bude dát žít. Cesta měla trvat přes sto let, podle některých záznamů dokonce přes dvě stě.
-
-Kolonizačních lodí tehdy lidé vypravili víc. Kam většina z nich mířila a kdo na nich letěl, se už neví. Tuhle si pamatují všichni.
-
-Nikdo nezastíral, jak je to nebezpečné. Přesto se přihlásilo přes milion dobrovolníků. Komise z nich vybraly pět tisíc. Celou cestu měli prospat ve stázi.
-
-Někdo ale musel zůstat vzhůru. Lidská posádka by u řízení zestárla a zemřela dřív, než by loď doletěla. Řídit ji mohl stroj. Jenže se stroji, které myslí, měli lidé špatné zkušenosti.
-
-V roce 2043 představila firma Eakara samořídící vozy, které měla podle ní pohánět první skutečná umělá inteligence. Tokio si jich koupilo celou flotilu. O rok později jeden z autobusů špatně odbočil na silnici nad vysokým útesem a zřítil se do moře. Za patnáct minut spadl další. Technici všem vozům přikázali, aby okamžitě zastavily. Ty, které zrovna vezly cestující, neposlechly a jely dál. Zemřelo 113 lidí.
-
-Umělá inteligence se pak osvědčila ve vědě. Pomohla najít lék na vzteklinu a spočítala dráhy prvních letů k Marsu. Lidé jí začali znovu věřit a svěřili jí i přeměnu marsovské atmosféry. Oceňovali na ní, že přichází s nápaditými řešeními. Jenže 13. září 2125 se téměř hotová atmosféra rozplynula a udusilo se 4 876 lidí. Chybu ve výpočtu později spojili právě s umělou inteligencí a její vývoj se skoro zastavil.
-
-O tři čtvrtě století později to zkusila znovu doktorka Carol Zahir. Sehnala soukromé peníze a v roce 2201 začala pracovat na inteligenci, kterou pojmenovala Janus. Zasvětila mu zbytek života. Janus uměl vést rozhovor, vyvozovat závěry a odhadovat stejně dobře jako člověk, možná i lépe. Nic složitějšího do té doby nikdo nevytvořil.
-
-Společnost Roberts Space Industries začala v roce 2228 stavět Artemis a Zahir jí Januse nabídla. Firma souhlasila. Dokončení se doktorka nedočkala. Zemřela dva roky předtím.
-
 Kapitánka konečně vrátila kryt na místo. Pak ji ještě něco napadlo.
 
 „Janusi, připrav další nouzové postupy pro stázová lůžka.“
@@ -1053,6 +1007,22 @@ Kapitánka konečně vrátila kryt na místo. Pak ji ještě něco napadlo.
 „Pokusím se, kapitánko.“
 
 Té noci se Janus pokoušel něco si představit.
+
+Psal se rok 2232 a loď se jmenovala Artemis. O skokových bodech ještě nikdo nevěděl. Kdo chtěl k jiné hvězdě, musel tam doletět obyčejným kvantovým pohonem, a na to jeden lidský život nestačil. Cíl nesl označení GJ 667Cc a dalo se jen doufat, že se tam bude dát žít. Cesta měla trvat přes sto let, podle některých záznamů dokonce přes dvě stě.
+
+Kolonizačních lodí tehdy lidé vypravili víc. Kam většina z nich mířila a kdo na nich letěl, se už neví. Tuhle si pamatují všichni.
+
+Nikdo nezastíral, jak je to nebezpečné. Přesto se přihlásilo přes milion dobrovolníků. Komise z nich vybraly pět tisíc. Celou cestu měli prospat ve stázi.
+
+Někdo ale musel zůstat vzhůru. Lidská posádka by u řízení zestárla a zemřela dřív, než by loď doletěla. Řídit ji mohl stroj. Jenže se stroji, které myslí, měli lidé špatné zkušenosti.
+
+V roce 2043 představila firma Eakara samořídící vozy, které měla podle ní pohánět první skutečná umělá inteligence. Tokio si jich koupilo celou flotilu. O rok později jeden z autobusů špatně odbočil na silnici nad vysokým útesem a zřítil se do moře. Za patnáct minut spadl další. Technici všem vozům přikázali, aby okamžitě zastavily. Ty, které zrovna vezly cestující, neposlechly a jely dál. Zemřelo 113 lidí.
+
+Umělá inteligence se pak osvědčila ve vědě. Pomohla najít lék na vzteklinu a spočítala dráhy prvních letů k Marsu. Lidé jí začali znovu věřit a svěřili jí i přeměnu marsovské atmosféry. Oceňovali na ní, že přichází s nápaditými řešeními. Jenže 13. září 2125 se téměř hotová atmosféra rozplynula a udusilo se 4 876 lidí. Chybu ve výpočtu později spojili právě s umělou inteligencí a její vývoj se skoro zastavil.
+
+O tři čtvrtě století později to zkusila znovu doktorka Carol Zahir. Sehnala soukromé peníze a v roce 2201 začala pracovat na inteligenci, kterou pojmenovala Janus. Zasvětila mu zbytek života. Janus uměl vést rozhovor, vyvozovat závěry a odhadovat stejně dobře jako člověk, možná i lépe. Nic složitějšího do té doby nikdo nevytvořil.
+
+Společnost Roberts Space Industries začala v roce 2228 stavět Artemis a Zahir jí Januse nabídla. Firma souhlasila. Dokončení se doktorka nedočkala. Zemřela dva roky předtím.
 
 Start chtěly vidět zpravodajské stanice z celého světa. Čestným hostem byla Abeni Okon, první člověk narozený mimo Zemi. Bylo jí pětasedmdesát. Stála u řečnického pultu vedle kapitánky a řekla, že mezi tyhle lidi vlastně nepatří. Proslavila se prý jen tím, že se narodila.
 
@@ -1108,11 +1078,9 @@ Pět tisíc lidí bylo pryč a svět hledal viníka. Nabízel se ten, kdo jedin�
 
 Pak se ukázalo, že cesta ke hvězdám vede jinudy. V roce 2271, devětatřicet let po startu Artemis, proletěl Nick Croshaw jako první známý člověk skokovým bodem a vynořil se v cizí soustavě. Vchod ležel nedaleko Neptunu. Pět tisíc lidí se uložilo ke spánku na víc než sto let, a zkratka byla celou dobu ještě uvnitř Sluneční soustavy.
 
-Strach ze strojů ale nezmizel. Když roku 2380 vznikly Spojené národy Země, patřilo omezení umělé inteligence k jejich prvním zákonům. Senát ho schválil drtivou většinou. Týká se všeho, co dokáže přesvědčivě napodobit inteligentní lidské chování. Zákon platí dodnes a za jeho porušení hrozí patnáct až dvacet let vězení.
+Strach ze strojů ale nezmizel. Když roku 2380 vznikly Spojené národy Země, patřilo omezení umělé inteligence k jejich prvním zákonům. Senát ho schválil drtivou většinou. Zákon platí dodnes a za jeho porušení hrozí patnáct až dvacet let vězení.
 
-Z Artemis se mezitím stala legenda. Příběh z roku 2943 o průzkumnici Tonye Oriel vypráví, že jeden z cestujících Artemis skončil na ledové planetě Kallis IX. Na tamní stanici se pak hrnuli turisté, kteří chtěli to místo vidět. Netušili, že si ho někdo vymyslel.
-
-O sedm let později kandidovala na imperátorku Laylani Addison. Slíbila, že uvolní výzkum umělé inteligence a nechá Artemis znovu hledat. V předvolební debatě se jí zeptala soupeřka Mira Ngo.
+Z Artemis se mezitím stala legenda. V roce 2950 kandidovala na imperátorku Laylani Addison. Slíbila, že uvolní výzkum umělé inteligence a nechá Artemis znovu hledat. V předvolební debatě se jí zeptala soupeřka Mira Ngo.
 
 „Pět tisíc lidí zemřelo, když se Artemis ztratila. Kolik dalších zemře, až se najde?“
 
