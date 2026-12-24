@@ -117,6 +117,8 @@ h2{font:500 clamp(32px,3.8vw,48px)/1.14 var(--display);margin:.2em 0 .3em;text-w
  .stage.hubv{display:block;overflow:auto;padding:8px 18px 26px}
  .col{width:100%}
  #prev{display:none}
+ /* Prameny jen na jeden řádek, ať text nevytlačí do animace; celé jsou na konci příběhu */
+ #note{font-size:14px;margin:10px 0 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
  #year{font-size:56px;margin-bottom:6px}
  #nodes{display:grid;gap:8px;margin-top:6px}
  #nodes .node{position:static;transform:none;flex-direction:row;width:auto;text-align:left;gap:12px;border:1px solid var(--line);padding:13px 14px;background:rgba(8,26,51,.72)}
@@ -127,6 +129,8 @@ h2{font:500 clamp(32px,3.8vw,48px)/1.14 var(--display);margin:.2em 0 .3em;text-w
  .toc button{grid-template-columns:36px 1fr}.toc .y{display:none}
  .card{padding:22px}
 }
+/* Nízké displeje telefonů (lišty prohlížeče): menší písmo, ať se věta vejde pod animaci */
+@media(max-width:800px) and (max-height:740px){#line{font-size:20px;line-height:1.24}#who{margin-bottom:8px}#note{font-size:13px;margin-top:6px}.stage{padding-bottom:8px}}
 body.dozvuk canvas,body.konec canvas{opacity:.18;transition:opacity 3.2s ease .6s}
 body.dozvuk #col{opacity:0;transition:opacity 2.4s ease 1s}
 @keyframes konecIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
